@@ -10,4 +10,5 @@ export const FEATURES = {
   GRAMMAR_FORMS: true,
   DIALOGS: true,
   COLLOQUIAL: true,
+  CIVICS_EXAM: true,   // пробный экзамен на гражданство (civics_exam)
 };

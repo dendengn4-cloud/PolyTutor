@@ -96,6 +96,11 @@ export async function renderCourse(app, { course, tab = 'units' }) {
       h('span', { class: 'tile-icon gold' }, icon('test')),
       h('div', {}, h('b', {}, t('examTitle')), h('div', { class: 'small muted' }, t('examShort'))),
       icon('chevron', 'ic chev')) : null,
+    // пробный экзамен по языку (TOPIK и т. п.) — в курсе грамматики
+    course === 'grammar' && FEATURES.LANG_EXAM ? h('button', { class: 'card sub-card exam-card', type: 'button', onClick: () => app.go('langexam') },
+      h('span', { class: 'tile-icon gold' }, icon('test')),
+      h('div', {}, h('b', {}, t('lxTitle')), h('div', { class: 'small muted' }, t('lxShort'))),
+      icon('chevron', 'ic chev')) : null,
     tabs,
     h('div', { style: { height: '12px' } }),
     body));

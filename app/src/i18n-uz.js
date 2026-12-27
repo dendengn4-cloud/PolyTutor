@@ -1,6 +1,30 @@
 // Тексты интерфейса на узбекском (узбекский курс). Вынесены из i18n.js: в сборку попадает только словарь изучаемого
 // языка (app/src/lang/native.js создаёт scripts/use_lang.mjs), поэтому приложение каждого языка меньше и быстрее запускается.
 export const uz = {
+  // пробные экзамены: начало, попытки, досрочное завершение
+  examStart: 'Boshlash',
+  examFinish: 'Yakunlash',
+  examFinishSure: 'Yakunlaysizmi? Javobsiz savollar xato hisoblanadi',
+  examBest: (p) => `Eng yaxshi natija: ${p}%`,
+  examAttempts: 'Urinishlaringiz',
+  examNoAttempts: 'Hali urinishlar boʻlmagan',
+  examYour: (a) => `Sizning javobingiz: ${a}`,
+  examNoAnswer: 'javobsiz',
+  examResultP: (a, b, p, need) => `${b} tadan ${a} ta — ${p}% (kerak: ${need}%)`,
+  examMarkPass: 'topshirildi',
+  examMarkFail: 'topshirilmadi',
+  // пробный экзамен по языку
+  lxTitle: 'Til boʻyicha sinov imtihoni',
+  lxShort: 'Imtihon darajalari boʻyicha lugʻat va grammatika',
+  lxPick: 'Darajani tanlang',
+  lxPartSub: (n, g) => `${n} ta savol · darajalar: ${g}`,
+  lxSecVocab: 'Lugʻat',
+  lxSecFill: 'Gapdagi soʻz',
+  lxSecGrammar: 'Grammatika',
+  lxHint: (w) => `Yordam: ${w}`,
+  lxGrade: (g) => `Sizning darajangiz: ${g}`,
+  lxNoGrade: 'Hozircha birinchi darajadan past',
+  lxResult: (a, b, p) => `${b} tadan ${a} ta — ${p}%`,
   loading: 'Yuklanmoqda…',
   loginNeeded: 'Ilovani Telegramdagi bot orqali oching.',
   loginFailed: 'Kirib boʻlmadi',

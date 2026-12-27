@@ -2,6 +2,30 @@
 // Ключи — те же, что у ru/en в i18n.js; чего здесь нет, берётся из русского.
 // Тексты, которые зависят от изучаемого языка, дополнительно задаёт app/src/langs/tr/i18n-lang.js.
 export const tr = {
+  // пробные экзамены: начало, попытки, досрочное завершение
+  examStart: 'Başla',
+  examFinish: 'Bitir',
+  examFinishSure: 'Şimdi bitirilsin mi? Cevapsız sorular yanlış sayılır',
+  examBest: (p) => `En iyi sonuç: %${p}`,
+  examAttempts: 'Denemeleriniz',
+  examNoAttempts: 'Henüz deneme yok',
+  examYour: (a) => `Cevabınız: ${a}`,
+  examNoAnswer: 'cevapsız',
+  examResultP: (a, b, p, need) => `${b} sorudan ${a} — %${p} (gereken: %${need})`,
+  examMarkPass: 'geçti',
+  examMarkFail: 'geçmedi',
+  // пробный экзамен по языку
+  lxTitle: 'Dil deneme sınavı',
+  lxShort: 'Sınav seviyelerine göre kelime ve dil bilgisi',
+  lxPick: 'Seviye seçin',
+  lxPartSub: (n, g) => `${n} soru · seviyeler: ${g}`,
+  lxSecVocab: 'Kelime',
+  lxSecFill: 'Cümlede kelime',
+  lxSecGrammar: 'Dil bilgisi',
+  lxHint: (w) => `İpucu: ${w}`,
+  lxGrade: (g) => `Seviyeniz: ${g}`,
+  lxNoGrade: 'Şimdilik ilk seviyenin altında',
+  lxResult: (a, b, p) => `${b} sorudan ${a} — %${p}`,
   appName: 'Polytutor',
   loading: 'Yükleniyor…',
   loginNeeded: 'Uygulamayı Telegram’daki bot üzerinden açın.',

@@ -33,7 +33,7 @@
 
 import { createClient } from "npm:@supabase/supabase-js@2";
 
-type Lang = "ru" | "hy" | "uz" | "sv" | "tr" | "ko" | "en";
+type Lang = "ru" | "hy" | "uz" | "sv" | "tr" | "ko" | "fi" | "ka" | "kk" | "th" | "en";
 
 const TEXT = {
   ru: {
@@ -204,6 +204,118 @@ const TEXT = {
       `생성된 코드: ${n}개\n구독: ${tier === "basic" ? "베이직" : "어드밴스드"}, ${months}개월\n코드당 사용 횟수: ${uses}\n\n코드는 한 번만 표시돼요. 꼭 저장하세요:`,
     error: "명령을 실행하지 못했어요. 잠시 후 다시 시도해 주세요.",
   },
+  fi: {
+    start: (name: string) =>
+      `Hei, ${name}! 👋\n\nTämä on Polytutor – kielten itseopiskelukursseja Telegramissa: sanoja esimerkein ja äänitteineen, kielioppia testeineen, puhekieltä, historiaa ja kulttuuria.\n\nNapauta alla olevaa painiketta ja valitse kieli.`,
+    open: "Avaa sovellus",
+    help: "Komennot:\n/start – avaa sovellus\n/paysupport – apua maksamiseen\n/terms – tilauksen ehdot\n/id – Telegram-tunnukseni\n/help – ohje",
+    adminHelp: "\n\nYlläpitäjä:\n/gencode basic|advanced 1|3|6|12 määrä [aktivoinnit]\n/refund ID – palauta tähdet\n/grant ID|@username basic|advanced kuukaudet – anna tilaus\n/alphacode määrä [kuukaudet] – alfatestaajien koodit",
+    tierName: (tier: string) => (tier === "basic" ? "Perus" : "Laaja"),
+    invoiceTitle: (tier: string, months: number) => `Tilaus ${tier === "basic" ? "Perus" : "Laaja"} · ${months} kk`,
+    invoiceDesc: (tier: string, months: number) =>
+      tier === "basic"
+        ? `Rajaton sanojen opiskelu, harjoitukset, pelit ja kielioppi ${months} kk:n ajan.`
+        : `Kaikki Perus-tilauksen sisältö + historia, yhteiskuntatieto, kulttuuri, sanaristikko ja laajennetut tilastot ${months} kk:n ajan.`,
+    paid: (tier: string, until: string) => `Maksu on vastaanotettu ✅\nTilaus ${tier === "basic" ? "Perus" : "Laaja"} on voimassa ${until} asti.`,
+    payFailed: "Maksu on vastaanotettu, mutta tilausta ei voitu jatkaa automaattisesti. Kirjoita /paysupport.",
+    paySupport: (admin: string) =>
+      `Apua maksamiseen.\n\nJos tähdet on veloitettu mutta tilaus ei näy, tai haluat perua sen – kirjoita ylläpitäjälle: ${admin}.\nKerro maksun päivämäärä. Ryhmätilauksia ei palauteta.`,
+    terms:
+      "Tilauksen ehdot\n\n• Tilaus maksetaan Telegram-tähdillä 1, 3, 6 tai 12 kuukaudeksi, eikä se uusiudu automaattisesti.\n• Uusi maksu samalle tasolle jatkaa tilausta sen päättymispäivästä. Jos molemmat ovat voimassa, ensin käytetään Laajaa, ja Perus jatkuu sen jälkeen jäljellä olevan ajan.\n• Kutsu ystävä omalla linkilläsi (Asetukset → Tilaus): hän saa −5 %:n kupongin ensimmäiseen maksuunsa, ja sinä saat −5 %:n kupongin, kun hän tilaa. Kupongit ovat henkilökohtaisia eivätkä vanhene; kuponki laskee (jo kauden alennuksella laskettua) hintaa vielä 5 %; tavalliseen tilaukseen 1 kuponki, ryhmätilaukseen enintään 3 (kukin −5 % yhden osallistujan osuudesta).\n• Ryhmätilauksia ei palauteta. Jos Telegram silti palauttaa tähdet, tilaus päättyy ostajalta ja kaikilta, jotka ovat aktivoineet ryhmän koodit; jatkaaksesi voit ottaa oman tilauksen.\n• Kysymykset ja palautukset – /paysupport.",
+    refundUsage: "Muoto: /refund ID",
+    refundDone: (stars: number) => `Palautettu: ${stars} ⭐.`,
+    refundFail: (e: string) => `Palautus epäonnistui: ${e}`,
+    refundGroup: "Tämä on ryhmätilaus – ehtojen mukaan sitä ei palauteta. Palautusta ei tehty.",
+    notAdmin: "Komento on vain ylläpitäjille.",
+    badArgs: "Muoto: /gencode basic|advanced 1|3|6|12 määrä [aktivoinnit]",
+    codes: (tier: string, months: number, n: number, uses: number) =>
+      `Luodut koodit: ${n}\nTilaus: ${tier === "basic" ? "Perus" : "Laaja"}, ${months} kk\nAktivointeja koodia kohden: ${uses}\n\nKoodit näytetään vain kerran – tallenna ne:`,
+    error: "Komentoa ei voitu suorittaa. Yritä myöhemmin uudelleen.",
+  },
+  ka: {
+    start: (name: string) =>
+      `გამარჯობა, ${name}! 👋\n\nეს არის Polytutor — ენების თვითშესწავლის კურსები Telegram-ში: სიტყვები მაგალითებითა და გახმოვანებით, გრამატიკა ტესტებით, სასაუბრო ენა, ისტორია და კულტურა.\n\nდააჭირეთ ქვემოთ მოცემულ ღილაკს და აირჩიეთ ენა.`,
+    open: "აპლიკაციის გახსნა",
+    help: "ბრძანებები:\n/start — აპლიკაციის გახსნა\n/paysupport — დახმარება გადახდაში\n/terms — გამოწერის პირობები\n/id — ჩემი Telegram ID\n/help — დახმარება",
+    adminHelp: "\n\nადმინისტრატორი:\n/gencode basic|advanced 1|3|6|12 რაოდენობა [აქტივაციები]\n/refund ID — ვარსკვლავების დაბრუნება\n/grant ID|@username basic|advanced თვეები — გამოწერის მინიჭება\n/alphacode რაოდენობა [თვეები] — ალფა-ტესტერების კოდები",
+    tierName: (tier: string) => (tier === "basic" ? "საბაზისო" : "გაფართოებული"),
+    invoiceTitle: (tier: string, months: number) => `გამოწერა „${tier === "basic" ? "საბაზისო" : "გაფართოებული"}“ · ${months} თვე`,
+    invoiceDesc: (tier: string, months: number) =>
+      tier === "basic"
+        ? `სიტყვების შეუზღუდავი სწავლა, სავარჯიშოები, თამაშები და გრამატიკა ${months} თვით.`
+        : `„საბაზისოს“ ყველაფერი + ისტორია, საზოგადოებათმცოდნეობა, კულტურა, ფილვორდი და გაფართოებული სტატისტიკა ${months} თვით.`,
+    paid: (tier: string, until: string) => `გადახდა მიღებულია ✅\nგამოწერა „${tier === "basic" ? "საბაზისო" : "გაფართოებული"}“ მოქმედებს ${until}-მდე.`,
+    payFailed: "გადახდა მიღებულია, მაგრამ გამოწერა ავტომატურად ვერ გაგრძელდა. დაწერეთ /paysupport.",
+    paySupport: (admin: string) =>
+      `დახმარება გადახდაში.\n\nთუ ვარსკვლავები ჩამოგეჭრათ, მაგრამ გამოწერა არ ჩანს, ან მისი გაუქმება გსურთ — მისწერეთ ადმინისტრატორს: ${admin}.\nმიუთითეთ გადახდის თარიღი. ჯგუფური გამოწერები არ ბრუნდება.`,
+    terms:
+      "გამოწერის პირობები\n\n• გამოწერა Telegram-ის ვარსკვლავებით 1, 3, 6 ან 12 თვით იხდება და ავტომატურად არ განახლდება.\n• იმავე დონის ახალი გადახდა გამოწერას მისი დასრულების თარიღიდან აგრძელებს. თუ ორივე მოქმედებს, ჯერ „გაფართოებული“ გამოიყენება, „საბაზისო“ კი მის შემდეგ დარჩენილ ვადას აგრძელებს.\n• მოიწვიეთ მეგობარი თქვენი ბმულით (პარამეტრები → გამოწერა): ის პირველ გადახდაზე −5%-იან კუპონს მიიღებს, თქვენ კი — −5%-იან კუპონს, როცა ის გამოიწერს. კუპონები პირადია და ვადა არ აქვს; კუპონი (უკვე პერიოდის ფასდაკლებით გამოთვლილ) ფასს კიდევ 5%-ით ამცირებს; ჩვეულებრივ გამოწერაზე — 1 კუპონი, ჯგუფურზე — არაუმეტეს 3-ისა (თითოეული −5% ერთი მონაწილის წილიდან).\n• ჯგუფური გამოწერები არ ბრუნდება. თუ Telegram მაინც დააბრუნებს ვარსკვლავებს, გამოწერა წყდება მყიდველისთვისაც და ყველასთვის, ვინც ჯგუფის კოდები გაააქტიურა; გასაგრძელებლად შეგიძლიათ პირადი გამოწერა აიღოთ.\n• კითხვები და დაბრუნება — /paysupport.",
+    refundUsage: "ფორმატი: /refund ID",
+    refundDone: (stars: number) => `დაბრუნებულია: ${stars} ⭐.`,
+    refundFail: (e: string) => `დაბრუნება ვერ მოხერხდა: ${e}`,
+    refundGroup: "ეს ჯგუფური გამოწერაა — პირობების მიხედვით არ ბრუნდება. დაბრუნება არ შესრულებულა.",
+    notAdmin: "ბრძანება მხოლოდ ადმინისტრატორებისთვისაა.",
+    badArgs: "ფორმატი: /gencode basic|advanced 1|3|6|12 რაოდენობა [აქტივაციები]",
+    codes: (tier: string, months: number, n: number, uses: number) =>
+      `შექმნილი კოდები: ${n}\nგამოწერა: „${tier === "basic" ? "საბაზისო" : "გაფართოებული"}“, ${months} თვე\nაქტივაციები თითო კოდზე: ${uses}\n\nკოდები მხოლოდ ერთხელ ჩანს — შეინახეთ:`,
+    error: "ბრძანება ვერ შესრულდა. სცადეთ მოგვიანებით.",
+  },
+  kk: {
+    start: (name: string) =>
+      `Сәлем, ${name}! 👋\n\nБұл — Polytutor, Telegram-дағы тілдерді өздігінен үйрену курстары: мысалдары мен дыбыстауы бар сөздер, тесттері бар грамматика, ауызекі тіл, тарих және мәдениет.\n\nТөмендегі батырманы басып, тілді таңдаңыз.`,
+    open: "Қосымшаны ашу",
+    help: "Командалар:\n/start — қосымшаны ашу\n/paysupport — төлем бойынша көмек\n/terms — жазылым шарттары\n/id — менің Telegram ID-м\n/help — көмек",
+    adminHelp: "\n\nӘкімші:\n/gencode basic|advanced 1|3|6|12 саны [белсендіру]\nМысалы: /gencode basic 1 5\n/refund төлем_ID — жұлдыздарды қайтару\n/grant ID|@username basic|advanced айлар — жазылым беру\nМысалы: /grant 123456789 advanced 1\n/alphacode саны [айлар] — альфа-тестер кодтары («Кеңейтілген» + бүкіл грамматика ашық)\n\nКурс тілі — бірінші сөзбен: /grant kk 123456789 basic 1, /gencode kk basic 1 5 (онсыз — әдепкі тіл).",
+    tierName: (tier: string) => (tier === "basic" ? "Базалық" : "Кеңейтілген"),
+    invoiceTitle: (tier: string, months: number) => `«${tier === "basic" ? "Базалық" : "Кеңейтілген"}» жазылымы · ${months} ай`,
+    invoiceDesc: (tier: string, months: number) =>
+      tier === "basic"
+        ? `${months} айға шектеусіз сөз үйрену, жаттығу, ойындар және грамматика.`
+        : `${months} айға «Базалықтағының» бәрі + тарих, қоғамтану, мәдениет, филворд және кеңейтілген статистика.`,
+    paid: (tier: string, until: string) => `Төлем қабылданды ✅\n«${tier === "basic" ? "Базалық" : "Кеңейтілген"}» жазылымы ${until} дейін жарамды.`,
+    payFailed: "Төлем қабылданды, бірақ жазылымды автоматты түрде ұзарту мүмкін болмады. Біз анықтап жатырмыз — /paysupport деп жазыңыз.",
+    paySupport: (admin: string) =>
+      `Төлем бойынша көмек.\n\nЖұлдыздар есептен шегерілсе, бірақ жазылым пайда болмаса, немесе жазылымды тоқтату керек болса — әкімшіге жазыңыз: ${admin}.\nТөлем күнін көрсетіңіз. Жазылым әлі пайдаланылмаса, жұлдыздарды қайтаруға болады. Топтық жазылым қайтарылмайды.`,
+    terms:
+      "Жазылым шарттары\n\n• Жазылым Telegram жұлдыздарымен 1, 3, 6 немесе 12 айға төленеді және автоматты түрде ұзартылмайды.\n• Сол деңгейдегі жаңа төлем жазылымды оның аяқталу күнінен бастап ұзартады. Екі жазылым да жарамды болса, алдымен «Кеңейтілген» жұмыс істейді, ал «Базалық» одан кейін қалған мерзімге жалғасады.\n• «Базалық»: жеңіл бағдарлама, күніне жаңа сөзбен 2 сабаққа дейін (қайталау шектеусіз), жаттығу, ойындар, грамматика. «Кеңейтілген»: кез келген қарқын және шектеусіз сабақтар, қосымша тарих, қоғамтану, мәдениет, филворд, кеңейтілген статистика.\n• Досыңызды өз сілтемеңізбен шақырыңыз (Баптаулар → Жазылым): ол алғашқы төлемге −5% купон алады, ал ол жазылым рәсімдегенде сіз −5% купон аласыз. Купондар жеке, күйіп кетпейді; купон тариф бағасын (мерзім жеңілдігімен) тағы 5%-ға төмендетеді; кәдімгі жазылымға — 1 купон, топтыққа — 3-ке дейін (әрқайсысы бір қатысушының үлесіне −5%).\n• Топтық жазылым қайтарылмайды. Егер ол үшін жұлдыздарды Telegram бәрібір қайтарса, жазылым сатып алушыда да, топ кодтарын белсендіргендердің бәрінде де өшеді; жалғастыру үшін жеке жазылым рәсімдеуге болады.\n• Сұрақтар мен қайтару — /paysupport.",
+    refundUsage: "Пішімі: /refund төлем_ID",
+    refundDone: (stars: number) => `Қайтарылды: ${stars} ⭐. Осы төлем бойынша жазылым тоқтатылды.`,
+    refundFail: (e: string) => `Қайтару орындалмады: ${e}`,
+    refundGroup: "Бұл — топтық жазылым, шарттар бойынша ол қайтарылмайды. Қайтару орындалмады.",
+    notAdmin: "Команда тек әкімшіге қолжетімді.",
+    badArgs: "Пішімі: /gencode basic|advanced 1|3|6|12 саны [белсендіру]\nМысалы: /gencode advanced 3 10",
+    codes: (tier: string, months: number, n: number, uses: number) =>
+      `Жасалған код: ${n}\nЖазылым: ${tier === "basic" ? "Базалық" : "Кеңейтілген"}, ${months} ай\nБір кодқа белсендіру: ${uses}\n\nКодтар бір рет қана көрсетіледі — сақтап алыңыз:`,
+    error: "Команданы орындау мүмкін болмады. Кейінірек көріңіз.",
+  },
+  th: {
+    start: (name: string) =>
+      `สวัสดี ${name}! 👋\n\nนี่คือ Polytutor คอร์สเรียนภาษาด้วยตนเองใน Telegram: คำศัพท์พร้อมตัวอย่างและเสียง ไวยากรณ์พร้อมแบบทดสอบ ภาษาพูด ประวัติศาสตร์ และวัฒนธรรม\n\nแตะปุ่มด้านล่างแล้วเลือกภาษา`,
+    open: "เปิดแอป",
+    help: "คำสั่ง:\n/start — เปิดแอป\n/paysupport — ช่วยเรื่องการชำระเงิน\n/terms — เงื่อนไขสมาชิก\n/id — Telegram ID ของฉัน\n/help — ช่วยเหลือ",
+    adminHelp: "\n\nผู้ดูแล:\n/gencode basic|advanced 1|3|6|12 จำนวน [จำนวนครั้งที่ใช้ได้]\nเช่น: /gencode basic 1 5\n/refund ID — คืนดาว\n/grant ID|@username basic|advanced เดือน — ให้สมาชิก\nเช่น: /grant 123456789 advanced 1\n/alphacode จำนวน [เดือน] — รหัสผู้ทดสอบอัลฟา (ขั้นสูง + เปิดไวยากรณ์ทั้งหมด)\n\nภาษาของคอร์ส — คำแรก: /grant th 123456789 basic 1, /gencode th basic 1 5 (ถ้าไม่ใส่ — ภาษาเริ่มต้น)",
+    tierName: (tier: string) => (tier === "basic" ? "พื้นฐาน" : "ขั้นสูง"),
+    invoiceTitle: (tier: string, months: number) => `แพ็กเกจ${tier === "basic" ? "พื้นฐาน" : "ขั้นสูง"} · ${months} เดือน`,
+    invoiceDesc: (tier: string, months: number) =>
+      tier === "basic"
+        ? `เรียนคำศัพท์ ฝึกฝน เกม และไวยากรณ์ได้ไม่จำกัด ${months} เดือน`
+        : `ทุกอย่างในแพ็กเกจพื้นฐาน + ประวัติศาสตร์ หน้าที่พลเมือง วัฒนธรรม หาคำ และสถิติแบบละเอียด ${months} เดือน`,
+    paid: (tier: string, until: string) => `ได้รับการชำระเงินแล้ว ✅\nแพ็กเกจ${tier === "basic" ? "พื้นฐาน" : "ขั้นสูง"}ใช้ได้ถึง ${until}`,
+    payFailed: "ได้รับการชำระเงินแล้ว แต่ต่ออายุสมาชิกอัตโนมัติไม่สำเร็จ เรากำลังตรวจสอบ กรุณาส่ง /paysupport",
+    paySupport: (admin: string) =>
+      `ช่วยเรื่องการชำระเงิน\n\nถ้าดาวถูกหักแต่สมาชิกไม่ขึ้น หรือต้องการยกเลิกสมาชิก ติดต่อผู้ดูแล: ${admin}\nแจ้งวันที่ชำระเงินด้วย ถ้ายังไม่ได้ใช้สมาชิก ขอคืนดาวได้ แพ็กเกจกลุ่มขอคืนไม่ได้`,
+    terms:
+      "เงื่อนไขสมาชิก\n\n• สมาชิกชำระด้วย Telegram Stars ครั้งละ 1, 3, 6 หรือ 12 เดือน และไม่ต่ออายุอัตโนมัติ\n• การจ่ายแพ็กเกจเดิมอีกครั้งจะต่ออายุจากวันที่หมด ถ้ามีทั้งสองแพ็กเกจ ขั้นสูงจะใช้ก่อน แล้วพื้นฐานจะต่อจากนั้น\n• พื้นฐาน: แบบเบา บทเรียนคำใหม่วันละไม่เกิน 2 ครั้ง (ทบทวนไม่จำกัด) ฝึกฝน เกม ไวยากรณ์ ขั้นสูง: ความเข้มข้นแบบใดก็ได้และบทเรียนไม่จำกัด รวมถึงประวัติศาสตร์ หน้าที่พลเมือง วัฒนธรรม หาคำ และสถิติแบบละเอียด\n• ชวนเพื่อนด้วยลิงก์ของคุณ (ตั้งค่า → สมาชิก): เพื่อนได้คูปอง −5% สำหรับการจ่ายครั้งแรก และคุณได้คูปอง −5% เมื่อเพื่อนสมัคร คูปองเป็นของคุณคนเดียวและไม่หมดอายุ คูปองลดราคาแพ็กเกจ (ที่ลดตามระยะเวลาแล้ว) อีก 5% แพ็กเกจปกติใช้ได้ 1 คูปอง แพ็กเกจกลุ่มไม่เกิน 3 (แต่ละคูปองลดส่วนของสมาชิกหนึ่งคน −5%)\n• แพ็กเกจกลุ่มขอคืนไม่ได้ ถ้า Telegram คืนดาวให้ แพ็กเกจจะถูกยกเลิกทั้งของผู้ซื้อและทุกคนที่เปิดใช้รหัสกลุ่ม ถ้าต้องการต่อ สมัครแพ็กเกจส่วนตัวได้\n• คำถามและการขอคืนเงิน — /paysupport",
+    refundUsage: "รูปแบบ: /refund ID",
+    refundDone: (stars: number) => `คืนแล้ว: ${stars} ⭐ สมาชิกจากการชำระครั้งนี้ถูกยกเลิก`,
+    refundFail: (e: string) => `คืนไม่สำเร็จ: ${e}`,
+    refundGroup: "นี่คือแพ็กเกจกลุ่ม ตามเงื่อนไขขอคืนไม่ได้ ไม่ได้คืนเงิน",
+    notAdmin: "คำสั่งนี้สำหรับผู้ดูแลเท่านั้น",
+    badArgs: "รูปแบบ: /gencode basic|advanced 1|3|6|12 จำนวน [จำนวนครั้งที่ใช้ได้]\nเช่น: /gencode advanced 3 10",
+    codes: (tier: string, months: number, n: number, uses: number) =>
+      `สร้างรหัสแล้ว: ${n}\nแพ็กเกจ: ${tier === "basic" ? "พื้นฐาน" : "ขั้นสูง"} ${months} เดือน\nใช้ได้ต่อรหัส: ${uses} ครั้ง\n\nรหัสแสดงครั้งเดียวเท่านั้น บันทึกไว้:`,
+    error: "ทำคำสั่งไม่สำเร็จ ลองใหม่ภายหลัง",
+  },
   en: {
     start: (name: string) =>
       `Hi, ${name}! 👋\n\nThis is Polytutor — self-study language courses in Telegram: words with examples and audio, grammar with tests, everyday speech, history and culture.\n\nTap the button below and choose a language.`,
@@ -242,6 +354,10 @@ const GROUP_NOTE: Record<Lang, string> = {
   sv: "Grupp: en prenumeration till dig och 2 koder till vänner.",
   tr: "Grup: size bir abonelik ve arkadaşlar için 2 kod.",
   ko: "그룹: 내 구독과 친구용 코드 2개.",
+  fi: "Ryhmä: tilaus sinulle ja 2 koodia ystäville.",
+  ka: "ჯგუფური: გამოწერა თქვენთვის და 2 კოდი მეგობრებისთვის.",
+  kk: "Топтық: өзіңізге жазылым және достарға 2 код.",
+  th: "แพ็กเกจกลุ่ม: สมาชิกของคุณและรหัส 2 รหัสสำหรับเพื่อน",
   en: "Group: your plan plus 2 codes for friends.",
 };
 // Подписка «Все языки» (тариф с all_langs = true)
@@ -252,6 +368,10 @@ const ALL_NOTE: Record<Lang, string> = {
   sv: "Alla språk: prenumerationen gäller i alla appens språk.",
   tr: "Bütün diller: abonelik uygulamanın bütün dillerinde geçerlidir.",
   ko: "모든 언어: 앱의 모든 언어에서 구독을 이용할 수 있어요.",
+  fi: "Kaikki kielet: tilaus on voimassa sovelluksen kaikissa kielissä.",
+  ka: "ყველა ენა: გამოწერა აპლიკაციის ყველა ენაზე მოქმედებს.",
+  kk: "Барлық тіл: жазылым қосымшаның барлық тілінде әрекет етеді.",
+  th: "ทุกภาษา: แพ็กเกจใช้ได้ในทุกภาษาของแอป",
   en: "All languages: the plan works in every language of the app.",
 };
 async function planIsAllLangs(db: any, planId: number): Promise<boolean> {
@@ -268,6 +388,10 @@ const GROUP_ENDED: Record<Lang, (tier: string, months: number, stars: number) =>
   sv: (tier, m, st) => `Gruppprenumerationen har avslutats eftersom stjärnorna för den återbetalades, så åtkomsten via den har upphört.\n\nFör att fortsätta kan du skaffa en egen prenumeration ${tier} för ${m} mån. – ${st} ⭐ (Inställningar → Prenumeration).`,
   tr: (tier, m, st) => `Grup aboneliği iptal edildi: yıldızları iade edildiği için erişim sona erdi.\n\nDevam etmek için ${m} aylık kişisel “${tier}” abonelik alın — ${st} ⭐ (Ayarlar → Abonelik).`,
   ko: (tier, m, st) => `그룹 구독이 취소되었어요. 별이 환불되어 이용이 종료되었어요.\n\n계속하려면 ${m}개월 개인 「${tier}」 구독을 이용하세요 — ${st} ⭐ (설정 → 구독).`,
+  fi: (tier, m, st) => `Ryhmätilaus on päättynyt, koska sen tähdet palautettiin, joten sen kautta saatu käyttöoikeus on päättynyt.\n\nJatkaaksesi voit ottaa oman tilauksen ${tier} ${m} kk:ksi – ${st} ⭐ (Asetukset → Tilaus).`,
+  ka: (tier, m, st) => `ჯგუფური გამოწერა გაუქმდა: მისი ვარსკვლავები დაბრუნდა, ამიტომ მასზე წვდომა დახურულია.\n\nგასაგრძელებლად გააფორმეთ პირადი გამოწერა „${tier}“ ${m} თვით — ${st} ⭐ (პარამეტრები → გამოწერა).`,
+  kk: (tier, m, st) => `Топтық жазылым тоқтатылды: ол үшін жұлдыздар қайтарылды, сондықтан ол бойынша қолжетімділік жабылды.\n\nЖалғастыру үшін «${tier}» жеке жазылымын ${m} айға рәсімдеңіз — ${st} ⭐ (Баптаулар → Жазылым).`,
+  th: (tier, m, st) => `แพ็กเกจกลุ่มถูกยกเลิก: ดาวของแพ็กเกจนี้ถูกคืนแล้ว จึงปิดการใช้งาน\n\nถ้าต้องการเรียนต่อ สมัครแพ็กเกจส่วนตัว «${tier}» ${m} เดือน — ${st} ⭐ (ตั้งค่า → สมาชิก)`,
   en: (tier, m, st) => `Your group plan was cancelled because its stars were refunded, so access through it has ended.\n\nTo continue, take a personal “${tier}” plan for ${m} mo. — ${st} ⭐ (Settings → Subscription).`,
 };
 // Реферальная программа: купоны −5%
@@ -278,6 +402,10 @@ const COUPON_NOTE: Record<Lang, (n: number) => string> = {
   sv: (n) => `Använda kuponger: ${n}.`,
   tr: (n) => `Kullanılan kupon: ${n}.`,
   ko: (n) => `적용된 쿠폰: ${n}장.`,
+  fi: (n) => `Käytetyt kupongit: ${n}.`,
+  ka: (n) => `გამოყენებული კუპონები: ${n}.`,
+  kk: (n) => `Қолданылған купон: ${n}.`,
+  th: (n) => `ใช้คูปองแล้ว: ${n}`,
   en: (n) => `Coupons applied: ${n}.`,
 };
 const REF_TEXT = {
@@ -304,7 +432,23 @@ const REF_TEXT = {
   ko: {
     welcome: "🎁 친구의 초대로 오셨어요 — 첫 구독 결제에 쓸 수 있는 −5% 쿠폰을 드려요. 앱에서 확인하세요: 설정 → 구독.",
     earned: (n: number) => `🎉 친구가 내 링크로 구독했어요 — −5% 쿠폰을 받았어요. 사용 가능한 쿠폰: ${n}장.\n사용 방법: 앱 → 설정 → 구독.`,
+  },  fi: {
+    welcome: "🎁 Tulit ystävän kutsulla – saat −5 %:n kupongin ensimmäiseen tilausmaksuusi. Löydät sen sovelluksesta: Asetukset → Tilaus.",
+    earned: (n: number) => `🎉 Ystäväsi tilasi linkkisi kautta – sait −5 %:n kupongin. Käytettävissä olevat kupongit: ${n}.\nKäytä se: sovellus → Asetukset → Tilaus.`,
   },
+  ka: {
+    welcome: "🎁 თქვენ მეგობრის მოწვევით მოხვედით — პირველ გადახდაზე −5%-იანი კუპონი გეკუთვნით. ის აპლიკაციაშია: პარამეტრები → გამოწერა.",
+    earned: (n: number) => `🎉 თქვენმა მეგობარმა თქვენი ბმულით გამოიწერა — მიიღეთ −5%-იანი კუპონი. ხელმისაწვდომი კუპონები: ${n}.\nგამოყენება: აპლიკაცია → პარამეტრები → გამოწერა.`,
+  },
+  kk: {
+    welcome: "🎁 Сіз досыңыздың шақыруымен келдіңіз — жазылымның алғашқы төлеміне −5% купон. Ол қосымшада: Баптаулар → Жазылым.",
+    earned: (n: number) => `🎉 Досыңыз сіздің сілтемеңізбен жазылым рәсімдеді — сізге −5% купон берілді. Қолжетімді купон: ${n}.\nҚолдану: қосымша → Баптаулар → Жазылым.`,
+  },
+  th: {
+    welcome: "🎁 คุณมาตามคำชวนของเพื่อน — ได้คูปอง −5% สำหรับการจ่ายค่าสมาชิกครั้งแรก ดูได้ในแอป: ตั้งค่า → สมาชิก",
+    earned: (n: number) => `🎉 เพื่อนสมัครสมาชิกผ่านลิงก์ของคุณ — คุณได้คูปอง −5% คูปองที่มี: ${n}\nวิธีใช้: แอป → ตั้งค่า → สมาชิก`,
+  },
+
   en: {
     welcome: "🎁 You joined through a friend’s invite — you get a −5% coupon for your first subscription payment. Find it in the app: Settings → Subscription.",
     earned: (n: number) => `🎉 Your friend subscribed through your link — you’ve earned a −5% coupon. Coupons available: ${n}.\nUse it: app → Settings → Subscription.`,
@@ -318,12 +462,16 @@ const GROUP_CODES: Record<Lang, string> = {
   sv: "Koder till vänner (aktiveras i appen: Prenumeration → Prenumerationskod; de visas också där):",
   tr: "Arkadaşlar için kodlar (uygulamada etkinleştirilir: Abonelik → Abonelik kodu; orada da görünür):",
   ko: "친구용 코드 (앱에서 활성화: 구독 → 구독 코드, 그곳에서도 볼 수 있어요):",
+  fi: "Koodit ystäville (aktivoidaan sovelluksessa: Tilaus → Tilauskoodi; ne näkyvät myös siellä):",
+  ka: "კოდები მეგობრებისთვის (აქტიურდება აპლიკაციაში: გამოწერა → გამოწერის კოდი; იქვე ჩანს):",
+  kk: "Достарға арналған кодтар (қосымшада белсендіріледі: Жазылым → Жазылым коды; сонда көрінеді):",
+  th: "รหัสสำหรับเพื่อน (เปิดใช้ในแอป: สมาชิก → รหัสสมาชิก และดูได้ที่นั่นด้วย):",
   en: "Codes for friends (activate in the app: Subscription → Subscription code; also listed there):",
 };
 
 // Язык сообщений бота: язык интерфейса Telegram (ru / hy / uz / sv / tr), иначе английский
 export function asLang(v: unknown): Lang {
-  return v === "hy" || v === "uz" || v === "sv" || v === "tr" || v === "ko" || v === "en" ? v : "ru";
+  return v === "hy" || v === "uz" || v === "sv" || v === "tr" || v === "ko" || v === "fi" || v === "ka" || v === "kk" || v === "th" || v === "en" ? v : "ru";
 }
 function langOf(code?: string): Lang {
   if (!code) return "ru";
@@ -332,6 +480,10 @@ function langOf(code?: string): Lang {
   if (code.startsWith("sv")) return "sv";
   if (code.startsWith("tr")) return "tr";
   if (code.startsWith("ko")) return "ko";
+  if (code.startsWith("fi")) return "fi";
+  if (code.startsWith("ka")) return "ka";
+  if (code.startsWith("kk")) return "kk";
+  if (code.startsWith("th")) return "th";
   if (code.startsWith("ru")) return "ru";
   return "en";
 }
@@ -340,24 +492,36 @@ function langOf(code?: string): Lang {
 type CourseNames = { flag: string; tz: string; acc: Record<Lang, string>; gen: Record<Lang, string> };
 const COURSE: Record<string, CourseNames> = {
   hy: { flag: "🇦🇲", tz: "Asia/Yerevan",
-        acc: { ru: "армянский", hy: "հայերեն", uz: "arman tilini", sv: "armeniska", tr: "Ermenice", ko: "아르메니아어", en: "Armenian" },
-        gen: { ru: "армянского", hy: "հայերենի", uz: "Arman tilidan", sv: "armeniska", tr: "Ermenice", ko: "아르메니아어", en: "Armenian" } },
+        acc: { ru: "армянский", hy: "հայերեն", uz: "arman tilini", sv: "armeniska", tr: "Ermenice", ko: "아르메니아어", fi: "armeniaa", ka: "სომხური", kk: "армян тілін", th: "ภาษาอาร์เมเนีย", en: "Armenian" },
+        gen: { ru: "армянского", hy: "հայերենի", uz: "Arman tilidan", sv: "armeniska", tr: "Ermenice", ko: "아르메니아어", fi: "armenian", ka: "სომხურის", kk: "армян тілінің", th: "ภาษาอาร์เมเนีย", en: "Armenian" } },
   uz: { flag: "🇺🇿", tz: "Asia/Tashkent",
-        acc: { ru: "узбекский", hy: "ուզբեկերեն", uz: "oʻzbek tilini", sv: "uzbekiska", tr: "Özbekçe", ko: "우즈베크어", en: "Uzbek" },
-        gen: { ru: "узбекского", hy: "ուզբեկերենի", uz: "Oʻzbek tilidan", sv: "uzbekiska", tr: "Özbekçe", ko: "우즈베크어", en: "Uzbek" } },
+        acc: { ru: "узбекский", hy: "ուզբեկերեն", uz: "oʻzbek tilini", sv: "uzbekiska", tr: "Özbekçe", ko: "우즈베크어", fi: "uzbekkiä", ka: "უზბეკური", kk: "өзбек тілін", th: "ภาษาอุซเบก", en: "Uzbek" },
+        gen: { ru: "узбекского", hy: "ուզբեկերենի", uz: "Oʻzbek tilidan", sv: "uzbekiska", tr: "Özbekçe", ko: "우즈베크어", fi: "uzbekin", ka: "უზბეკურის", kk: "өзбек тілінің", th: "ภาษาอุซเบก", en: "Uzbek" } },
   sv: { flag: "🇸🇪", tz: "Europe/Stockholm",
-        acc: { ru: "шведский", hy: "շվեդերեն", uz: "shved tilini", sv: "svenska", tr: "İsveççe", ko: "스웨덴어", en: "Swedish" },
-        gen: { ru: "шведского", hy: "շվեդերենի", uz: "Shved tilidan", sv: "svenska", tr: "İsveççe", ko: "스웨덴어", en: "Swedish" } },
+        acc: { ru: "шведский", hy: "շվեդերեն", uz: "shved tilini", sv: "svenska", tr: "İsveççe", ko: "스웨덴어", fi: "ruotsia", ka: "შვედური", kk: "швед тілін", th: "ภาษาสวีเดน", en: "Swedish" },
+        gen: { ru: "шведского", hy: "շվեդերենի", uz: "Shved tilidan", sv: "svenska", tr: "İsveççe", ko: "스웨덴어", fi: "ruotsin", ka: "შვედურის", kk: "швед тілінің", th: "ภาษาสวีเดน", en: "Swedish" } },
   tr: { flag: "🇹🇷", tz: "Europe/Istanbul",
-        acc: { ru: "турецкий", hy: "թուրքերեն", uz: "turk tilini", sv: "turkiska", tr: "Türkçe", ko: "튀르키예어", en: "Turkish" },
-        gen: { ru: "турецкого", hy: "թուրքերենի", uz: "Turk tilidan", sv: "turkiska", tr: "Türkçe", ko: "튀르키예어", en: "Turkish" } },
+        acc: { ru: "турецкий", hy: "թուրքերեն", uz: "turk tilini", sv: "turkiska", tr: "Türkçe", ko: "튀르키예어", fi: "turkkia", ka: "თურქული", kk: "түрік тілін", th: "ภาษาตุรกี", en: "Turkish" },
+        gen: { ru: "турецкого", hy: "թուրքերենի", uz: "Turk tilidan", sv: "turkiska", tr: "Türkçe", ko: "튀르키예어", fi: "turkin", ka: "თურქულის", kk: "түрік тілінің", th: "ภาษาตุรกี", en: "Turkish" } },
   ko: { flag: "🇰🇷", tz: "Asia/Seoul",
-        acc: { ru: "корейский", hy: "կորեերեն", uz: "koreys tilini", sv: "koreanska", tr: "Korece", ko: "한국어", en: "Korean" },
-        gen: { ru: "корейского", hy: "կորեերենի", uz: "Koreys tilidan", sv: "koreanska", tr: "Korece", ko: "한국어", en: "Korean" } },
+        acc: { ru: "корейский", hy: "կորեերեն", uz: "koreys tilini", sv: "koreanska", tr: "Korece", ko: "한국어", fi: "koreaa", ka: "კორეული", kk: "корей тілін", th: "ภาษาเกาหลี", en: "Korean" },
+        gen: { ru: "корейского", hy: "կորեերենի", uz: "Koreys tilidan", sv: "koreanska", tr: "Korece", ko: "한국어", fi: "korean", ka: "კორეულის", kk: "корей тілінің", th: "ภาษาเกาหลี", en: "Korean" } },
+  fi: { flag: "🇫🇮", tz: "Europe/Helsinki",
+        acc: { ru: "финский", hy: "ֆիններեն", uz: "fin tilini", sv: "finska", tr: "Fince", ko: "핀란드어", fi: "suomea", ka: "ფინური", kk: "фин тілін", th: "ภาษาฟินแลนด์", en: "Finnish" },
+        gen: { ru: "финского", hy: "ֆիններենի", uz: "Fin tilidan", sv: "finska", tr: "Fince", ko: "핀란드어", fi: "suomen", ka: "ფინურის", kk: "фин тілінің", th: "ภาษาฟินแลนด์", en: "Finnish" } },
+  ka: { flag: "🇬🇪", tz: "Asia/Tbilisi",
+        acc: { ru: "грузинский", hy: "վրացերեն", uz: "gruzin tilini", sv: "georgiska", tr: "Gürcüce", ko: "조지아어", fi: "georgiaa", ka: "ქართული", kk: "грузин тілін", th: "ภาษาจอร์เจีย", en: "Georgian" },
+        gen: { ru: "грузинского", hy: "վրացերենի", uz: "Gruzin tilidan", sv: "georgiska", tr: "Gürcüce", ko: "조지아어", fi: "georgian", ka: "ქართულის", kk: "грузин тілінің", th: "ภาษาจอร์เจีย", en: "Georgian" } },
+  kk: { flag: "🇰🇿", tz: "Asia/Almaty",
+        acc: { ru: "казахский", hy: "ղազախերեն", uz: "qozoq tilini", sv: "kazakiska", tr: "Kazakça", ko: "카자흐어", fi: "kazakkia", ka: "ყაზახური", kk: "қазақ тілін", th: "ภาษาคาซัค", en: "Kazakh" },
+        gen: { ru: "казахского", hy: "ղազախերենի", uz: "Qozoq tilidan", sv: "kazakiska", tr: "Kazakça", ko: "카자흐어", fi: "kazakin", ka: "ყაზახურის", kk: "қазақ тілінің", th: "ภาษาคาซัค", en: "Kazakh" } },
+  th: { flag: "🇹🇭", tz: "Asia/Bangkok",
+        acc: { ru: "тайский", hy: "թայերեն", uz: "tay tilini", sv: "thailändska", tr: "Tayca", ko: "태국어", fi: "thaita", ka: "ტაილანდური", kk: "тай тілін", th: "ภาษาไทย", en: "Thai" },
+        gen: { ru: "тайского", hy: "թայերենի", uz: "Tay tilidan", sv: "thailändska", tr: "Tayca", ko: "태국어", fi: "thain", ka: "ტაილანდურის", kk: "тай тілінің", th: "ภาษาไทย", en: "Thai" } },
 };
 const NO_COURSE: CourseNames = { flag: "🌍", tz: "Asia/Tashkent",
-  acc: { ru: "языки", hy: "լեզուներ", uz: "tillarni", sv: "språk", tr: "dil", ko: "언어", en: "languages" },
-  gen: { ru: "языка", hy: "լեզվի", uz: "Til", sv: "språk", tr: "dil", ko: "언어", en: "language" } };
+  acc: { ru: "языки", hy: "լեզուներ", uz: "tillarni", sv: "språk", tr: "dil", ko: "언어", fi: "kieliä", ka: "ენებს", kk: "тілдерді", th: "ภาษา", en: "languages" },
+  gen: { ru: "языка", hy: "լեզվի", uz: "Til", sv: "språk", tr: "dil", ko: "언어", fi: "kielen", ka: "ენის", kk: "тілдің", th: "ภาษา", en: "language" } };
 export const courseOf = (schema: string): CourseNames => COURSE[schema] ?? NO_COURSE;
 
 function escapeHtml(s: string): string {
@@ -391,7 +555,7 @@ function json(body: unknown, status = 200): Response {
 
 function formatDate(iso: string, lang: Lang, tz = "Asia/Tashkent"): string {
   try {
-    return new Date(iso).toLocaleDateString(lang === "en" ? "en-GB" : lang === "hy" ? "hy-AM" : lang === "uz" ? "uz-Latn-UZ" : lang === "sv" ? "sv-SE" : lang === "tr" ? "tr-TR" : lang === "ko" ? "ko-KR" : "ru-RU", { timeZone: tz });
+    return new Date(iso).toLocaleDateString(lang === "en" ? "en-GB" : lang === "hy" ? "hy-AM" : lang === "uz" ? "uz-Latn-UZ" : lang === "sv" ? "sv-SE" : lang === "tr" ? "tr-TR" : lang === "ko" ? "ko-KR" : lang === "fi" ? "fi-FI" : lang === "ka" ? "ka-GE" : lang === "kk" ? "kk-KZ" : lang === "th" ? "th-TH-u-ca-gregory" : "ru-RU", { timeZone: tz });
   } catch {
     return iso.slice(0, 10);
   }
@@ -498,6 +662,10 @@ const SHARE_TEXT: Record<Lang, { caption: (link: string, c: CourseNames) => stri
   sv: { caption: (l, c) => `Jag lär mig ${c.acc.sv} i Telegram – häng med! ${c.flag}\nMed min länk får du 5 % rabatt på prenumerationen:\n${l}`, button: (c) => `Lär dig ${c.acc.sv}` },
   tr: { caption: (l, c) => `Telegram’da ${c.acc.tr} öğreniyorum — sen de katıl! ${c.flag}\nBağlantımla aboneliğe %5 indirim:\n${l}`, button: (c) => `${c.acc.tr} öğren` },
   ko: { caption: (l, c) => `텔레그램에서 ${c.acc.ko}를 배우고 있어요 — 같이 해요! ${c.flag}\n내 링크로 가입하면 구독 5% 할인:\n${l}`, button: (c) => `${c.acc.ko} 배우기` },
+  fi: { caption: (l, c) => `Opiskelen ${c.acc.fi} Telegramissa – tule mukaan! ${c.flag}\nLinkilläni saat tilauksesta 5 %:n alennuksen:\n${l}`, button: (c) => `Opiskele ${c.acc.fi}` },
+  ka: { caption: (l, c) => `Telegram-ში ${c.acc.ka.endsWith("ი") ? c.acc.ka.slice(0, -1) + " ენას" : c.acc.ka} ვსწავლობ — შემოგვიერთდი! ${c.flag}\nჩემი ბმულით გამოწერაზე 5%-იანი ფასდაკლებაა:\n${l}`, button: () => "სწავლის დაწყება" },
+  kk: { caption: (l, c) => `Telegram-да ${c.acc.kk} үйреніп жүрмін — қосыл! ${c.flag}\nМенің сілтемем бойынша жазылымға 5% жеңілдік:\n${l}`, button: () => "Үйренуді бастау" },
+  th: { caption: (l, c) => `ฉันเรียน${c.acc.th}ใน Telegram มาเรียนด้วยกัน! ${c.flag}\nลิงก์ของฉันให้ส่วนลดสมาชิก 5%:\n${l}`, button: (c) => `เรียน${c.acc.th}` },
   en: { caption: (l, c) => `I’m learning ${c.acc.en} in Telegram — join me! ${c.flag}\nMy link gives you 5% off a subscription:\n${l}`, button: (c) => `Learn ${c.acc.en}` },
 };
 export function shareImageUrl(appUrl: string, image: string, lang: Lang): string {
@@ -699,6 +867,10 @@ const KIDS_RESET: Record<Lang, (code: string) => string> = {
   sv: (c) => `Kod för att återställa barnlägets PIN-kod: ${c}\nGäller i 15 minuter. Om du inte bad om den kan du strunta i det här.`,
   tr: (c) => `Çocuk modu PIN kodunu sıfırlama kodu: ${c}\n15 dakika geçerlidir. Siz istemediyseniz bu mesajı dikkate almayın.`,
   ko: (c) => `어린이 모드 PIN 재설정 코드: ${c}\n15분 동안 유효해요. 요청하지 않았다면 이 메시지를 무시하세요.`,
+  fi: (c) => `Lapsitilan PIN-koodin palautuskoodi: ${c}\nVoimassa 15 minuuttia. Jos et pyytänyt sitä, voit jättää tämän viestin huomiotta.`,
+  ka: (c) => `საბავშვო რეჟიმის PIN-კოდის აღდგენის კოდი: ${c}\nმოქმედებს 15 წუთი. თუ არ მოგითხოვიათ — უბრალოდ ყურადღება არ მიაქციოთ.`,
+  kk: (c) => `Балалар режимінің ПИН-кодын қалпына келтіру коды: ${c}\n15 минут жарамды. Егер сіз сұрамаған болсаңыз — жай ғана жауап бермеңіз.`,
+  th: (c) => `รหัสรีเซ็ตรหัส PIN โหมดเด็ก: ${c}\nใช้ได้ 15 นาที ถ้าคุณไม่ได้ขอ ไม่ต้องสนใจข้อความนี้`,
   en: (c) => `Code to reset the kids mode PIN: ${c}\nValid for 15 minutes. If you did not ask for it, just ignore this message.`,
 };
 async function kidsReset(req: Request, token: string): Promise<Response> {
@@ -852,7 +1024,55 @@ const REMIND = {
     subEnd: (tier: string, date: string) => `「${tier}」 구독이 ${date}에 끝나요. 앱에서 연장할 수 있어요: 설정 → 구독.`,
     open: "앱 열기",
     tiers: { basic: "베이직", advanced: "어드밴스드" } as Record<string, string>,
+  },  fi: {
+    hi: (name: string) => `Hei${name ? `, ${name}` : ""}! 👋`,
+    due: (n: number) => `Tänään ${n} sanaa odottaa kertausta. 10 minuuttia – ja ne pysyvät muistissa.`,
+    fresh: "On aika opiskella uusia sanoja – yksi harjoituskerta kestää noin 10 minuuttia.",
+    first: (c: CourseNames) => `Aloita ensimmäinen ${c.gen.fi} oppituntisi – noin 10 minuuttia.`,
+    rdToday: "Tänään on perjantai, kertauspäivä: ensin kerrataan, sitten uudet sanat avautuvat.",
+    rdTomorrow: "Huomenna on perjantai, kertauspäivä.",
+    off: "Muuta aikaa tai poista muistutukset käytöstä: sovelluksen Asetukset.",
+    subEnd: (tier: string, date: string) => `Tilauksesi ${tier} päättyy ${date}. Voit jatkaa sitä sovelluksessa: Asetukset → Tilaus.`,
+    open: "Avaa sovellus",
+    tiers: { basic: "Perus", advanced: "Laaja" } as Record<string, string>,
   },
+  ka: {
+    hi: (name: string) => `გამარჯობა${name ? `, ${name}` : ""}! 👋`,
+    due: (n: number) => `დღეს გასამეორებლად ${n} სიტყვა გელოდებათ. 10 წუთი — და ისინი მეხსიერებაში დარჩება.`,
+    fresh: "ახალი სიტყვების სწავლის დროა — ერთი მეცადინეობა დაახლოებით 10 წუთს გრძელდება.",
+    first: (c: CourseNames) => `დაიწყეთ ${c.gen.ka} პირველი გაკვეთილი — დაახლოებით 10 წუთი.`,
+    rdToday: "დღეს პარასკევია, გამეორების დღე: ჯერ ვიმეორებთ, მერე ახალი სიტყვები გაიხსნება.",
+    rdTomorrow: "ხვალ პარასკევია, გამეორების დღე.",
+    off: "დროის შეცვლა ან შეხსენებების გამორთვა: აპლიკაციის პარამეტრები.",
+    subEnd: (tier: string, date: string) => `გამოწერა „${tier}“ მთავრდება ${date}. მისი გაგრძელება აპლიკაციაში შეიძლება: პარამეტრები → გამოწერა.`,
+    open: "აპლიკაციის გახსნა",
+    tiers: { basic: "საბაზისო", advanced: "გაფართოებული" } as Record<string, string>,
+  },
+  kk: {
+    hi: (name: string) => `Сәлем${name ? `, ${name}` : ""}! 👋`,
+    due: (n: number) => `Бүгін ${n} сөз қайталауды күтіп тұр. 10 минут — және олар есіңізде қалады.`,
+    fresh: "Жаңа сөздер үйренетін кез келді — сабақ шамамен 10 минут алады.",
+    first: (c: CourseNames) => `${c.gen.kk[0].toUpperCase() + c.gen.kk.slice(1)} алғашқы сабағын бастаңыз — шамамен 10 минут.`,
+    rdToday: "Бүгін жұма — қайталау күні: алдымен үйренгенді қайталаймыз, сосын жаңа сөздер ашылады.",
+    rdTomorrow: "Ертең жұма — қайталау күні.",
+    off: "Уақытты өзгерту не еске салуды өшіру: қосымшадағы Баптаулар.",
+    subEnd: (tier: string, date: string) => `«${tier}» жазылымы ${date} аяқталады. Қосымшада ұзартуға болады: Баптаулар → Жазылым.`,
+    open: "Қосымшаны ашу",
+    tiers: { basic: "Базалық", advanced: "Кеңейтілген" } as Record<string, string>,
+  },
+  th: {
+    hi: (name: string) => `สวัสดี${name ? ` ${name}` : ""}! 👋`,
+    due: (n: number) => `วันนี้มีคำรอทบทวน ${n} คำ แค่ 10 นาทีก็จำได้แน่น`,
+    fresh: "ได้เวลาเรียนคำใหม่แล้ว บทเรียนหนึ่งใช้เวลาราว 10 นาที",
+    first: (c: CourseNames) => `เริ่มบทเรียนแรกของ${c.gen.th} ใช้เวลาราว 10 นาที`,
+    rdToday: "วันนี้วันศุกร์ วันทบทวน: ทบทวนก่อน แล้วคำใหม่จะเปิด",
+    rdTomorrow: "พรุ่งนี้วันศุกร์ วันทบทวน",
+    off: "เปลี่ยนเวลาหรือปิดการเตือน: ตั้งค่าในแอป",
+    subEnd: (tier: string, date: string) => `แพ็กเกจ${tier}จะหมดวันที่ ${date} ต่ออายุได้ในแอป: ตั้งค่า → สมาชิก`,
+    open: "เปิดแอป",
+    tiers: { basic: "พื้นฐาน", advanced: "ขั้นสูง" } as Record<string, string>,
+  },
+
   en: {
     hi: (name: string) => `Hi${name ? `, ${name}` : ""}! 👋`,
     due: (n: number) => `${n} ${n === 1 ? "word is" : "words are"} waiting for review today. 10 minutes — and they stay in your memory.`,

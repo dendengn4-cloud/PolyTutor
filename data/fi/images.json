@@ -1,0 +1,799 @@
+{
+ "history": {
+  "1": [
+   {
+    "q": "Astuvansalmi rock paintings",
+    "must": [
+     "astuvansalmi"
+    ],
+    "caption_ru": "Наскальные рисунки Астувансалми",
+    "caption_uz": "Astuvansalmen kalliomaalaukset",
+    "caption_en": "The Astuvansalmi rock paintings"
+   }
+  ],
+  "2": [
+   {
+    "q": "Sammallahdenmaki cairn",
+    "must": [
+     "sammallahdenm"
+    ],
+    "caption_ru": "Курган Саммаллахденмяки",
+    "caption_uz": "Sammallahdenmäen hautaraunio",
+    "caption_en": "A cairn at Sammallahdenmäki"
+   }
+  ],
+  "3": [
+   {
+    "q": "Turku Cathedral",
+    "must": [
+     "turku cathedral",
+     "turun tuomiokirkko"
+    ],
+    "caption_ru": "Кафедральный собор Турку",
+    "caption_uz": "Turun tuomiokirkko",
+    "caption_en": "Turku Cathedral"
+   }
+  ],
+  "4": [
+   {
+    "q": "Olavinlinna castle",
+    "must": [
+     "olavinlinna"
+    ],
+    "caption_ru": "Крепость Олавинлинна",
+    "caption_uz": "Olavinlinna",
+    "caption_en": "Olavinlinna Castle"
+   }
+  ],
+  "5": [
+   {
+    "q": "Mikael Agricola statue",
+    "must": [
+     "agricola"
+    ],
+    "caption_ru": "Микаэль Агрикола",
+    "caption_uz": "Mikael Agricola",
+    "caption_en": "Mikael Agricola"
+   }
+  ],
+  "6": [
+   {
+    "q": "Per Brahe statue Turku",
+    "must": [
+     "brahe"
+    ],
+    "caption_ru": "Памятник Перу Брахе в Турку",
+    "caption_uz": "Pietari Brahen patsas Turussa",
+    "caption_en": "The statue of Per Brahe in Turku"
+   }
+  ],
+  "7": [
+   {
+    "q": "Suomenlinna fortress",
+    "must": [
+     "suomenlinna"
+    ],
+    "caption_ru": "Крепость Суоменлинна",
+    "caption_uz": "Suomenlinna",
+    "caption_en": "Suomenlinna fortress"
+   }
+  ],
+  "8": [
+   {
+    "q": "Porvoo Cathedral",
+    "must": [
+     "porvoo"
+    ],
+    "caption_ru": "Кафедральный собор Порвоо",
+    "caption_uz": "Porvoon tuomiokirkko",
+    "caption_en": "Porvoo Cathedral"
+   }
+  ],
+  "9": [
+   {
+    "q": "Helsinki Senate Square cathedral",
+    "must": [
+     "senate square",
+     "senaatintori"
+    ],
+    "caption_ru": "Сенатская площадь в Хельсинки",
+    "caption_uz": "Helsingin Senaatintori",
+    "caption_en": "Senate Square in Helsinki"
+   }
+  ],
+  "10": [
+   {
+    "q": "Elias Lonnrot portrait",
+    "must": [
+     "lönnrot",
+     "lonnrot"
+    ],
+    "caption_ru": "Элиас Лённрот",
+    "caption_uz": "Elias Lönnrot",
+    "caption_en": "Elias Lönnrot"
+   }
+  ],
+  "11": [
+   {
+    "q": "Eetu Isto Hyokkays painting",
+    "must": [
+     "hyökkäys",
+     "hyokkays",
+     "isto"
+    ],
+    "caption_ru": "Картина «Нападение» Эету Исто",
+    "caption_uz": "Eetu Iston Hyökkäys",
+    "caption_en": "The Attack by Eetu Isto"
+   }
+  ],
+  "12": [
+   {
+    "q": "Finnish Declaration of Independence 1917",
+    "must": [
+     "independence",
+     "itsenäisyysjulistus"
+    ],
+    "caption_ru": "Декларация независимости 1917 г.",
+    "caption_uz": "Itsenäisyysjulistus 1917",
+    "caption_en": "The Declaration of Independence 1917"
+   }
+  ],
+  "13": [
+   {
+    "q": "Tampere 1918 battle ruins",
+    "must": [
+     "tampere"
+    ],
+    "caption_ru": "Тампере после боёв 1918 г.",
+    "caption_uz": "Tampere vuoden 1918 taistelujen jälkeen",
+    "caption_en": "Tampere after the battles of 1918"
+   }
+  ],
+  "14": [
+   {
+    "q": "Kaarlo Juho Stahlberg",
+    "must": [
+     "ståhlberg",
+     "stahlberg"
+    ],
+    "caption_ru": "К. Ю. Стольберг",
+    "caption_uz": "K. J. Ståhlberg",
+    "caption_en": "K. J. Ståhlberg"
+   }
+  ],
+  "15": [
+   {
+    "q": "Winter War Finnish ski troops",
+    "must": [
+     "winter war",
+     "talvisota"
+    ],
+    "caption_ru": "Финские лыжники в Зимнюю войну",
+    "caption_uz": "Suomalaisia hiihtojoukkoja talvisodassa",
+    "caption_en": "Finnish ski troops in the Winter War"
+   }
+  ],
+  "16": [
+   {
+    "q": "Rovaniemi 1944 destroyed",
+    "must": [
+     "rovaniemi"
+    ],
+    "caption_ru": "Рованиеми после Лапландской войны",
+    "caption_uz": "Rovaniemi Lapin sodan jälkeen",
+    "caption_en": "Rovaniemi after the Lapland War"
+   }
+  ],
+  "17": [
+   {
+    "q": "1952 Summer Olympics Helsinki stadium",
+    "must": [
+     "olympic"
+    ],
+    "caption_ru": "Олимпийский стадион Хельсинки",
+    "caption_uz": "Helsingin Olympiastadion",
+    "caption_en": "Helsinki Olympic Stadium"
+   }
+  ],
+  "18": [
+   {
+    "q": "Urho Kekkonen",
+    "must": [
+     "kekkonen"
+    ],
+    "caption_ru": "Урхо Кекконен",
+    "caption_uz": "Urho Kekkonen",
+    "caption_en": "Urho Kekkonen"
+   }
+  ],
+  "19": [
+   {
+    "q": "Finnish comprehensive school classroom",
+    "must": [
+     "school",
+     "koulu"
+    ],
+    "caption_ru": "Финская школа",
+    "caption_uz": "Suomalainen koulu",
+    "caption_en": "A Finnish school"
+   }
+  ],
+  "20": [
+   {
+    "q": "Nokia 3310",
+    "must": [
+     "nokia"
+    ],
+    "caption_ru": "Телефон Nokia",
+    "caption_uz": "Nokian puhelin",
+    "caption_en": "A Nokia phone"
+   }
+  ],
+  "21": [
+   {
+    "q": "Tarja Halonen",
+    "must": [
+     "halonen"
+    ],
+    "caption_ru": "Тарья Халонен",
+    "caption_uz": "Tarja Halonen",
+    "caption_en": "Tarja Halonen"
+   }
+  ],
+  "22": [
+   {
+    "q": "Flag of Finland NATO headquarters 2023",
+    "must": [
+     "finland",
+     "nato"
+    ],
+    "caption_ru": "Флаг Финляндии у штаб-квартиры НАТО",
+    "caption_uz": "Suomen lippu Naton päämajassa",
+    "caption_en": "The Finnish flag at NATO headquarters"
+   }
+  ]
+ },
+ "civics": {
+  "1": [
+   {
+    "q": "Flag of Finland",
+    "must": [
+     "flag"
+    ],
+    "caption_ru": "Флаг Финляндии",
+    "caption_uz": "Suomen lippu",
+    "caption_en": "The flag of Finland"
+   }
+  ],
+  "2": [
+   {
+    "q": "Presidential Palace Helsinki",
+    "must": [
+     "presidential palace",
+     "presidentinlinna"
+    ],
+    "caption_ru": "Президентский дворец",
+    "caption_uz": "Presidentinlinna",
+    "caption_en": "The Presidential Palace"
+   }
+  ],
+  "3": [
+   {
+    "q": "Parliament House Helsinki",
+    "must": [
+     "parliament",
+     "eduskuntatalo"
+    ],
+    "caption_ru": "Здание парламента",
+    "caption_uz": "Eduskuntatalo",
+    "caption_en": "Parliament House"
+   }
+  ],
+  "4": [
+   {
+    "q": "Government Palace Helsinki",
+    "must": [
+     "government palace",
+     "valtioneuvoston"
+    ],
+    "caption_ru": "Здание Государственного совета",
+    "caption_uz": "Valtioneuvoston linna",
+    "caption_en": "The Government Palace"
+   }
+  ],
+  "5": [
+   {
+    "q": "Supreme Court of Finland building",
+    "must": [
+     "supreme court",
+     "korkein oikeus"
+    ],
+    "caption_ru": "Верховный суд Финляндии",
+    "caption_uz": "Korkein oikeus",
+    "caption_en": "The Supreme Court of Finland"
+   }
+  ],
+  "6": [
+   {
+    "q": "Mariehamn Aland",
+    "must": [
+     "mariehamn"
+    ],
+    "caption_ru": "Мариехамн, Аландские острова",
+    "caption_uz": "Maarianhamina, Ahvenanmaa",
+    "caption_en": "Mariehamn, Åland"
+   }
+  ],
+  "7": [
+   {
+    "q": "Finnish police car",
+    "must": [
+     "police",
+     "poliisi"
+    ],
+    "caption_ru": "Полицейская машина",
+    "caption_uz": "Poliisiauto",
+    "caption_en": "A police car"
+   }
+  ],
+  "8": [
+   {
+    "q": "Helsinki office workers",
+    "must": [
+     "office",
+     "helsinki"
+    ],
+    "caption_ru": "Офис в Хельсинки",
+    "caption_uz": "Toimisto Helsingissä",
+    "caption_en": "An office in Helsinki"
+   }
+  ],
+  "9": [
+   {
+    "q": "Euro coins Finland",
+    "must": [
+     "euro"
+    ],
+    "caption_ru": "Финские евро",
+    "caption_uz": "Suomen eurot",
+    "caption_en": "Finnish euro coins"
+   }
+  ],
+  "10": [
+   {
+    "q": "Helsinki apartment buildings",
+    "must": [
+     "apartment",
+     "kerrostalo"
+    ],
+    "caption_ru": "Многоквартирные дома",
+    "caption_uz": "Kerrostaloja",
+    "caption_en": "Blocks of flats"
+   }
+  ],
+  "11": [
+   {
+    "q": "Finnish supermarket",
+    "must": [
+     "supermarket",
+     "market"
+    ],
+    "caption_ru": "Супермаркет",
+    "caption_uz": "Supermarket",
+    "caption_en": "A supermarket"
+   }
+  ],
+  "12": [
+   {
+    "q": "Finnish wedding church",
+    "must": [
+     "wedding"
+    ],
+    "caption_ru": "Свадьба в церкви",
+    "caption_uz": "Kirkkohäät",
+    "caption_en": "A church wedding"
+   }
+  ],
+  "13": [
+   {
+    "q": "Finnish passport",
+    "must": [
+     "passport"
+    ],
+    "caption_ru": "Финский паспорт",
+    "caption_uz": "Suomen passi",
+    "caption_en": "A Finnish passport"
+   }
+  ],
+  "14": [
+   {
+    "q": "Helsinki Central Station",
+    "must": [
+     "central station",
+     "rautatieasema"
+    ],
+    "caption_ru": "Вокзал Хельсинки",
+    "caption_uz": "Helsingin rautatieasema",
+    "caption_en": "Helsinki Central Station"
+   }
+  ],
+  "15": [
+   {
+    "q": "Kela office",
+    "must": [
+     "kela"
+    ],
+    "caption_ru": "Офис Kela",
+    "caption_uz": "Kelan toimisto",
+    "caption_en": "A Kela office"
+   }
+  ],
+  "16": [
+   {
+    "q": "Meilahti hospital Helsinki",
+    "must": [
+     "hospital",
+     "sairaala"
+    ],
+    "caption_ru": "Больница в Хельсинки",
+    "caption_uz": "Sairaala Helsingissä",
+    "caption_en": "A hospital in Helsinki"
+   }
+  ],
+  "17": [
+   {
+    "q": "Finnish primary school pupils",
+    "must": [
+     "school",
+     "pupils"
+    ],
+    "caption_ru": "Финские школьники",
+    "caption_uz": "Suomalaisia koululaisia",
+    "caption_en": "Finnish schoolchildren"
+   }
+  ],
+  "18": [
+   {
+    "q": "Helsinki Kamppi business",
+    "must": [
+     "kamppi"
+    ],
+    "caption_ru": "Деловой центр Кампи",
+    "caption_uz": "Kampin keskus",
+    "caption_en": "The Kamppi centre"
+   }
+  ],
+  "19": [
+   {
+    "q": "Helsinki Oodi library interior",
+    "must": [
+     "oodi"
+    ],
+    "caption_ru": "Библиотека «Оди»",
+    "caption_uz": "Keskustakirjasto Oodi",
+    "caption_en": "Oodi Central Library"
+   }
+  ],
+  "20": [
+   {
+    "q": "Bilingual street sign Helsinki Helsingfors",
+    "must": [
+     "street sign",
+     "helsingfors"
+    ],
+    "caption_ru": "Двуязычная табличка",
+    "caption_uz": "Kaksikielinen kyltti",
+    "caption_en": "A bilingual sign"
+   }
+  ],
+  "21": [
+   {
+    "q": "Uspenski Cathedral Helsinki",
+    "must": [
+     "uspenski"
+    ],
+    "caption_ru": "Успенский собор",
+    "caption_uz": "Uspenskin katedraali",
+    "caption_en": "Uspenski Cathedral"
+   }
+  ],
+  "22": [
+   {
+    "q": "Minna Canth statue Kuopio",
+    "must": [
+     "canth"
+    ],
+    "caption_ru": "Памятник Минне Кант",
+    "caption_uz": "Minna Canthin patsas",
+    "caption_en": "The Minna Canth statue"
+   }
+  ],
+  "23": [
+   {
+    "q": "Yle headquarters Pasila",
+    "must": [
+     "yle"
+    ],
+    "caption_ru": "Здание Yle",
+    "caption_uz": "Ylen pääkonttori",
+    "caption_en": "The Yle headquarters"
+   }
+  ],
+  "24": [
+   {
+    "q": "Finnish UN peacekeepers",
+    "must": [
+     "peacekeep",
+     "rauhanturva"
+    ],
+    "caption_ru": "Финские миротворцы",
+    "caption_uz": "Suomalaisia rauhanturvaajia",
+    "caption_en": "Finnish peacekeepers"
+   }
+  ]
+ },
+ "culture": {
+  "1": [
+   {
+    "q": "Finnish smoke sauna",
+    "must": [
+     "sauna"
+    ],
+    "caption_ru": "Финская сауна",
+    "caption_uz": "Suomalainen sauna",
+    "caption_en": "A Finnish sauna"
+   }
+  ],
+  "2": [
+   {
+    "q": "Karelian pasties",
+    "must": [
+     "karelian",
+     "karjalanpiira"
+    ],
+    "caption_ru": "Карельские пирожки",
+    "caption_uz": "Karjalanpiirakat",
+    "caption_en": "Karelian pasties"
+   }
+  ],
+  "3": [
+   {
+    "q": "Korvapuusti cinnamon bun",
+    "must": [
+     "korvapuusti",
+     "cinnamon"
+    ],
+    "caption_ru": "Булочки korvapuusti",
+    "caption_uz": "Korvapuustit",
+    "caption_en": "Korvapuusti buns"
+   }
+  ],
+  "4": [
+   {
+    "q": "Finnish lake cottage",
+    "must": [
+     "cottage",
+     "mökki",
+     "mokki"
+    ],
+    "caption_ru": "Финская дача у озера",
+    "caption_uz": "Mökki järven rannalla",
+    "caption_en": "A Finnish lakeside cottage"
+   },
+   {
+    "q": "Aurora borealis Lapland",
+    "must": [
+     "aurora"
+    ],
+    "caption_ru": "Северное сияние в Лапландии",
+    "caption_uz": "Revontulet Lapissa",
+    "caption_en": "The northern lights in Lapland"
+   }
+  ],
+  "5": [
+   {
+    "q": "Finnish bus stop winter",
+    "must": [
+     "bus stop"
+    ],
+    "caption_ru": "Остановка зимой",
+    "caption_uz": "Bussipysäkki talvella",
+    "caption_en": "A bus stop in winter"
+   }
+  ],
+  "6": [
+   {
+    "q": "Pesapallo game",
+    "must": [
+     "pesäpallo",
+     "pesapallo"
+    ],
+    "caption_ru": "Игра в песяпалло",
+    "caption_uz": "Pesäpallo-ottelu",
+    "caption_en": "A pesäpallo game"
+   }
+  ],
+  "7": [
+   {
+    "q": "Joulupukki Rovaniemi Santa Claus Village",
+    "must": [
+     "santa claus village",
+     "joulupukin"
+    ],
+    "caption_ru": "Деревня Санта-Клауса",
+    "caption_uz": "Joulupukin pajakylä",
+    "caption_en": "Santa Claus Village"
+   }
+  ],
+  "8": [
+   {
+    "q": "Mämmi Finnish Easter",
+    "must": [
+     "mämmi",
+     "mammi"
+    ],
+    "caption_ru": "Пасхальный десерт mämmi",
+    "caption_uz": "Mämmi",
+    "caption_en": "Mämmi, an Easter dessert"
+   }
+  ],
+  "9": [
+   {
+    "q": "Havis Amanda vappu cap",
+    "must": [
+     "havis amanda"
+    ],
+    "caption_ru": "Хавис Аманда в ваппу",
+    "caption_uz": "Havis Amanda vappuna",
+    "caption_en": "Havis Amanda on Vappu"
+   }
+  ],
+  "10": [
+   {
+    "q": "Juhannuskokko midsummer bonfire",
+    "must": [
+     "kokko",
+     "midsummer"
+    ],
+    "caption_ru": "Костёр Юханнуса",
+    "caption_uz": "Juhannuskokko",
+    "caption_en": "A Midsummer bonfire"
+   }
+  ],
+  "11": [
+   {
+    "q": "Runeberg torte",
+    "must": [
+     "runeberg"
+    ],
+    "caption_ru": "Пирожное Рунеберга",
+    "caption_uz": "Runebergintorttu",
+    "caption_en": "A Runeberg torte"
+   }
+  ],
+  "12": [
+   {
+    "q": "Laskiaispulla",
+    "must": [
+     "laskiaispulla"
+    ],
+    "caption_ru": "Булочка laskiaispulla",
+    "caption_uz": "Laskiaispulla",
+    "caption_en": "A laskiaispulla bun"
+   }
+  ],
+  "13": [
+   {
+    "q": "Finnish baby box",
+    "must": [
+     "baby box",
+     "maternity package",
+     "äitiyspakkaus"
+    ],
+    "caption_ru": "Материнская коробка",
+    "caption_uz": "Äitiyspakkaus",
+    "caption_en": "The maternity package"
+   }
+  ],
+  "14": [
+   {
+    "q": "Petajavesi Old Church",
+    "must": [
+     "petäjävesi",
+     "petajavesi"
+    ],
+    "caption_ru": "Церковь в Петяявеси",
+    "caption_uz": "Petäjäveden vanha kirkko",
+    "caption_en": "Petäjävesi Old Church"
+   }
+  ],
+  "15": [
+   {
+    "q": "Finnish student cap ylioppilaslakki",
+    "must": [
+     "student cap",
+     "ylioppilaslakki"
+    ],
+    "caption_ru": "Студенческая фуражка",
+    "caption_uz": "Ylioppilaslakki",
+    "caption_en": "A student cap"
+   }
+  ],
+  "16": [
+   {
+    "q": "Hietaniemi cemetery candles",
+    "must": [
+     "hietaniemi",
+     "cemetery"
+    ],
+    "caption_ru": "Свечи на кладбище",
+    "caption_uz": "Kynttilöitä hautausmaalla",
+    "caption_en": "Candles in a cemetery"
+   }
+  ],
+  "17": [
+   {
+    "q": "Akseli Gallen-Kallela Defense of the Sampo",
+    "must": [
+     "sampo"
+    ],
+    "caption_ru": "«Защита Сампо» Галлен-Каллелы",
+    "caption_uz": "Sammon puolustus",
+    "caption_en": "The Defence of the Sampo"
+   },
+   {
+    "q": "Kantele instrument",
+    "must": [
+     "kantele"
+    ],
+    "caption_ru": "Кантеле",
+    "caption_uz": "Kantele",
+    "caption_en": "The kantele"
+   }
+  ],
+  "18": [
+   {
+    "q": "Aleksis Kivi statue Helsinki",
+    "must": [
+     "kivi"
+    ],
+    "caption_ru": "Памятник Алексису Киви",
+    "caption_uz": "Aleksis Kiven patsas",
+    "caption_en": "The Aleksis Kivi statue"
+   }
+  ],
+  "19": [
+   {
+    "q": "Sibelius Monument Helsinki",
+    "must": [
+     "sibelius"
+    ],
+    "caption_ru": "Памятник Сибелиусу",
+    "caption_uz": "Sibelius-monumentti",
+    "caption_en": "The Sibelius Monument"
+   }
+  ],
+  "20": [
+   {
+    "q": "Paimio Sanatorium Aalto",
+    "must": [
+     "paimio"
+    ],
+    "caption_ru": "Санаторий в Паймио",
+    "caption_uz": "Paimion parantola",
+    "caption_en": "Paimio Sanatorium"
+   }
+  ],
+  "21": [
+   {
+    "q": "Old Rauma wooden houses",
+    "must": [
+     "rauma"
+    ],
+    "caption_ru": "Старая Раума",
+    "caption_uz": "Vanha Rauma",
+    "caption_en": "Old Rauma"
+   }
+  ]
+ }
+}

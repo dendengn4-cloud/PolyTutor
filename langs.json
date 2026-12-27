@@ -66,28 +66,62 @@
       },
       "timezone": "Asia/Seoul",
       "tts": "edge"
-    }
-  ],
-  "_comment_soon": "Языки, которые готовятся: показываются в выборе языка с пометкой «скоро» (без перехода). Картинка — app/public/avatars/<code>.jpg.",
-  "soon": [
+    },
     {
-      "code": "kk",
-      "flag": "🇰🇿",
+      "code": "fi",
+      "base": "finnish",
+      "enabled": true,
+      "flag": "🇫🇮",
       "name": {
-        "ru": "Казахский",
-        "en": "Kazakh",
-        "native": "Қазақша"
-      }
+        "ru": "Финский",
+        "en": "Finnish",
+        "native": "Suomi"
+      },
+      "timezone": "Europe/Helsinki",
+      "tts": "edge"
     },
     {
       "code": "ka",
+      "base": "georgian",
+      "enabled": true,
       "flag": "🇬🇪",
       "name": {
         "ru": "Грузинский",
         "en": "Georgian",
         "native": "ქართული"
-      }
+      },
+      "timezone": "Asia/Tbilisi",
+      "tts": "edge"
     },
+    {
+      "code": "kk",
+      "base": "kazakh",
+      "enabled": true,
+      "flag": "🇰🇿",
+      "name": {
+        "ru": "Казахский",
+        "en": "Kazakh",
+        "native": "Қазақша"
+      },
+      "timezone": "Asia/Almaty",
+      "tts": "edge"
+    },
+    {
+      "code": "th",
+      "base": "thai",
+      "enabled": false,
+      "flag": "🇹🇭",
+      "name": {
+        "ru": "Тайский",
+        "en": "Thai",
+        "native": "ภาษาไทย"
+      },
+      "timezone": "Asia/Bangkok",
+      "tts": "edge"
+    }
+  ],
+  "_comment_soon": "Языки, которые готовятся: показываются в выборе языка с пометкой «скоро» (без перехода). Картинка — app/public/avatars/<code>.jpg.",
+  "soon": [
     {
       "code": "th",
       "flag": "🇹🇭",

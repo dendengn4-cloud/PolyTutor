@@ -4,6 +4,7 @@ import { keyRu, keyUz, wordCount, uzSame } from './lang/normalize.js';
 import { picOf } from './pics/draw.js';
 import { currentLook } from './look.js';
 import { mergeTile, isLetterTile, tileBase, tileTail, SUBS, isInfinitive, verbStem, SUFFIX, COLLATE } from './lang/script.js';
+import * as SCRIPT_ALL from './lang/script.js';   // splitWords — у языков без пробелов между словами (тайский)
 // строчные/прописные — по правилам изучаемого языка (в турецком I ↔ ı, İ ↔ i); у остальных языков — как обычно
 const lower = (s) => String(s).toLocaleLowerCase(COLLATE);
 const upper = (s) => String(s).toLocaleUpperCase(COLLATE);
@@ -114,7 +115,8 @@ export function chipsOf(sentence) {
   const text = String(sentence).trim();
   const endMatch = text.match(/[.!?…։]+$/);
   const end = endMatch ? endMatch[0] : '';
-  const chips = text.slice(0, text.length - end.length).split(/\s+/)
+  const body = text.slice(0, text.length - end.length);
+  const chips = (SCRIPT_ALL.splitWords ? SCRIPT_ALL.splitWords(body) : body.split(/\s+/))
     .map((w) => w.replace(/^[«"“(]+|[»"”),;:.!?՝։]+$/g, ''))
     .filter((w) => keyUz(w) !== '');
   return { chips, end };

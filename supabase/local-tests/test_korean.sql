@@ -96,8 +96,15 @@ do $$ begin
   if (select timezone from public.profiles where id = 'a1a1a1a1-0000-0000-0000-000000000001') <> 'Asia/Seoul' then
     raise exception 'FAIL: часовой пояс по умолчанию'; end if;
   if not exists (select 1 from public.topics where name_uz like '구어. %') then raise exception 'FAIL: разговорные темы'; end if;
-  if (select count(*) from public.course_units where course_id = 'grammar' and example_pattern is not null) <> 41 then raise exception 'FAIL: шаблоны грамматики'; end if;
-  raise notice 'ok: часовой пояс, разговорные темы, шаблоны грамматики';
+  if (select count(*) from public.course_units where course_id = 'grammar' and example_pattern is not null) <> 49 then raise exception 'FAIL: шаблоны грамматики'; end if;
+  -- раздел «Ханча»: 8 тем (42–49), у каждой 6 вопросов и примеры из словаря по шаблону
+  if (select count(*) from public.course_units u join public.course_sections s on s.id = u.section_id
+       where u.course_id = 'grammar' and s.title_ru = 'Ханча') <> 8 then raise exception 'FAIL: раздел «Ханча»'; end if;
+  if (select count(*) from public.unit_tasks t join public.course_units u on u.id = t.unit_id
+       where u.course_id = 'grammar' and u.source_no between 42 and 49 and t.kind = 'choice') <> 48 then raise exception 'FAIL: вопросы по ханча'; end if;
+  if exists (select 1 from public.course_units u where u.course_id = 'grammar' and u.source_no between 42 and 49
+              and not exists (select 1 from public.examples e where e.uz ~ u.example_pattern)) then raise exception 'FAIL: нет примеров к теме о ханча'; end if;
+  raise notice 'ok: часовой пояс, разговорные темы, шаблоны грамматики, ханча';
 end $$;
 
 -- ---------------------------------------------------------------- формы глагола и частицы существительного
@@ -200,3 +207,33 @@ do $$ begin
   raise notice 'ok: сброс ПИН через бота';
 end $$;
 reset role;
+
+-- ---------------------------------------------------------------- пробный TOPIK (общий экзамен по языку)
+reset role;
+insert into public.profiles (id, tg_id, first_name, ui_lang) values ('a1a1a1a1-0000-0000-0000-0000000000f1', 990301, 'Topik', 'ru') on conflict do nothing;
+update public.unit_tasks set status = 'approved' where kind = 'choice' and unit_id in (select id from public.course_units where course_id = 'grammar');
+set role authenticated;
+set request.jwt.claim.sub = 'a1a1a1a1-0000-0000-0000-0000000000f1';
+do $$ declare i jsonb; begin
+  i := public.language_exam();
+  if jsonb_array_length(i->'parts') <> 2 or i->'parts'->1->>'code' <> 'II' then raise exception 'FAIL: описание TOPIK %', i; end if;
+  if public.language_exam('I')->>'error' <> 'locked_tier' then raise exception 'FAIL: TOPIK без подписки'; end if;
+end $$;
+reset role;
+insert into public.subscriptions (user_id, tier, starts_at, ends_at, source) values ('a1a1a1a1-0000-0000-0000-0000000000f1', 'advanced', now() - interval '1 day', now() + interval '1 day', 'manual');
+-- без set role: проверка читает unit_tasks; пользователь берётся из request.jwt.claim.sub
+do $$ declare e jsonb; q jsonb; p text; begin
+  foreach p in array array['I', 'II'] loop
+    e := public.language_exam(p);
+    if jsonb_array_length(e->'questions') <> 40 then raise exception 'FAIL: TOPIK % — вопросов %', p, jsonb_array_length(e->'questions'); end if;
+    for q in select * from jsonb_array_elements(e->'questions') loop
+      if jsonb_array_length(q->'o_ru') <> 4 or (q->>'c')::int not between 0 and 3 then raise exception 'FAIL: вопрос %', q; end if;
+      if (q->>'sec')::int = 2 and (q->>'full') <> replace(q->>'text', '＿＿＿', q->'o_ru'->>((q->>'c')::int)) then raise exception 'FAIL: пропуск %', q; end if;
+      if (q->>'sec')::int = 3 and exists (select 1 from public.course_units u where u.course_id = 'grammar' and u.source_no between 42 and 49
+          and q->>'p_ru' in (select prompt_ru from public.unit_tasks where unit_id = u.id)) then raise exception 'FAIL: ханча в TOPIK'; end if;
+    end loop;
+  end loop;
+  raise notice 'ok: пробный TOPIK (I и II по 40 вопросов)';
+end $$;
+reset role;
+delete from public.profiles where id = 'a1a1a1a1-0000-0000-0000-0000000000f1';

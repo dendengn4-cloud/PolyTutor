@@ -1,12 +1,27 @@
-// Пробный экзамен на гражданство (шведский курс обществознания): 40 случайных вопросов из тем курса,
-// для сдачи — 70% (как на первом medborgarskapsprovet, 28 из 40). Тренажёр: результат не сохраняется,
-// после каждого ответа — верный вариант и цитата из темы.
+// Пробный экзамен на гражданство (sv, ko, kk, hy, ka): вопросы курса обществознания (у части языков — и истории)
+// из civics_exam; число вопросов и порог сдачи задаёт функция языка (pass). Сначала экран с правилами и прошлыми
+// попытками, затем вопросы (examrun.js); после каждого ответа — верный вариант и цитата из темы; попытка сохраняется.
 import { rpc } from '../api.js';
 import { t, getLang, tierName } from '../i18n.js';
 import { h, mount, spinner, haptic } from '../ui.js';
 import { icon } from '../icons.js';
+import { runExam, reviewList, saveAttempt, loadAttempts, attemptsCard, resultIcon } from './examrun.js';
+
+const LL = () => (getLang() === 'en' ? 'en' : getLang() === 'ru' ? 'ru' : 'uz');   // uz — колонки изучаемого языка
 
 export async function renderExam(app) {
+  mount(spinner(t('loading')));
+  const att = await loadAttempts('civics');
+  mount(h('div', { class: 'screen' },
+    h('h1', {}, t('examTitle')),
+    h('p', {}, t('examShort')),
+    h('p', { class: 'small muted' }, t('examNote')),
+    attemptsCard(att['']),
+    h('button', { class: 'btn btn-big', type: 'button', onClick: () => start(app) }, t('examStart')),
+    h('button', { class: 'btn btn-secondary', type: 'button', onClick: () => app.back() }, t('back'))));
+}
+
+async function start(app) {
   mount(spinner(t('loading')));
   const data = await rpc('civics_exam');
   if (data.error === 'locked_tier') {
@@ -17,50 +32,30 @@ export async function renderExam(app) {
   }
   if (data.error) throw new Error(data.error);
   const qs = data.questions || [];
-  const L = getLang() === 'en' ? 'en' : getLang() === 'ru' ? 'ru' : 'uz';   // uz — колонки изучаемого языка
-  let i = 0, ok = 0;
-  const wrong = [];
-  const step = () => {
-    if (i >= qs.length) return finish();
-    const q = qs[i];
-    const opts = q[`o_${L}`] || q.o_ru;
-    let answered = false;
-    const fb = h('div', {});
-    const next = h('button', { class: 'btn btn-big', type: 'button', hidden: true, onClick: () => { i++; step(); } }, t('next'));
-    const buttons = opts.map((o, k) => h('button', { class: 'option', type: 'button', onClick: () => {
-      if (answered) return;
-      answered = true;
-      const right = k === q.c;
-      if (right) ok++; else wrong.push(q);
-      haptic(right ? 'success' : 'error');
-      buttons.forEach((b, n) => { b.disabled = true; if (n === q.c) b.classList.add('right'); else if (n === k) b.classList.add('wrong'); });
-      fb.replaceChildren(h('div', { class: `small ${right ? 'ok' : 'err'}` }, right ? t('examRight') : t('examWrong', opts[q.c])),
-        q.quote ? h('div', { class: 'quote small' }, icon('learn'), h('span', {}, `«${q.quote}»`)) : '');
-      next.hidden = false;
-    } }, o));
-    mount(h('div', { class: 'screen' },
-      h('div', { class: 'row' }, h('span', { class: 'muted small' }, `${i + 1}/${qs.length}`), h('span', { class: 'spacer' }),
-        h('span', { class: 'chip' }, t('examScore', ok))),
-      h('div', { class: 'track', style: { margin: '6px 0 12px' } }, h('div', { class: 'fill strong', style: { width: `${Math.round((i / qs.length) * 100)}%` } })),
-      h('div', { class: 'label' }, q[`unit_${L}`] || q.unit),
-      h('div', { class: 'card' }, h('p', {}, h('b', {}, q[`p_${L}`] || q.p_ru)), h('div', { class: 'options' }, buttons)),
-      fb, next));
-  };
-  const finish = () => {
-    const pct = qs.length ? ok / qs.length : 0;
-    const passed = pct >= (data.pass || 0.7);
-    haptic(passed ? 'success' : 'error');
-    mount(h('div', { class: 'screen' },
-      h('div', { class: 'card center-text' },
-        h('div', { class: 'result-icon' }, icon(passed ? 'trophy' : 'target')),
-        h('h2', {}, t(passed ? 'examPassed' : 'examFailed')),
-        h('p', {}, t('examResult', ok, qs.length, Math.round(pct * 100))),
-        h('p', { class: 'small muted' }, t('examNote'))),
-      wrong.length ? [h('h2', {}, t('examReview')), h('div', { class: 'card' }, wrong.map((q) => h('div', { class: 'pay-row' },
-        h('div', {}, h('b', {}, q[`p_${L}`] || q.p_ru), h('div', { class: 'small ok' }, (q[`o_${L}`] || q.o_ru)[q.c])))))] : null,
-      h('button', { class: 'btn', type: 'button', onClick: () => renderExam(app) }, t('examAgain')),
-      h('button', { class: 'btn btn-secondary', type: 'button', onClick: () => app.back() }, t('back'))));
-  };
   if (!qs.length) { mount(h('div', { class: 'screen' }, h('div', { class: 'card empty' }, h('p', {}, t('examEmpty'))))); return; }
-  step();
+  const L = LL();
+  const pass = data.pass || 0.7;
+  runExam({
+    qs, L,
+    label: (q) => q[`unit_${L}`] || q.unit,
+    content: (q) => h('p', {}, h('b', {}, q[`p_${L}`] || q.p_ru)),
+    after: (q) => (q.quote ? h('div', { class: 'quote small' }, icon('learn'), h('span', {}, `«${q.quote}»`)) : ''),
+    finish: async (res) => {
+      const pct = res.ok / res.total;
+      const passed = pct >= pass;
+      haptic(passed ? 'success' : 'error');
+      mount(spinner(t('loading')));
+      const att = await saveAttempt('civics', '', res, passed, null);
+      mount(h('div', { class: 'screen' },
+        h('div', { class: 'card center-text' },
+          resultIcon(passed),
+          h('h2', {}, t(passed ? 'examPassed' : 'examFailed')),
+          h('p', {}, t('examResultP', res.ok, res.total, Math.round(pct * 100), Math.round(pass * 100))),
+          h('p', { class: 'small muted' }, t('examNote'))),
+        att ? attemptsCard(att['']) : null,
+        reviewList(qs, res.answers, L, (q) => q[`p_${L}`] || q.p_ru),
+        h('button', { class: 'btn', type: 'button', onClick: () => start(app) }, t('examAgain')),
+        h('button', { class: 'btn btn-secondary', type: 'button', onClick: () => app.back() }, t('back'))));
+    },
+  });
 }

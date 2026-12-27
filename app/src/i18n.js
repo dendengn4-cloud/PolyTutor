@@ -1177,6 +1177,62 @@ Object.assign(en, {
   examEmpty: 'The questions are not ready yet.',
 });
 
+// ---------------------------------------------------------------- пробные экзамены: начало, попытки, досрочное завершение
+Object.assign(ru, {
+  examStart: 'Начать',
+  examFinish: 'Завершить',
+  examFinishSure: 'Завершить? Вопросы без ответа засчитаются как ошибки',
+  examBest: (p) => `Лучший результат: ${p}%`,
+  examAttempts: 'Ваши попытки',
+  examNoAttempts: 'Попыток пока не было',
+  examYour: (a) => `Ваш ответ: ${a}`,
+  examNoAnswer: 'без ответа',
+  examResultP: (a, b, p, need) => `${a} из ${b} — ${p}% (нужно ${need}%)`,
+  examMarkPass: 'сдан',
+  examMarkFail: 'не сдан',
+});
+Object.assign(en, {
+  examStart: 'Start',
+  examFinish: 'Finish',
+  examFinishSure: 'Finish now? Unanswered questions count as wrong',
+  examBest: (p) => `Best result: ${p}%`,
+  examAttempts: 'Your attempts',
+  examNoAttempts: 'No attempts yet',
+  examYour: (a) => `Your answer: ${a}`,
+  examNoAnswer: 'no answer',
+  examResultP: (a, b, p, need) => `${a} of ${b} — ${p}% (${need}% needed)`,
+  examMarkPass: 'passed',
+  examMarkFail: 'not passed',
+});
+
+// ---------------------------------------------------------------- пробный экзамен по языку (TOPIK, КАЗТЕСТ и т. п.)
+Object.assign(ru, {
+  lxTitle: 'Пробный экзамен по языку',
+  lxShort: 'Словарь и грамматика по уровням экзамена',
+  lxPick: 'Выберите уровень',
+  lxPartSub: (n, g) => `${n} вопросов · уровни: ${g}`,
+  lxSecVocab: 'Словарь',
+  lxSecFill: 'Слово в предложении',
+  lxSecGrammar: 'Грамматика',
+  lxHint: (w) => `Подсказка: ${w}`,
+  lxGrade: (g) => `Ваш уровень: ${g}`,
+  lxNoGrade: 'Пока ниже первого уровня',
+  lxResult: (a, b, p) => `${a} из ${b} — ${p}%`,
+});
+Object.assign(en, {
+  lxTitle: 'Practice language exam',
+  lxShort: 'Vocabulary and grammar by exam level',
+  lxPick: 'Choose a level',
+  lxPartSub: (n, g) => `${n} questions · levels: ${g}`,
+  lxSecVocab: 'Vocabulary',
+  lxSecFill: 'Word in a sentence',
+  lxSecGrammar: 'Grammar',
+  lxHint: (w) => `Hint: ${w}`,
+  lxGrade: (g) => `Your level: ${g}`,
+  lxNoGrade: 'Below the first level so far',
+  lxResult: (a, b, p) => `${a} of ${b} — ${p}%`,
+});
+
 // режим внимания (СДВГ): «Фокусировка» и «Максимальная фокусировка»
 Object.assign(ru, {
   focusTitle: "Режим внимания",
@@ -1440,6 +1496,6 @@ export function tierName(tier) {
 }
 // армянский формат даты — ДД.ММ.ГГГГ (как в ru-RU; hy-AM в части браузеров даёт М/Д/ГГГГ)
 export function formatDate(iso) {
-  const locale = lang === 'en' ? 'en-GB' : lang === 'hy' ? 'ru-RU' : lang === 'uz' ? 'uz-Latn-UZ' : lang === 'sv' ? 'sv-SE' : lang === 'tr' ? 'tr-TR' : lang === 'ko' ? 'ko-KR' : 'ru-RU';
+  const locale = lang === 'en' ? 'en-GB' : lang === 'hy' ? 'ru-RU' : lang === 'uz' ? 'uz-Latn-UZ' : lang === 'sv' ? 'sv-SE' : lang === 'tr' ? 'tr-TR' : lang === 'ko' ? 'ko-KR' : lang === 'fi' ? 'fi-FI' : lang === 'ka' ? 'ka-GE' : lang === 'kk' ? 'kk-KZ' : lang === 'th' ? 'th-TH-u-ca-gregory' : 'ru-RU';
   try { return new Date(iso).toLocaleDateString(locale); } catch { return String(iso).slice(0, 10); }
 }

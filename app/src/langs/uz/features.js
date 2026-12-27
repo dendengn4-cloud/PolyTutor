@@ -4,4 +4,5 @@ export const FEATURES = {
   GRAMMAR_FORMS: true,
   DIALOGS: true,
   COLLOQUIAL: true,
+  LANG_EXAM: true,   // пробный экзамен по языку (описание — supabase/lang/<код>)
 };

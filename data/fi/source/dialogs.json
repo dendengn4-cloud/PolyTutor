@@ -1,0 +1,2747 @@
+[
+ {
+  "n": 1,
+  "cefr": "A1",
+  "section": "Знакомство и общение",
+  "title_ru": "Знакомство",
+  "title_uz": "Tutustuminen",
+  "title_en": "Getting Acquainted",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei!",
+    "ru": "Привет!",
+    "en": "Hi!"
+   },
+   {
+    "who": "B",
+    "uz": "Hei!",
+    "ru": "Привет!",
+    "en": "Hi!"
+   },
+   {
+    "who": "A",
+    "uz": "Minä olen Mikko. Mikä sinun nimesi on?",
+    "ru": "Я Микко. Как тебя зовут?",
+    "en": "I'm Mikko. What's your name?"
+   },
+   {
+    "who": "B",
+    "uz": "Minun nimeni on Anna. Hauska tutustua!",
+    "ru": "Меня зовут Анна. Приятно познакомиться!",
+    "en": "My name is Anna. Nice to meet you!"
+   },
+   {
+    "who": "A",
+    "uz": "Hauska tutustua. Mistä sinä olet kotoisin?",
+    "ru": "Приятно познакомиться. Откуда ты родом?",
+    "en": "Nice to meet you. Where are you from?"
+   },
+   {
+    "who": "B",
+    "uz": "Olen Venäjältä, Moskovasta. Entä sinä?",
+    "ru": "Я из России, из Москвы. А ты?",
+    "en": "I'm from Russia, from Moscow. And you?"
+   },
+   {
+    "who": "A",
+    "uz": "Minä olen Tampereelta. Puhutko suomea?",
+    "ru": "Я из Тампере. Ты говоришь по-фински?",
+    "en": "I'm from Tampere. Do you speak Finnish?"
+   },
+   {
+    "who": "B",
+    "uz": "Vähän. Opiskelen joka päivä.",
+    "ru": "Немного. Занимаюсь каждый день.",
+    "en": "A little. I study every day."
+   }
+  ],
+  "vocab": [
+   "hei",
+   "nimi",
+   "hauska tutustua",
+   "puhua",
+   "suomi",
+   "opiskella"
+  ],
+  "intro_ru": "Анна учит финский язык. На языковых курсах в Хельсинки она знакомится с Микко.",
+  "intro_uz": "Anna opiskelee suomea. Helsingin kielikurssilla hän tutustuu Mikkoon.",
+  "intro_en": "Anna is learning Finnish. At a language course in Helsinki she meets Mikko.",
+  "speakers": {
+   "A": "Mikko",
+   "B": "Anna"
+  },
+  "note_ru": "«Hauska tutustua» — «приятно познакомиться», в ответ говорят то же самое. «Mistä olet kotoisin?» — «откуда ты родом?»; ответ — в аблативе или элативе: Venäjältä, Moskovasta, Tampereelta (некоторые города — с внешними падежами). Финны почти всегда сразу говорят на «ты» (sinä).",
+  "note_uz": "”Hauska tutustua” vastataan samoin sanoin. Kysymykseen ”Mistä olet kotoisin?” vastataan ablatiivilla tai elatiivilla: Venäjältä, Moskovasta, Tampereelta (osa kaupungeista taipuu ulkopaikallissijoissa). Suomalaiset sinuttelevat lähes aina heti.",
+  "note_en": "\"Hauska tutustua\" (nice to meet you) is answered with the same words. \"Mistä olet kotoisin?\" (where are you from?) is answered with the ablative or elative: Venäjältä, Moskovasta, Tampereelta (some towns take the external cases). Finns almost always use \"sinä\" from the start."
+ },
+ {
+  "n": 2,
+  "cefr": "A1",
+  "section": "Покупки и еда",
+  "title_ru": "Кофе в кафе",
+  "title_uz": "Kahvilla",
+  "title_en": "Coffee at a Café",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei! Mitä saisi olla?",
+    "ru": "Здравствуйте! Что желаете?",
+    "en": "Hi! What can I get you?"
+   },
+   {
+    "who": "B",
+    "uz": "Hei! Yksi kahvi, kiitos.",
+    "ru": "Здравствуйте! Один кофе, пожалуйста.",
+    "en": "Hi! One coffee, please."
+   },
+   {
+    "who": "A",
+    "uz": "Maidon kanssa vai ilman?",
+    "ru": "С молоком или без?",
+    "en": "With milk or without?"
+   },
+   {
+    "who": "B",
+    "uz": "Maidon kanssa. Ja yksi korvapuusti.",
+    "ru": "С молоком. И одну булочку с корицей.",
+    "en": "With milk. And one cinnamon bun."
+   },
+   {
+    "who": "A",
+    "uz": "Selvä. Syötkö täällä vai otatko mukaan?",
+    "ru": "Хорошо. Будете здесь или с собой?",
+    "en": "Sure. Eating in or taking away?"
+   },
+   {
+    "who": "B",
+    "uz": "Syön täällä. Paljonko se maksaa?",
+    "ru": "Здесь. Сколько это стоит?",
+    "en": "Eating in. How much is it?"
+   },
+   {
+    "who": "A",
+    "uz": "Yhteensä seitsemän euroa. Kortilla vai käteisellä?",
+    "ru": "Всего семь евро. Картой или наличными?",
+    "en": "Seven euros altogether. Card or cash?"
+   },
+   {
+    "who": "B",
+    "uz": "Kortilla, kiitos.",
+    "ru": "Картой, пожалуйста.",
+    "en": "Card, please."
+   }
+  ],
+  "vocab": [
+   "kahvi",
+   "maito",
+   "korvapuusti",
+   "maksaa",
+   "euro",
+   "kortti"
+  ],
+  "intro_ru": "Анна заходит в кафе в центре Хельсинки и заказывает кофе с булочкой.",
+  "intro_uz": "Anna menee kahvilaan Helsingin keskustassa ja tilaa kahvin ja pullan.",
+  "intro_en": "Anna goes into a café in central Helsinki and orders a coffee and a bun.",
+  "speakers": {
+   "A": "Myyjä",
+   "B": "Anna"
+  },
+  "note_ru": "«Mitä saisi olla?» — вежливое «что желаете?» продавца. Kiitos в конце просьбы заменяет русское «пожалуйста». «Täällä vai mukaan?» — «здесь или с собой?». Способ оплаты — адессив: kortilla (картой), käteisellä (наличными).",
+  "note_uz": "”Mitä saisi olla?” on myyjän kohtelias kysymys. Kiitos pyynnön lopussa tekee siitä kohteliaan. ”Täällä vai mukaan?” kysyy, syökö asiakas paikan päällä. Maksutapa ilmaistaan adessiivilla: kortilla, käteisellä.",
+  "note_en": "\"Mitä saisi olla?\" is the server's polite \"what would you like?\". Kiitos at the end of a request works like \"please\". \"Täällä vai mukaan?\" means \"eat in or take away?\". The method of payment uses the adessive: kortilla (by card), käteisellä (in cash)."
+ },
+ {
+  "n": 3,
+  "cefr": "A1",
+  "section": "Город и транспорт",
+  "title_ru": "Как пройти к вокзалу?",
+  "title_uz": "Missä on rautatieasema?",
+  "title_en": "Where Is the Railway Station?",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Anteeksi, missä on rautatieasema?",
+    "ru": "Извините, где вокзал?",
+    "en": "Excuse me, where is the railway station?"
+   },
+   {
+    "who": "B",
+    "uz": "Mene suoraan eteenpäin ja sitten vasemmalle.",
+    "ru": "Идите прямо, а потом налево.",
+    "en": "Go straight ahead and then left."
+   },
+   {
+    "who": "A",
+    "uz": "Onko se kaukana?",
+    "ru": "Это далеко?",
+    "en": "Is it far?"
+   },
+   {
+    "who": "B",
+    "uz": "Ei, se on aivan lähellä. Noin viisi minuuttia kävellen.",
+    "ru": "Нет, совсем близко. Минут пять пешком.",
+    "en": "No, it's very close. About five minutes on foot."
+   },
+   {
+    "who": "A",
+    "uz": "Onko matkalla kauppa?",
+    "ru": "По дороге есть магазин?",
+    "en": "Is there a shop on the way?"
+   },
+   {
+    "who": "B",
+    "uz": "On, aseman vieressä on iso kauppakeskus.",
+    "ru": "Есть, рядом с вокзалом большой торговый центр.",
+    "en": "Yes, there's a big shopping centre next to the station."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos paljon!",
+    "ru": "Большое спасибо!",
+    "en": "Thank you very much!"
+   },
+   {
+    "who": "B",
+    "uz": "Ole hyvä! Hyvää päivänjatkoa!",
+    "ru": "Пожалуйста! Хорошего дня!",
+    "en": "You're welcome! Have a nice day!"
+   }
+  ],
+  "vocab": [
+   "anteeksi",
+   "rautatieasema",
+   "suoraan",
+   "lähellä",
+   "kaukana",
+   "kauppakeskus"
+  ],
+  "intro_ru": "Анна заблудилась в центре города и спрашивает дорогу у прохожей.",
+  "intro_uz": "Anna on eksynyt keskustassa ja kysyy tietä ohikulkijalta.",
+  "intro_en": "Anna is lost in the city centre and asks a passer-by for directions.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Nainen"
+  },
+  "note_ru": "Anteeksi — и «извините», и способ обратиться к незнакомому. Направления: suoraan (прямо), vasemmalle (налево), oikealle (направо). «Onko…?» — вопрос «есть ли…?», ответ одним глаголом: On / Ei ole. «Hyvää päivänjatkoa!» — «хорошего продолжения дня».",
+  "note_uz": "Anteeksi on sekä anteeksipyyntö että tapa puhutella vierasta. Suunnat: suoraan, vasemmalle, oikealle. Kysymykseen ”Onko…?” vastataan verbillä: On / Ei ole. ”Hyvää päivänjatkoa!” toivotetaan erotessa.",
+  "note_en": "Anteeksi is both \"sorry\" and a way to address a stranger. Directions: suoraan (straight on), vasemmalle (left), oikealle (right). \"Onko…?\" (is there…?) is answered with the verb: On / Ei ole. \"Hyvää päivänjatkoa!\" means \"have a nice rest of the day\"."
+ },
+ {
+  "n": 4,
+  "cefr": "A1",
+  "section": "Покупки и еда",
+  "title_ru": "В магазине у дома",
+  "title_uz": "Lähikaupassa",
+  "title_en": "At the Local Shop",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Päivää! Onko teillä ruisleipää?",
+    "ru": "Добрый день! У вас есть ржаной хлеб?",
+    "en": "Good afternoon! Do you have rye bread?"
+   },
+   {
+    "who": "B",
+    "uz": "On, tuolla hyllyssä.",
+    "ru": "Есть, вон там на полке.",
+    "en": "Yes, over there on the shelf."
+   },
+   {
+    "who": "A",
+    "uz": "Entä maitoa ja juustoa?",
+    "ru": "А молоко и сыр?",
+    "en": "And milk and cheese?"
+   },
+   {
+    "who": "B",
+    "uz": "Maito ja juusto ovat kylmähyllyssä.",
+    "ru": "Молоко и сыр — в холодильнике.",
+    "en": "Milk and cheese are in the cold shelf."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos. Ja kaksi kiloa perunoita.",
+    "ru": "Спасибо. И два килограмма картошки.",
+    "en": "Thanks. And two kilos of potatoes."
+   },
+   {
+    "who": "B",
+    "uz": "Tässä. Tarvitsetko kassin?",
+    "ru": "Вот. Вам нужен пакет?",
+    "en": "Here you are. Do you need a bag?"
+   },
+   {
+    "who": "A",
+    "uz": "Ei kiitos, minulla on oma kassi.",
+    "ru": "Нет, спасибо, у меня своя сумка.",
+    "en": "No thanks, I have my own bag."
+   },
+   {
+    "who": "B",
+    "uz": "Hyvä. Se tekee kaksitoista euroa.",
+    "ru": "Хорошо. С вас двенадцать евро.",
+    "en": "Good. That comes to twelve euros."
+   }
+  ],
+  "vocab": [
+   "leipä",
+   "maito",
+   "juusto",
+   "peruna",
+   "hylly",
+   "ostaa"
+  ],
+  "intro_ru": "Анна покупает продукты в небольшом магазине рядом с домом.",
+  "intro_uz": "Anna ostaa ruokaa kotinsa lähellä olevasta kaupasta.",
+  "intro_en": "Anna buys groceries at a small shop near her home.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Myyjä"
+  },
+  "note_ru": "«Onko teillä…?» — «есть ли у вас…?»: вопрос с партитивом для вещества (ruisleipää, maitoa). После числа — партитив: kaksi kiloa perunoita. Пакеты в Финляндии платные, многие берут свою сумку. «Se tekee…» — «с вас…».",
+  "note_uz": "”Onko teillä…?” kysytään partitiivilla, kun kyse on aineesta (ruisleipää, maitoa). Lukusanan jälkeen tulee partitiivi: kaksi kiloa perunoita. Muovikassit ovat maksullisia, ja monilla on oma kassi. ”Se tekee…” kertoo hinnan.",
+  "note_en": "\"Onko teillä…?\" (do you have…?) uses the partitive for substances (ruisleipää, maitoa). After a number comes the partitive: kaksi kiloa perunoita. Bags cost money in Finland, so many people bring their own. \"Se tekee…\" means \"that comes to…\"."
+ },
+ {
+  "n": 5,
+  "cefr": "A1",
+  "section": "Знакомство и общение",
+  "title_ru": "Моя семья",
+  "title_uz": "Minun perheeni",
+  "title_en": "My Family",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Kuka tämä on?",
+    "ru": "Кто это?",
+    "en": "Who is this?"
+   },
+   {
+    "who": "B",
+    "uz": "Tämä on minun äitini. Hän on opettaja.",
+    "ru": "Это моя мама. Она учительница.",
+    "en": "This is my mother. She's a teacher."
+   },
+   {
+    "who": "A",
+    "uz": "Entä tämä mies?",
+    "ru": "А этот мужчина?",
+    "en": "And this man?"
+   },
+   {
+    "who": "B",
+    "uz": "Hän on isäni. Hän on eläkkeellä.",
+    "ru": "Это мой папа. Он на пенсии.",
+    "en": "He's my father. He's retired."
+   },
+   {
+    "who": "A",
+    "uz": "Onko sinulla sisaruksia?",
+    "ru": "У тебя есть братья или сёстры?",
+    "en": "Do you have any siblings?"
+   },
+   {
+    "who": "B",
+    "uz": "On, minulla on yksi sisko ja kaksi veljeä.",
+    "ru": "Да, у меня одна сестра и два брата.",
+    "en": "Yes, I have one sister and two brothers."
+   },
+   {
+    "who": "A",
+    "uz": "Iso perhe! Minulla on vain yksi veli.",
+    "ru": "Большая семья! У меня только один брат.",
+    "en": "A big family! I only have one brother."
+   },
+   {
+    "who": "B",
+    "uz": "Asuuko hän myös Suomessa?",
+    "ru": "Он тоже живёт в Финляндии?",
+    "en": "Does he live in Finland too?"
+   }
+  ],
+  "vocab": [
+   "perhe",
+   "äiti",
+   "isä",
+   "sisko",
+   "veli",
+   "eläke"
+  ],
+  "intro_ru": "Микко показывает Анне фотографии своей семьи.",
+  "intro_uz": "Mikko näyttää Annalle valokuvia perheestään.",
+  "intro_en": "Mikko shows Anna photos of his family.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Mikko"
+  },
+  "note_ru": "Владение: «Minulla on…» (у меня есть). Притяжательный суффикс: äitini (моя мама), isäni (мой папа). После yksi — номинатив (yksi sisko), после kaksi — партитив (kaksi veljeä). «Olla eläkkeellä» — «быть на пенсии».",
+  "note_uz": "Omistaminen ilmaistaan rakenteella ”Minulla on…”. Omistusliite: äitini, isäni. Yksi-sanan jälkeen tulee nominatiivi (yksi sisko), kaksi-sanan jälkeen partitiivi (kaksi veljeä). ”Olla eläkkeellä” tarkoittaa, ettei enää käy töissä.",
+  "note_en": "Possession: \"Minulla on…\" (I have). Possessive suffix: äitini (my mother), isäni (my father). After yksi comes the nominative (yksi sisko), after kaksi the partitive (kaksi veljeä). \"Olla eläkkeellä\" means \"to be retired\"."
+ },
+ {
+  "n": 6,
+  "cefr": "A1",
+  "section": "Город и транспорт",
+  "title_ru": "Билет на автобус",
+  "title_uz": "Bussilippu",
+  "title_en": "A Bus Ticket",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei! Voinko ostaa lipun täältä?",
+    "ru": "Здравствуйте! Можно купить билет здесь?",
+    "en": "Hi! Can I buy a ticket here?"
+   },
+   {
+    "who": "B",
+    "uz": "Bussista ei voi ostaa lippua. Käytä HSL-sovellusta.",
+    "ru": "В автобусе билет не купить. Используйте приложение HSL.",
+    "en": "You can't buy a ticket on the bus. Use the HSL app."
+   },
+   {
+    "who": "A",
+    "uz": "Selvä. Kuinka paljon lippu maksaa?",
+    "ru": "Понятно. Сколько стоит билет?",
+    "en": "I see. How much is a ticket?"
+   },
+   {
+    "who": "B",
+    "uz": "AB-lippu maksaa noin kolme euroa.",
+    "ru": "Билет на зону AB стоит около трёх евро.",
+    "en": "An AB ticket costs about three euros."
+   },
+   {
+    "who": "A",
+    "uz": "Meneekö tämä bussi keskustaan?",
+    "ru": "Этот автобус идёт в центр?",
+    "en": "Does this bus go to the centre?"
+   },
+   {
+    "who": "B",
+    "uz": "Menee. Pääteasema on Kamppi.",
+    "ru": "Идёт. Конечная — Кампи.",
+    "en": "Yes. The last stop is Kamppi."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos! Ostan lipun nyt puhelimella.",
+    "ru": "Спасибо! Куплю билет сейчас по телефону.",
+    "en": "Thanks! I'll buy the ticket on my phone now."
+   },
+   {
+    "who": "B",
+    "uz": "Hyvä. Istu vain alas.",
+    "ru": "Хорошо. Садитесь.",
+    "en": "Good. Take a seat."
+   }
+  ],
+  "vocab": [
+   "bussi",
+   "lippu",
+   "ostaa",
+   "sovellus",
+   "puhelin"
+  ],
+  "intro_ru": "Анна садится в автобус и спрашивает водителя о билете.",
+  "intro_uz": "Anna nousee bussiin ja kysyy kuljettajalta lipusta.",
+  "intro_en": "Anna gets on a bus and asks the driver about a ticket.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Kuljettaja"
+  },
+  "note_ru": "В автобусах Хельсинки (HSL) билет покупают в приложении или в автомате, у водителя обычно нельзя. Зоны A, B, C, D определяют цену. «Meneekö tämä bussi keskustaan?» — вопрос с частицей -kö; ответ — глагол: Menee. Способ — адессив: puhelimella (по телефону).",
+  "note_uz": "HSL:n busseissa lippu ostetaan sovelluksella tai automaatista, kuljettajalta ei yleensä voi ostaa. Vyöhykkeet A, B, C ja D määräävät hinnan. Kysymykseen ”Meneekö…?” vastataan verbillä: Menee. Väline ilmaistaan adessiivilla: puhelimella.",
+  "note_en": "On HSL buses in Helsinki tickets are bought in the app or from a machine, usually not from the driver. Zones A, B, C and D set the price. \"Meneekö tämä bussi keskustaan?\" is a question with -kö; the answer is the verb: Menee. Means is the adessive: puhelimella (by phone)."
+ },
+ {
+  "n": 7,
+  "cefr": "A1",
+  "section": "Знакомство и общение",
+  "title_ru": "Который час?",
+  "title_uz": "Paljonko kello on?",
+  "title_en": "What Time Is It?",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Paljonko kello on?",
+    "ru": "Который час?",
+    "en": "What time is it?"
+   },
+   {
+    "who": "B",
+    "uz": "Kello on puoli kaksi.",
+    "ru": "Половина второго.",
+    "en": "It's half past one."
+   },
+   {
+    "who": "A",
+    "uz": "Milloin kurssi loppuu?",
+    "ru": "Когда заканчивается курс?",
+    "en": "When does the course end?"
+   },
+   {
+    "who": "B",
+    "uz": "Kello kolme. Mennäänkö sen jälkeen kahville?",
+    "ru": "В три. Пойдём потом на кофе?",
+    "en": "At three. Shall we go for coffee afterwards?"
+   },
+   {
+    "who": "A",
+    "uz": "Mielellään! Missä tavataan?",
+    "ru": "С удовольствием! Где встретимся?",
+    "en": "I'd love to! Where shall we meet?"
+   },
+   {
+    "who": "B",
+    "uz": "Tavataan koulun edessä.",
+    "ru": "Встретимся перед школой.",
+    "en": "Let's meet in front of the school."
+   },
+   {
+    "who": "A",
+    "uz": "Hyvä. Nähdään vartin yli kolme!",
+    "ru": "Хорошо. Увидимся в четверть четвёртого!",
+    "en": "Good. See you at quarter past three!"
+   },
+   {
+    "who": "B",
+    "uz": "Sopii. Nähdään!",
+    "ru": "Договорились. Увидимся!",
+    "en": "Fine. See you!"
+   }
+  ],
+  "vocab": [
+   "kello",
+   "kurssi",
+   "loppua",
+   "tavata",
+   "edessä",
+   "kahvila"
+  ],
+  "intro_ru": "Анна и Микко договариваются о встрече после курсов.",
+  "intro_uz": "Anna ja Mikko sopivat tapaamisesta kurssin jälkeen.",
+  "intro_en": "Anna and Mikko arrange to meet after the course.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Mikko"
+  },
+  "note_ru": "«Puoli kaksi» — «половина второго» (1:30): считают к следующему часу, как в русском. «Vartin yli kolme» — «четверть четвёртого» (3:15), «varttia vaille» — «без четверти». «Mennäänkö…?» — предложение в форме пассива: «пойдём?».",
+  "note_uz": "”Puoli kaksi” on kello 1.30. ”Vartin yli kolme” on 3.15, ja ”varttia vaille” tarkoittaa viisitoista minuuttia ennen tasaa. ”Mennäänkö…?” on passiivimuotoinen ehdotus.",
+  "note_en": "\"Puoli kaksi\" means 1:30 (counted towards the next hour). \"Vartin yli kolme\" is 3:15, and \"varttia vaille\" means \"quarter to\". \"Mennäänkö…?\" is a suggestion in the passive form: \"shall we…?\"."
+ },
+ {
+  "n": 8,
+  "cefr": "A1",
+  "section": "Знакомство и общение",
+  "title_ru": "Погода",
+  "title_uz": "Sää",
+  "title_en": "The Weather",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Huomenta! Onpa kylmä tänään!",
+    "ru": "Доброе утро! Ну и холодно сегодня!",
+    "en": "Morning! It's really cold today!"
+   },
+   {
+    "who": "B",
+    "uz": "Huomenta! Paljonko on pakkasta?",
+    "ru": "Доброе утро! Сколько мороза?",
+    "en": "Morning! How cold is it?"
+   },
+   {
+    "who": "A",
+    "uz": "Kaksikymmentä astetta pakkasta.",
+    "ru": "Двадцать градусов мороза.",
+    "en": "Twenty degrees below zero."
+   },
+   {
+    "who": "B",
+    "uz": "Hui! Sataako lunta?",
+    "ru": "Ух! Идёт снег?",
+    "en": "Brr! Is it snowing?"
+   },
+   {
+    "who": "A",
+    "uz": "Ei nyt, mutta illalla sataa.",
+    "ru": "Сейчас нет, но вечером пойдёт.",
+    "en": "Not now, but it will in the evening."
+   },
+   {
+    "who": "B",
+    "uz": "Minulla on onneksi lämmin takki ja pipo.",
+    "ru": "К счастью, у меня тёплая куртка и шапка.",
+    "en": "Luckily I have a warm coat and a hat."
+   },
+   {
+    "who": "A",
+    "uz": "Hyvä! Muista myös hanskat.",
+    "ru": "Хорошо! Не забудь и перчатки.",
+    "en": "Good! Remember your gloves too."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos! Hyvää päivää!",
+    "ru": "Спасибо! Хорошего дня!",
+    "en": "Thanks! Have a good day!"
+   }
+  ],
+  "vocab": [
+   "kylmä",
+   "pakkanen",
+   "aste",
+   "lumi",
+   "takki",
+   "pipo"
+  ],
+  "intro_ru": "Анна и её соседка Лииса встречаются у подъезда холодным утром.",
+  "intro_uz": "Anna ja hänen naapurinsa Liisa tapaavat rappukäytävässä kylmänä aamuna.",
+  "intro_en": "Anna and her neighbour Liisa meet at the entrance on a cold morning.",
+  "speakers": {
+   "A": "Liisa",
+   "B": "Anna"
+  },
+  "note_ru": "«Onpa kylmä!» — частица -pa усиливает восклицание. Мороз — pakkanen: «kaksikymmentä astetta pakkasta» (−20 °C), тепло — «lämmintä». Sataa — «идёт (о дожде, снеге)»: Sataa lunta (идёт снег). Финны часто начинают разговор с погоды.",
+  "note_uz": "”Onpa kylmä!” – pa-liite vahvistaa huudahdusta. Pakkasesta sanotaan ”kaksikymmentä astetta pakkasta”, lämpimästä ”lämmintä”. Verbi sataa kertoo sateesta tai lumesta: Sataa lunta. Sää on suomalaisten suosikkiaihe.",
+  "note_en": "\"Onpa kylmä!\" – the suffix -pa strengthens the exclamation. Frost is pakkanen: \"kaksikymmentä astetta pakkasta\" (−20 °C); warmth is \"lämmintä\". Sataa means \"to fall (rain, snow)\": Sataa lunta (it's snowing). Finns often start a conversation with the weather."
+ },
+ {
+  "n": 9,
+  "cefr": "A2",
+  "section": "Здоровье",
+  "title_ru": "Запись к врачу",
+  "title_uz": "Lääkäriajan varaaminen",
+  "title_en": "Booking a Doctor's Appointment",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Terveysasema, hoitaja Virtanen. Kuinka voin auttaa?",
+    "ru": "Поликлиника, медсестра Виртанен. Чем могу помочь?",
+    "en": "Health centre, nurse Virtanen speaking. How can I help?"
+   },
+   {
+    "who": "B",
+    "uz": "Hei, olen sairas. Haluaisin varata lääkäriajan.",
+    "ru": "Здравствуйте, я заболела. Я бы хотела записаться к врачу.",
+    "en": "Hello, I'm ill. I'd like to book a doctor's appointment."
+   },
+   {
+    "who": "A",
+    "uz": "Mitä oireita sinulla on?",
+    "ru": "Какие у вас симптомы?",
+    "en": "What symptoms do you have?"
+   },
+   {
+    "who": "B",
+    "uz": "Minulla on kuumetta ja yskää.",
+    "ru": "У меня температура и кашель.",
+    "en": "I have a fever and a cough."
+   },
+   {
+    "who": "A",
+    "uz": "Kuinka kauan olet ollut sairaana?",
+    "ru": "Как долго вы болеете?",
+    "en": "How long have you been ill?"
+   },
+   {
+    "who": "B",
+    "uz": "Kolme päivää. Kuume on 38,5.",
+    "ru": "Три дня. Температура 38,5.",
+    "en": "Three days. My temperature is 38.5."
+   },
+   {
+    "who": "A",
+    "uz": "Voin antaa ajan huomiseksi kello kymmeneksi. Sopiiko se?",
+    "ru": "Могу записать вас на завтра на десять часов. Подходит?",
+    "en": "I can give you an appointment tomorrow at ten. Does that suit you?"
+   },
+   {
+    "who": "B",
+    "uz": "Sopii hyvin. Mitä minun pitää ottaa mukaan?",
+    "ru": "Очень подходит. Что мне нужно взять с собой?",
+    "en": "That's fine. What do I need to bring?"
+   },
+   {
+    "who": "A",
+    "uz": "Henkilöllisyystodistus ja Kela-kortti, jos sinulla on.",
+    "ru": "Документ, удостоверяющий личность, и карточку Kela, если есть.",
+    "en": "ID and your Kela card if you have one."
+   },
+   {
+    "who": "B",
+    "uz": "Selvä. Kiitos paljon!",
+    "ru": "Понятно. Большое спасибо!",
+    "en": "All right. Thank you very much!"
+   }
+  ],
+  "vocab": [
+   "terveysasema",
+   "lääkäri",
+   "sairas",
+   "kuume",
+   "yskä",
+   "aika"
+  ],
+  "intro_ru": "У Анны температура и кашель. Она звонит в поликлинику, чтобы записаться к врачу.",
+  "intro_uz": "Annalla on kuumetta ja yskää. Hän soittaa terveysasemalle varatakseen lääkäriajan.",
+  "intro_en": "Anna has a fever and a cough. She calls the health centre to book a doctor's appointment.",
+  "speakers": {
+   "A": "Hoitaja",
+   "B": "Anna"
+  },
+  "note_ru": "В поликлинике (terveysasema) сначала по телефону говорят с медсестрой (hoitaja): она оценивает симптомы. «Varata aika» — «записаться». Симптомы с «Minulla on…» — в партитиве: kuumetta, yskää. Время записи — транслатив: huomiseksi, kello kymmeneksi. «Olla sairaana» — «болеть» (эссив).",
+  "note_uz": "Terveysasemalla puhutaan ensin hoitajan kanssa, joka arvioi oireet. Lääkäriaika varataan. Oireet ilmaistaan rakenteella ”Minulla on…” ja partitiivilla: kuumetta, yskää. Ajankohta ilmaistaan translatiivilla: huomiseksi, kello kymmeneksi. ”Olla sairaana” käyttää essiiviä.",
+  "note_en": "At the health centre (terveysasema) you first talk to a nurse (hoitaja) who assesses your symptoms. \"Varata aika\" means \"to book an appointment\". Symptoms with \"Minulla on…\" take the partitive: kuumetta, yskää. The time of the appointment uses the translative: huomiseksi, kello kymmeneksi. \"Olla sairaana\" (to be ill) uses the essive."
+ },
+ {
+  "n": 10,
+  "cefr": "A2",
+  "section": "Здоровье",
+  "title_ru": "В аптеке",
+  "title_uz": "Apteekissa",
+  "title_en": "At the Pharmacy",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei, kuinka voin auttaa?",
+    "ru": "Здравствуйте, чем могу помочь?",
+    "en": "Hello, how can I help?"
+   },
+   {
+    "who": "B",
+    "uz": "Minulla on resepti. Lääkäri kirjoitti sen eilen.",
+    "ru": "У меня рецепт. Врач выписал его вчера.",
+    "en": "I have a prescription. The doctor wrote it yesterday."
+   },
+   {
+    "who": "A",
+    "uz": "Saanko Kela-korttisi tai henkilötunnuksesi?",
+    "ru": "Можно вашу карточку Kela или личный код?",
+    "en": "May I have your Kela card or identity code?"
+   },
+   {
+    "who": "B",
+    "uz": "Tässä on Kela-kortti.",
+    "ru": "Вот карточка Kela.",
+    "en": "Here's my Kela card."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos. Lääke on antibiootti. Ota yksi tabletti kolme kertaa päivässä.",
+    "ru": "Спасибо. Это антибиотик. Принимайте по одной таблетке три раза в день.",
+    "en": "Thank you. The medicine is an antibiotic. Take one tablet three times a day."
+   },
+   {
+    "who": "B",
+    "uz": "Ennen ruokaa vai ruoan jälkeen?",
+    "ru": "До еды или после?",
+    "en": "Before or after food?"
+   },
+   {
+    "who": "A",
+    "uz": "Ruoan kanssa. Ja syö koko kuuri loppuun.",
+    "ru": "Во время еды. И пропейте весь курс до конца.",
+    "en": "With food. And finish the whole course."
+   },
+   {
+    "who": "B",
+    "uz": "Selvä. Onko teillä myös jotain yskään?",
+    "ru": "Понятно. У вас есть что-нибудь от кашля?",
+    "en": "All right. Do you also have something for a cough?"
+   },
+   {
+    "who": "A",
+    "uz": "On, tämä yskänlääke ei tarvitse reseptiä.",
+    "ru": "Есть, этому сиропу от кашля рецепт не нужен.",
+    "en": "Yes, this cough medicine doesn't need a prescription."
+   },
+   {
+    "who": "B",
+    "uz": "Otan sen myös. Kiitos avusta!",
+    "ru": "Возьму и его. Спасибо за помощь!",
+    "en": "I'll take that too. Thanks for your help!"
+   }
+  ],
+  "vocab": [
+   "apteekki",
+   "resepti",
+   "lääke",
+   "tabletti",
+   "yskä"
+  ],
+  "intro_ru": "Анна получила электронный рецепт и идёт в аптеку за лекарством.",
+  "intro_uz": "Anna on saanut sähköisen reseptin ja menee apteekkiin hakemaan lääkettä.",
+  "intro_en": "Anna has received an e-prescription and goes to the pharmacy for medicine.",
+  "speakers": {
+   "A": "Farmaseutti",
+   "B": "Anna"
+  },
+  "note_ru": "Рецепты в Финляндии электронные: в аптеке называют личный код или показывают карточку Kela — со скидкой Kela лекарство дешевле. Лекарства продаются только в аптеках. «Kolme kertaa päivässä» — «три раза в день». «Jotain yskään» — «что-нибудь от кашля» (иллатив).",
+  "note_uz": "Reseptit ovat Suomessa sähköisiä: apteekissa kerrotaan henkilötunnus tai näytetään Kela-kortti, jolloin lääke on halvempi. Lääkkeitä myydään vain apteekeissa. ”Kolme kertaa päivässä” kertoo annostelun. ”Jotain yskään” käyttää illatiivia.",
+  "note_en": "Prescriptions in Finland are electronic: at the pharmacy you give your identity code or show your Kela card, which makes the medicine cheaper. Medicines are sold only in pharmacies. \"Kolme kertaa päivässä\" means \"three times a day\". \"Jotain yskään\" (something for a cough) uses the illative."
+ },
+ {
+  "n": 11,
+  "cefr": "A2",
+  "section": "Быт и услуги",
+  "title_ru": "Регистрация в DVV",
+  "title_uz": "Rekisteröityminen DVV:ssä",
+  "title_en": "Registering at DVV",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hyvää huomenta. Onko sinulla aika varattu?",
+    "ru": "Доброе утро. Вы записаны?",
+    "en": "Good morning. Do you have an appointment?"
+   },
+   {
+    "who": "B",
+    "uz": "On, kello yhdeksän. Haluaisin rekisteröityä ja saada henkilötunnuksen.",
+    "ru": "Да, на девять. Я хотела бы зарегистрироваться и получить личный код.",
+    "en": "Yes, at nine. I'd like to register and get an identity code."
+   },
+   {
+    "who": "A",
+    "uz": "Selvä. Saanko passisi ja oleskelulupasi?",
+    "ru": "Хорошо. Можно ваш паспорт и вид на жительство?",
+    "en": "Fine. May I have your passport and residence permit?"
+   },
+   {
+    "who": "B",
+    "uz": "Tässä ne ovat.",
+    "ru": "Вот они.",
+    "en": "Here they are."
+   },
+   {
+    "who": "A",
+    "uz": "Mikä on osoitteesi Suomessa?",
+    "ru": "Какой у вас адрес в Финляндии?",
+    "en": "What is your address in Finland?"
+   },
+   {
+    "who": "B",
+    "uz": "Mannerheimintie 15 B 22, Helsinki.",
+    "ru": "Маннерхейминтие 15 B 22, Хельсинки.",
+    "en": "Mannerheimintie 15 B 22, Helsinki."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos. Oletko naimisissa?",
+    "ru": "Спасибо. Вы замужем?",
+    "en": "Thank you. Are you married?"
+   },
+   {
+    "who": "B",
+    "uz": "En ole. Asun yksin.",
+    "ru": "Нет. Я живу одна.",
+    "en": "No. I live alone."
+   },
+   {
+    "who": "A",
+    "uz": "Hyvä. Henkilötunnus tulee postissa noin viikon päästä.",
+    "ru": "Хорошо. Личный код придёт по почте примерно через неделю.",
+    "en": "Good. The identity code will come by post in about a week."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos! Sitten voin avata pankkitilin.",
+    "ru": "Спасибо! Тогда я смогу открыть банковский счёт.",
+    "en": "Thanks! Then I can open a bank account."
+   }
+  ],
+  "vocab": [
+   "henkilötunnus",
+   "passi",
+   "oleskelulupa",
+   "osoite",
+   "posti"
+  ],
+  "intro_ru": "Анна недавно переехала в Финляндию и пришла в DVV, чтобы зарегистрироваться.",
+  "intro_uz": "Anna on juuri muuttanut Suomeen ja tulee DVV:hen rekisteröitymään.",
+  "intro_en": "Anna has just moved to Finland and comes to DVV to register.",
+  "speakers": {
+   "A": "Virkailija",
+   "B": "Anna"
+  },
+  "note_ru": "Регистрация в DVV даёт личный код (henkilötunnus) и домашний муниципалитет. Запись заранее обязательна. Адрес пишут так: улица, дом, корпус (буква), квартира, город. «Olla naimisissa» — «состоять в браке». «Viikon päästä» — «через неделю».",
+  "note_uz": "DVV:ssä rekisteröitymällä saa henkilötunnuksen ja kotikunnan. Aika varataan etukäteen. Osoite kirjoitetaan: katu, talon numero, rappu, asunto ja kaupunki. ”Olla naimisissa” tarkoittaa avioliitossa olemista. ”Viikon päästä” kertoo ajan tulevaisuudessa.",
+  "note_en": "Registering at DVV gives you an identity code (henkilötunnus) and a municipality of residence. Book an appointment in advance. Addresses are written: street, house number, staircase letter, flat, town. \"Olla naimisissa\" means \"to be married\". \"Viikon päästä\" means \"in a week\"."
+ },
+ {
+  "n": 12,
+  "cefr": "A2",
+  "section": "Быт и услуги",
+  "title_ru": "В банке",
+  "title_uz": "Pankissa",
+  "title_en": "At the Bank",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei! Haluaisin avata tilin.",
+    "ru": "Здравствуйте! Я бы хотела открыть счёт.",
+    "en": "Hi! I'd like to open an account."
+   },
+   {
+    "who": "B",
+    "uz": "Hei! Onko sinulla suomalainen henkilötunnus?",
+    "ru": "Здравствуйте! У вас есть финский личный код?",
+    "en": "Hi! Do you have a Finnish identity code?"
+   },
+   {
+    "who": "A",
+    "uz": "On. Tässä on myös passi ja oleskelulupa.",
+    "ru": "Есть. Вот ещё паспорт и вид на жительство.",
+    "en": "Yes. Here are my passport and residence permit too."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos. Miksi tarvitset tilin?",
+    "ru": "Спасибо. Зачем вам нужен счёт?",
+    "en": "Thank you. Why do you need an account?"
+   },
+   {
+    "who": "A",
+    "uz": "Aloitan uudessa työssä, ja palkka maksetaan tilille.",
+    "ru": "Я начинаю новую работу, и зарплату переводят на счёт.",
+    "en": "I'm starting a new job, and my salary is paid into an account."
+   },
+   {
+    "who": "B",
+    "uz": "Selvä. Haluatko myös pankkikortin?",
+    "ru": "Понятно. Хотите также банковскую карту?",
+    "en": "I see. Would you like a bank card too?"
+   },
+   {
+    "who": "A",
+    "uz": "Kyllä, ja verkkopankin tunnukset.",
+    "ru": "Да, и коды для интернет-банка.",
+    "en": "Yes, and online banking codes."
+   },
+   {
+    "who": "B",
+    "uz": "Tunnuksilla voit käyttää myös Suomi.fi-palveluja.",
+    "ru": "С кодами вы сможете пользоваться и услугами Suomi.fi.",
+    "en": "With the codes you can also use Suomi.fi services."
+   },
+   {
+    "who": "A",
+    "uz": "Hienoa! Milloin saan kortin?",
+    "ru": "Отлично! Когда я получу карту?",
+    "en": "Great! When will I get the card?"
+   },
+   {
+    "who": "B",
+    "uz": "Kortti tulee postissa kahden viikon kuluessa.",
+    "ru": "Карта придёт по почте в течение двух недель.",
+    "en": "The card will arrive by post within two weeks."
+   }
+  ],
+  "vocab": [
+   "pankki",
+   "pankkikortti",
+   "palkka",
+   "työ",
+   "henkilötunnus"
+  ],
+  "intro_ru": "Анна пришла в банк открыть счёт.",
+  "intro_uz": "Anna tulee pankkiin avaamaan tiliä.",
+  "intro_en": "Anna comes to the bank to open an account.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Virkailija"
+  },
+  "note_ru": "Банк проверяет личность и вид на жительство — это требование закона. Банковские коды (pankkitunnukset) служат электронной идентификацией: с ними входят в Suomi.fi, OmaVero, Kela. «Maksetaan tilille» — пассив: «переводят на счёт» (аллатив). «Kahden viikon kuluessa» — «в течение двух недель».",
+  "note_uz": "Pankki tarkistaa henkilöllisyyden ja oleskeluluvan, koska laki vaatii sitä. Pankkitunnuksilla tunnistaudutaan sähköisesti Suomi.fi-palveluun, OmaVeroon ja Kelaan. ”Maksetaan tilille” on passiivi ja allatiivi. ”Kahden viikon kuluessa” tarkoittaa enintään kahta viikkoa.",
+  "note_en": "The bank checks your identity and residence permit because the law requires it. Online banking codes (pankkitunnukset) serve as electronic ID for Suomi.fi, OmaVero and Kela. \"Maksetaan tilille\" is passive with the allative: \"is paid into the account\". \"Kahden viikon kuluessa\" means \"within two weeks\"."
+ },
+ {
+  "n": 13,
+  "cefr": "A2",
+  "section": "Быт и услуги",
+  "title_ru": "Поиск квартиры",
+  "title_uz": "Asunnon etsiminen",
+  "title_en": "Looking for a Flat",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei, soitan asunnosta. Onko se vielä vapaana?",
+    "ru": "Здравствуйте, я звоню по поводу квартиры. Она ещё свободна?",
+    "en": "Hello, I'm calling about the flat. Is it still available?"
+   },
+   {
+    "who": "B",
+    "uz": "On. Se on kaksio, 45 neliötä.",
+    "ru": "Да. Это двухкомнатная, 45 квадратов.",
+    "en": "Yes. It's a one-bedroom flat, 45 square metres."
+   },
+   {
+    "who": "A",
+    "uz": "Paljonko vuokra on?",
+    "ru": "Какая арендная плата?",
+    "en": "How much is the rent?"
+   },
+   {
+    "who": "B",
+    "uz": "950 euroa kuussa. Vesi on 20 euroa henkeä kohti.",
+    "ru": "950 евро в месяц. Вода — 20 евро с человека.",
+    "en": "950 euros a month. Water is 20 euros per person."
+   },
+   {
+    "who": "A",
+    "uz": "Onko asunnossa parveke?",
+    "ru": "В квартире есть балкон?",
+    "en": "Does the flat have a balcony?"
+   },
+   {
+    "who": "B",
+    "uz": "On, ja taloyhtiössä on sauna.",
+    "ru": "Есть, а в доме есть сауна.",
+    "en": "Yes, and the building has a sauna."
+   },
+   {
+    "who": "A",
+    "uz": "Kuinka suuri vakuus on?",
+    "ru": "Какой залог?",
+    "en": "How big is the deposit?"
+   },
+   {
+    "who": "B",
+    "uz": "Kahden kuukauden vuokra. Tarvitset myös kotivakuutuksen.",
+    "ru": "Плата за два месяца. Вам также нужна страховка жилья.",
+    "en": "Two months' rent. You'll also need home insurance."
+   },
+   {
+    "who": "A",
+    "uz": "Voinko tulla katsomaan asuntoa huomenna?",
+    "ru": "Можно прийти посмотреть квартиру завтра?",
+    "en": "Can I come and see the flat tomorrow?"
+   },
+   {
+    "who": "B",
+    "uz": "Totta kai. Tavataan kello viisi talon edessä.",
+    "ru": "Конечно. Встретимся в пять перед домом.",
+    "en": "Of course. Let's meet at five in front of the building."
+   }
+  ],
+  "vocab": [
+   "asunto",
+   "vuokra",
+   "parveke",
+   "huone",
+   "keittiö"
+  ],
+  "intro_ru": "Анна нашла объявление о квартире и звонит арендодателю.",
+  "intro_uz": "Anna on löytänyt asuntoilmoituksen ja soittaa vuokranantajalle.",
+  "intro_en": "Anna has found a flat listing and calls the landlord.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Vuokranantaja"
+  },
+  "note_ru": "«Kaksio» — квартира из двух помещений (комната + спальня/кухня), «yksiö» — однокомнатная. «45 neliötä» — 45 м². Плату за воду часто берут отдельно «henkeä kohti» — с человека. Залог — не больше трёх месячных плат, страховка жилья обычно обязательна.",
+  "note_uz": "Kaksio on kahden huoneen asunto ja yksiö yhden huoneen asunto. ”45 neliötä” tarkoittaa 45 neliömetriä. Vesimaksu peritään usein henkeä kohti. Vakuus voi olla enintään kolmen kuukauden vuokra, ja kotivakuutus vaaditaan yleensä.",
+  "note_en": "\"Kaksio\" is a two-room flat, \"yksiö\" a studio. \"45 neliötä\" means 45 m². Water is often charged \"henkeä kohti\" – per person. The deposit may be at most three months' rent, and home insurance is usually required."
+ },
+ {
+  "n": 14,
+  "cefr": "A2",
+  "section": "Покупки и еда",
+  "title_ru": "Обед в ресторане",
+  "title_uz": "Lounaalla",
+  "title_en": "At Lunch",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Mitä tänään on lounaaksi?",
+    "ru": "Что сегодня на обед?",
+    "en": "What's for lunch today?"
+   },
+   {
+    "who": "B",
+    "uz": "Tänään on lohikeittoa ja kanaa riisin kanssa.",
+    "ru": "Сегодня суп с лососем и курица с рисом.",
+    "en": "Today there's salmon soup and chicken with rice."
+   },
+   {
+    "who": "A",
+    "uz": "Otan lohikeiton. Entä sinä?",
+    "ru": "Я возьму суп с лососем. А ты?",
+    "en": "I'll have the salmon soup. And you?"
+   },
+   {
+    "who": "B",
+    "uz": "Minäkin. Kuuluuko salaattipöytä hintaan?",
+    "ru": "Я тоже. Салатный стол входит в цену?",
+    "en": "Me too. Is the salad buffet included in the price?"
+   },
+   {
+    "who": "A",
+    "uz": "Kuuluu, ja leipä ja kahvi myös.",
+    "ru": "Входит, и хлеб, и кофе тоже.",
+    "en": "Yes, and bread and coffee as well."
+   },
+   {
+    "who": "B",
+    "uz": "Kiva! Paljonko lounas maksaa?",
+    "ru": "Здорово! Сколько стоит обед?",
+    "en": "Nice! How much is the lunch?"
+   },
+   {
+    "who": "A",
+    "uz": "Yksitoista euroa. Voit maksaa lounassetelillä tai kortilla.",
+    "ru": "Одиннадцать евро. Можно оплатить ваучером на обед или картой.",
+    "en": "Eleven euros. You can pay with a lunch voucher or by card."
+   },
+   {
+    "who": "B",
+    "uz": "Minulla on lounasetu puhelimessa.",
+    "ru": "У меня обеденный бонус в телефоне.",
+    "en": "I have a lunch benefit on my phone."
+   },
+   {
+    "who": "A",
+    "uz": "Hyvä. Syödään tuolla ikkunan vieressä.",
+    "ru": "Хорошо. Давай сядем вон там у окна.",
+    "en": "Good. Let's eat over there by the window."
+   },
+   {
+    "who": "B",
+    "uz": "Hyvää ruokahalua!",
+    "ru": "Приятного аппетита!",
+    "en": "Enjoy your meal!"
+   }
+  ],
+  "vocab": [
+   "lounas",
+   "keitto",
+   "ravintola",
+   "leipä",
+   "kahvi"
+  ],
+  "intro_ru": "Анна и её коллега Пекка идут на обед в ресторан рядом с офисом.",
+  "intro_uz": "Anna ja hänen työkaverinsa Pekka menevät lounaalle toimiston lähellä olevaan ravintolaan.",
+  "intro_en": "Anna and her colleague Pekka go for lunch at a restaurant near the office.",
+  "speakers": {
+   "A": "Pekka",
+   "B": "Anna"
+  },
+  "note_ru": "Обед (lounas) в Финляндии рано — около 11–12. Во многих ресторанах обед по фиксированной цене со шведским столом салатов, хлебом и кофе. Многие работодатели дают обеденный бонус (lounasetu). «Kuuluuko hintaan?» — «входит ли в цену?» (иллатив).",
+  "note_uz": "Lounas syödään Suomessa aikaisin, noin kello 11–12. Monissa ravintoloissa on kiinteähintainen lounas, johon kuuluvat salaattipöytä, leipä ja kahvi. Monet työnantajat tarjoavat lounasedun. ”Kuuluuko hintaan?” kysytään illatiivilla.",
+  "note_en": "Lunch (lounas) in Finland is early – around 11–12. Many restaurants offer a fixed-price lunch with a salad buffet, bread and coffee. Many employers provide a lunch benefit (lounasetu). \"Kuuluuko hintaan?\" (is it included in the price?) uses the illative."
+ },
+ {
+  "n": 15,
+  "cefr": "A2",
+  "section": "Праздники и гости",
+  "title_ru": "Приглашение на Юханнус",
+  "title_uz": "Kutsu juhannukseksi",
+  "title_en": "An Invitation for Midsummer",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Mitä teet juhannuksena?",
+    "ru": "Что ты делаешь на Юханнус?",
+    "en": "What are you doing at Midsummer?"
+   },
+   {
+    "who": "B",
+    "uz": "En tiedä vielä. Miksi kysyt?",
+    "ru": "Ещё не знаю. А почему ты спрашиваешь?",
+    "en": "I don't know yet. Why do you ask?"
+   },
+   {
+    "who": "A",
+    "uz": "Lähdemme perheen kanssa mökille. Haluatko tulla mukaan?",
+    "ru": "Мы с семьёй едем на дачу. Хочешь с нами?",
+    "en": "We're going to the cottage with the family. Do you want to come along?"
+   },
+   {
+    "who": "B",
+    "uz": "Mielelläni! Missä mökki on?",
+    "ru": "С удовольствием! Где дача?",
+    "en": "I'd love to! Where is the cottage?"
+   },
+   {
+    "who": "A",
+    "uz": "Järven rannalla, noin kaksi tuntia Helsingistä.",
+    "ru": "На берегу озера, примерно в двух часах от Хельсинки.",
+    "en": "On a lakeshore, about two hours from Helsinki."
+   },
+   {
+    "who": "B",
+    "uz": "Mitä siellä tehdään?",
+    "ru": "Что там делают?",
+    "en": "What do people do there?"
+   },
+   {
+    "who": "A",
+    "uz": "Saunotaan, uidaan, grillataan ja illalla poltetaan kokko.",
+    "ru": "Парятся в сауне, купаются, жарят на гриле, а вечером жгут костёр.",
+    "en": "We go to the sauna, swim, barbecue and in the evening light a bonfire."
+   },
+   {
+    "who": "B",
+    "uz": "Kuulostaa ihanalta! Mitä minun pitää ottaa mukaan?",
+    "ru": "Звучит чудесно! Что мне взять с собой?",
+    "en": "Sounds lovely! What should I bring?"
+   },
+   {
+    "who": "A",
+    "uz": "Uimapuku, lämmin villapaita ja hyttyskarkote!",
+    "ru": "Купальник, тёплый свитер и средство от комаров!",
+    "en": "A swimsuit, a warm jumper and mosquito repellent!"
+   },
+   {
+    "who": "B",
+    "uz": "Hyvä vinkki! Kiitos kutsusta!",
+    "ru": "Хороший совет! Спасибо за приглашение!",
+    "en": "Good tip! Thanks for the invitation!"
+   }
+  ],
+  "vocab": [
+   "juhannus",
+   "järvi",
+   "uida",
+   "kokko",
+   "kutsu"
+  ],
+  "intro_ru": "Лииса приглашает Анну провести Юханнус на даче у озера.",
+  "intro_uz": "Liisa kutsuu Annan viettämään juhannusta mökille järven rannalle.",
+  "intro_en": "Liisa invites Anna to spend Midsummer at a lakeside cottage.",
+  "speakers": {
+   "A": "Liisa",
+   "B": "Anna"
+  },
+  "note_ru": "На Юханнус финны едут на дачу: сауна, купание, костёр (kokko). Пассив saunotaan, uidaan, grillataan описывает, что «принято делать». «Mielelläni» — «с удовольствием». Даже летом вечера прохладные, а комаров много.",
+  "note_uz": "Juhannuksena suomalaiset lähtevät mökille: saunotaan, uidaan ja poltetaan kokko. Passiivi kertoo, mitä yleensä tehdään. ”Mielelläni” tarkoittaa ilomielin. Kesälläkin illat ovat viileitä ja hyttysiä on paljon.",
+  "note_en": "At Midsummer Finns go to their cottages: sauna, swimming and a bonfire (kokko). The passive forms saunotaan, uidaan, grillataan describe \"what people do\". \"Mielelläni\" means \"with pleasure\". Even in summer the evenings are cool and there are lots of mosquitoes."
+ },
+ {
+  "n": 16,
+  "cefr": "A2",
+  "section": "Город и транспорт",
+  "title_ru": "На поезде",
+  "title_uz": "Junassa",
+  "title_en": "On the Train",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hyvää päivää, lippujen tarkastus.",
+    "ru": "Добрый день, проверка билетов.",
+    "en": "Good afternoon, ticket inspection."
+   },
+   {
+    "who": "B",
+    "uz": "Päivää. Lippu on puhelimessa.",
+    "ru": "Добрый день. Билет в телефоне.",
+    "en": "Good afternoon. The ticket is on my phone."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos. Kaikki on kunnossa.",
+    "ru": "Спасибо. Всё в порядке.",
+    "en": "Thank you. Everything is fine."
+   },
+   {
+    "who": "B",
+    "uz": "Anteeksi, onko juna myöhässä?",
+    "ru": "Извините, поезд опаздывает?",
+    "en": "Excuse me, is the train late?"
+   },
+   {
+    "who": "A",
+    "uz": "Noin kymmenen minuuttia. Saavumme Tampereelle kello 15.40.",
+    "ru": "Минут на десять. Прибываем в Тампере в 15:40.",
+    "en": "About ten minutes. We'll arrive in Tampere at 15:40."
+   },
+   {
+    "who": "B",
+    "uz": "Onko junassa ravintolavaunu?",
+    "ru": "В поезде есть вагон-ресторан?",
+    "en": "Is there a restaurant car on the train?"
+   },
+   {
+    "who": "A",
+    "uz": "On, se on kolmannessa vaunussa.",
+    "ru": "Есть, в третьем вагоне.",
+    "en": "Yes, it's in the third carriage."
+   },
+   {
+    "who": "B",
+    "uz": "Voinko maksaa siellä kortilla?",
+    "ru": "Там можно расплатиться картой?",
+    "en": "Can I pay by card there?"
+   },
+   {
+    "who": "A",
+    "uz": "Voit. Hyvää matkaa!",
+    "ru": "Можно. Счастливого пути!",
+    "en": "You can. Have a good trip!"
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos!",
+    "ru": "Спасибо!",
+    "en": "Thanks!"
+   }
+  ],
+  "vocab": [
+   "juna",
+   "vaunu",
+   "laituri",
+   "lippu",
+   "matka"
+  ],
+  "intro_ru": "Анна едет на поезде из Хельсинки в Тампере и разговаривает с кондуктором.",
+  "intro_uz": "Anna matkustaa junalla Helsingistä Tampereelle ja puhuu konduktöörin kanssa.",
+  "intro_en": "Anna travels by train from Helsinki to Tampere and talks to the conductor.",
+  "speakers": {
+   "A": "Konduktööri",
+   "B": "Anna"
+  },
+  "note_ru": "Билеты VR покупают в приложении или на сайте, кондуктор проверяет их в телефоне. «Olla myöhässä» — «опаздывать». Порядковые числительные склоняются: kolmannessa vaunussa (в третьем вагоне). «Hyvää matkaa!» — «счастливого пути!». Tampere — с внешними падежами: Tampereelle.",
+  "note_uz": "VR:n liput ostetaan sovelluksesta tai verkosta, ja konduktööri tarkastaa ne puhelimesta. ”Olla myöhässä” tarkoittaa myöhästymistä. Järjestysluvut taipuvat: kolmannessa vaunussa. ”Hyvää matkaa!” toivotetaan matkalaiselle. Tampere taipuu ulkopaikallissijoissa: Tampereelle.",
+  "note_en": "VR train tickets are bought in the app or online, and the conductor checks them on your phone. \"Olla myöhässä\" means \"to be late\". Ordinal numbers decline: kolmannessa vaunussa (in the third carriage). \"Hyvää matkaa!\" means \"have a good trip!\". Tampere takes the external cases: Tampereelle."
+ },
+ {
+  "n": 17,
+  "cefr": "B1",
+  "section": "Работа и учёба",
+  "title_ru": "Собеседование",
+  "title_uz": "Työhaastattelu",
+  "title_en": "A Job Interview",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Tervetuloa! Kerro vähän itsestäsi.",
+    "ru": "Добро пожаловать! Расскажите немного о себе.",
+    "en": "Welcome! Tell me a little about yourself."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos. Olen ohjelmistotestaaja, ja minulla on viiden vuoden kokemus.",
+    "ru": "Спасибо. Я тестировщик программ, у меня пять лет опыта.",
+    "en": "Thank you. I'm a software tester with five years of experience."
+   },
+   {
+    "who": "A",
+    "uz": "Missä olet työskennellyt aiemmin?",
+    "ru": "Где вы работали раньше?",
+    "en": "Where have you worked before?"
+   },
+   {
+    "who": "B",
+    "uz": "Moskovassa pankkialan yrityksessä ja viime vuonna Helsingissä harjoittelijana.",
+    "ru": "В Москве в банковской компании, а в прошлом году — стажёром в Хельсинки.",
+    "en": "In Moscow at a banking company and last year as an intern in Helsinki."
+   },
+   {
+    "who": "A",
+    "uz": "Mikä sinua kiinnostaa tässä työpaikassa?",
+    "ru": "Что вас привлекает в этой работе?",
+    "en": "What interests you about this job?"
+   },
+   {
+    "who": "B",
+    "uz": "Yrityksenne tekee terveysteknologiaa, ja haluaisin tehdä työtä, jolla on merkitystä.",
+    "ru": "Ваша компания делает медицинские технологии, а я хотела бы работать там, где работа имеет смысл.",
+    "en": "Your company makes health technology, and I'd like to do work that matters."
+   },
+   {
+    "who": "A",
+    "uz": "Hyvä. Työkielemme on englanti, mutta osaatko suomea?",
+    "ru": "Хорошо. Рабочий язык у нас английский, но вы знаете финский?",
+    "en": "Good. Our working language is English, but do you know Finnish?"
+   },
+   {
+    "who": "B",
+    "uz": "Opiskelen suomea, ja ymmärrän jo arkikeskustelua.",
+    "ru": "Я учу финский и уже понимаю бытовой разговор.",
+    "en": "I'm studying Finnish and already understand everyday conversation."
+   },
+   {
+    "who": "A",
+    "uz": "Mitkä ovat vahvuutesi?",
+    "ru": "Какие у вас сильные стороны?",
+    "en": "What are your strengths?"
+   },
+   {
+    "who": "B",
+    "uz": "Olen tarkka ja pidän tiimityöstä. Opin myös nopeasti uusia asioita.",
+    "ru": "Я внимательна к деталям и люблю работать в команде. И быстро учусь новому.",
+    "en": "I'm precise and I like teamwork. I also learn new things quickly."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos. Ilmoitamme päätöksestä ensi viikolla.",
+    "ru": "Спасибо. Мы сообщим о решении на следующей неделе.",
+    "en": "Thank you. We'll let you know our decision next week."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos haastattelusta! Odotan kuulevani teistä.",
+    "ru": "Спасибо за собеседование! Буду ждать вашего ответа.",
+    "en": "Thank you for the interview! I look forward to hearing from you."
+   }
+  ],
+  "vocab": [
+   "työhaastattelu",
+   "kokemus",
+   "työpaikka",
+   "esimies",
+   "koulutus",
+   "yritys"
+  ],
+  "intro_ru": "Анна пришла на собеседование в IT-компанию в Эспоо.",
+  "intro_uz": "Anna on tullut työhaastatteluun IT-yritykseen Espooseen.",
+  "intro_en": "Anna has come to a job interview at an IT company in Espoo.",
+  "speakers": {
+   "A": "Esimies",
+   "B": "Anna"
+  },
+  "note_ru": "На собеседовании ценят конкретность и честность; преувеличение воспринимается плохо. Перфект «olet työskennellyt» — опыт без указания времени. «Työ, jolla on merkitystä» — придаточное с joka в адессиве. Часто обращаются на «ты» и в официальной ситуации. «Odotan kuulevani teistä» — книжная причастная конструкция.",
+  "note_uz": "Haastattelussa arvostetaan konkreettisuutta ja rehellisyyttä, liioittelu vaikuttaa huonolta. Perfekti ”olet työskennellyt” kertoo kokemuksesta. ”Työ, jolla on merkitystä” on relatiivilause. Virallisissakin tilanteissa sinutellaan usein. ”Odotan kuulevani teistä” on kirjakielinen lauseenvastike.",
+  "note_en": "Interviews value concreteness and honesty; exaggeration makes a poor impression. The perfect \"olet työskennellyt\" expresses experience. \"Työ, jolla on merkitystä\" is a relative clause with joka in the adessive. \"Sinä\" is often used even in formal situations. \"Odotan kuulevani teistä\" is a formal participle construction."
+ },
+ {
+  "n": 18,
+  "cefr": "B1",
+  "section": "Работа и учёба",
+  "title_ru": "Первый день на работе",
+  "title_uz": "Ensimmäinen työpäivä",
+  "title_en": "The First Day at Work",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Huomenta ja tervetuloa! Minä olen Sari, sinun perehdyttäjäsi.",
+    "ru": "Доброе утро и добро пожаловать! Я Сари, буду вводить тебя в курс дела.",
+    "en": "Good morning and welcome! I'm Sari, I'll be showing you the ropes."
+   },
+   {
+    "who": "B",
+    "uz": "Huomenta! Kiva tavata.",
+    "ru": "Доброе утро! Приятно познакомиться.",
+    "en": "Morning! Nice to meet you."
+   },
+   {
+    "who": "A",
+    "uz": "Tässä on sinun työpisteesi. Tietokone ja avaimet ovat pöydällä.",
+    "ru": "Вот твоё рабочее место. Компьютер и ключи на столе.",
+    "en": "Here's your workstation. The computer and keys are on the desk."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos. Milloin työpäivä alkaa?",
+    "ru": "Спасибо. Когда начинается рабочий день?",
+    "en": "Thanks. When does the working day start?"
+   },
+   {
+    "who": "A",
+    "uz": "Meillä on liukuva työaika. Useimmat tulevat kahdeksan ja yhdeksän välillä.",
+    "ru": "У нас гибкий график. Большинство приходят между восемью и девятью.",
+    "en": "We have flexible working hours. Most people come between eight and nine."
+   },
+   {
+    "who": "B",
+    "uz": "Entä lounas ja kahvitauot?",
+    "ru": "А обед и кофейные перерывы?",
+    "en": "And lunch and coffee breaks?"
+   },
+   {
+    "who": "A",
+    "uz": "Lounas on yleensä yhdeltätoista. Kahvia juodaan aamupäivällä ja iltapäivällä.",
+    "ru": "Обед обычно в одиннадцать. Кофе пьют утром и после обеда.",
+    "en": "Lunch is usually at eleven. Coffee is drunk in the morning and afternoon."
+   },
+   {
+    "who": "B",
+    "uz": "Voinko tehdä joskus etätöitä?",
+    "ru": "Можно иногда работать удалённо?",
+    "en": "Can I sometimes work remotely?"
+   },
+   {
+    "who": "A",
+    "uz": "Voit, kaksi päivää viikossa. Sovi siitä esimiehen kanssa.",
+    "ru": "Можно, два дня в неделю. Договорись об этом с начальником.",
+    "en": "Yes, two days a week. Agree on it with your manager."
+   },
+   {
+    "who": "B",
+    "uz": "Hienoa. Kenelle kerron, jos olen sairaana?",
+    "ru": "Отлично. Кому сообщить, если я заболею?",
+    "en": "Great. Whom do I tell if I'm ill?"
+   },
+   {
+    "who": "A",
+    "uz": "Ilmoita esimiehelle aamulla ennen yhdeksää.",
+    "ru": "Сообщи начальнику утром до девяти.",
+    "en": "Tell your manager in the morning before nine."
+   },
+   {
+    "who": "B",
+    "uz": "Selvä. Kiitos, että autat!",
+    "ru": "Ясно. Спасибо, что помогаешь!",
+    "en": "Got it. Thanks for helping!"
+   }
+  ],
+  "vocab": [
+   "työpaikka",
+   "avain",
+   "esimies",
+   "lounas",
+   "sairausloma"
+  ],
+  "intro_ru": "Анну взяли на работу. В первый день коллега Сари показывает ей офис.",
+  "intro_uz": "Anna sai työpaikan. Ensimmäisenä päivänä työkaveri Sari esittelee hänelle toimiston.",
+  "intro_en": "Anna got the job. On her first day her colleague Sari shows her around the office.",
+  "speakers": {
+   "A": "Sari",
+   "B": "Anna"
+  },
+  "note_ru": "«Liukuva työaika» — гибкий рабочий график, распространённый в Финляндии. Кофейные перерывы — традиция. «Etätyö» — удалённая работа. О болезни сообщают начальнику с утра; на несколько дней можно без справки, дальше нужна справка врача. «Kenelle?» — «кому?» (аллатив от kuka).",
+  "note_uz": "Liukuva työaika on Suomessa yleinen. Kahvitauot ovat perinne. Etätyöstä sovitaan esimiehen kanssa. Sairastumisesta ilmoitetaan esimiehelle aamulla, ja pidemmästä poissaolosta tarvitaan lääkärintodistus. ”Kenelle?” on kuka-sanan allatiivi.",
+  "note_en": "\"Liukuva työaika\" (flexible working hours) is common in Finland. Coffee breaks are a tradition. \"Etätyö\" is remote work. Illness is reported to the manager in the morning; for longer absences a doctor's certificate is needed. \"Kenelle?\" (to whom?) is the allative of kuka."
+ },
+ {
+  "n": 19,
+  "cefr": "B1",
+  "section": "Работа и учёба",
+  "title_ru": "Запись на языковые курсы",
+  "title_uz": "Kielikurssille ilmoittautuminen",
+  "title_en": "Signing Up for a Language Course",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei! Haluaisin ilmoittautua suomen kurssille.",
+    "ru": "Здравствуйте! Я бы хотела записаться на курс финского.",
+    "en": "Hi! I'd like to sign up for a Finnish course."
+   },
+   {
+    "who": "B",
+    "uz": "Hei! Millä tasolla olet nyt?",
+    "ru": "Здравствуйте! На каком вы сейчас уровне?",
+    "en": "Hi! What level are you at now?"
+   },
+   {
+    "who": "A",
+    "uz": "Olen käynyt kaksi kurssia. Luulen, että tasoni on A2.",
+    "ru": "Я прошла два курса. Думаю, мой уровень A2.",
+    "en": "I've done two courses. I think my level is A2."
+   },
+   {
+    "who": "B",
+    "uz": "Sitten sopisi B1-kurssi. Se alkaa syyskuussa.",
+    "ru": "Тогда подойдёт курс B1. Он начинается в сентябре.",
+    "en": "Then the B1 course would suit you. It starts in September."
+   },
+   {
+    "who": "A",
+    "uz": "Milloin tunnit ovat?",
+    "ru": "Когда занятия?",
+    "en": "When are the lessons?"
+   },
+   {
+    "who": "B",
+    "uz": "Tiistaisin ja torstaisin kello 17–19.",
+    "ru": "По вторникам и четвергам с 17 до 19.",
+    "en": "On Tuesdays and Thursdays from 5 to 7 pm."
+   },
+   {
+    "who": "A",
+    "uz": "Sopii hyvin, koska olen töissä päivällä. Paljonko kurssi maksaa?",
+    "ru": "Очень подходит, потому что днём я работаю. Сколько стоит курс?",
+    "en": "That suits me, because I work during the day. How much does the course cost?"
+   },
+   {
+    "who": "B",
+    "uz": "120 euroa lukukaudessa. Kirja ostetaan erikseen.",
+    "ru": "120 евро за семестр. Учебник покупается отдельно.",
+    "en": "120 euros a term. The book is bought separately."
+   },
+   {
+    "who": "A",
+    "uz": "Valmistaako kurssi YKI-testiin?",
+    "ru": "Курс готовит к экзамену YKI?",
+    "en": "Does the course prepare for the YKI test?"
+   },
+   {
+    "who": "B",
+    "uz": "Kyllä, kevään kurssilla harjoitellaan testitehtäviä.",
+    "ru": "Да, на весеннем курсе отрабатывают задания экзамена.",
+    "en": "Yes, the spring course practises test tasks."
+   },
+   {
+    "who": "A",
+    "uz": "Hienoa. Voinko ilmoittautua verkossa?",
+    "ru": "Отлично. Можно записаться онлайн?",
+    "en": "Great. Can I sign up online?"
+   },
+   {
+    "who": "B",
+    "uz": "Voit. Ilmoittautuminen alkaa elokuussa.",
+    "ru": "Можно. Запись начинается в августе.",
+    "en": "Yes. Registration starts in August."
+   }
+  ],
+  "vocab": [
+   "kurssi",
+   "koulutus",
+   "opiskella",
+   "tunti",
+   "kirja"
+  ],
+  "intro_ru": "Анна хочет продолжить изучение финского и приходит в народное училище.",
+  "intro_uz": "Anna haluaa jatkaa suomen opiskelua ja tulee kansalaisopistoon.",
+  "intro_en": "Anna wants to continue studying Finnish and comes to an adult education centre.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Virkailija"
+  },
+  "note_ru": "Языковые курсы проводят народные училища (kansalaisopisto, työväenopisto), университеты и училища. Дни недели с -isin означают регулярность: tiistaisin (по вторникам). «Lukukausi» — семестр. Экзамен YKI подтверждает уровень языка, уровень 3 обычно нужен для гражданства.",
+  "note_uz": "Kielikursseja järjestävät kansalais- ja työväenopistot, yliopistot ja oppilaitokset. Isin-pääte kertoo toistuvuudesta: tiistaisin. Lukukausi on puolen vuoden opiskelujakso. YKI-testi osoittaa kielitaidon, ja kansalaisuuteen vaaditaan yleensä taso 3.",
+  "note_en": "Language courses are run by adult education centres (kansalaisopisto, työväenopisto), universities and colleges. Weekdays with -isin express regularity: tiistaisin (on Tuesdays). \"Lukukausi\" means term. The YKI test certifies language level; level 3 is usually required for citizenship."
+ },
+ {
+  "n": 20,
+  "cefr": "B1",
+  "section": "Быт и услуги",
+  "title_ru": "Шумный сосед",
+  "title_uz": "Meluisa naapuri",
+  "title_en": "A Noisy Neighbour",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei, minä asun alakerrassa, asunnossa 12.",
+    "ru": "Привет, я живу этажом ниже, в квартире 12.",
+    "en": "Hi, I live downstairs, in flat 12."
+   },
+   {
+    "who": "B",
+    "uz": "Ai, hei! Onko jokin hätänä?",
+    "ru": "А, привет! Что-то случилось?",
+    "en": "Oh, hi! Is something wrong?"
+   },
+   {
+    "who": "A",
+    "uz": "Musiikki kuuluu meille myöhään illalla. En saa nukuttua.",
+    "ru": "Ваша музыка слышна у нас поздно вечером. Я не могу уснуть.",
+    "en": "We can hear your music late at night. I can't get to sleep."
+   },
+   {
+    "who": "B",
+    "uz": "Voi, anteeksi! En tiennyt, että se kuuluu alas.",
+    "ru": "Ой, извините! Я не знал, что её слышно внизу.",
+    "en": "Oh, sorry! I didn't know it could be heard downstairs."
+   },
+   {
+    "who": "A",
+    "uz": "Ei se mitään. Taloyhtiön järjestyssäännöissä hiljaisuus on kello 22:sta.",
+    "ru": "Ничего. По правилам дома тишина с 22 часов.",
+    "en": "No problem. The house rules say quiet hours start at 10 pm."
+   },
+   {
+    "who": "B",
+    "uz": "Totta. Minä teen iltaisin töitä kotona ja kuuntelen musiikkia samalla.",
+    "ru": "Это правда. Я по вечерам работаю дома и слушаю при этом музыку.",
+    "en": "True. I work at home in the evenings and listen to music at the same time."
+   },
+   {
+    "who": "A",
+    "uz": "Voisitko käyttää kuulokkeita kymmenen jälkeen?",
+    "ru": "Не мог бы ты после десяти пользоваться наушниками?",
+    "en": "Could you use headphones after ten?"
+   },
+   {
+    "who": "B",
+    "uz": "Totta kai. Hyvä idea.",
+    "ru": "Конечно. Хорошая идея.",
+    "en": "Of course. Good idea."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos, että ymmärrät.",
+    "ru": "Спасибо за понимание.",
+    "en": "Thanks for understanding."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos, että tulit kertomaan suoraan.",
+    "ru": "Спасибо, что пришла сказать прямо.",
+    "en": "Thanks for coming to tell me directly."
+   },
+   {
+    "who": "A",
+    "uz": "Jos jotain tulee, voit koputtaa minunkin oveen.",
+    "ru": "Если что, можешь и ко мне постучать.",
+    "en": "If anything comes up, you can knock on my door too."
+   },
+   {
+    "who": "B",
+    "uz": "Selvä. Hyvää yötä!",
+    "ru": "Договорились. Спокойной ночи!",
+    "en": "All right. Good night!"
+   }
+  ],
+  "vocab": [
+   "naapuri",
+   "musiikki",
+   "asunto",
+   "ovi",
+   "sääntö"
+  ],
+  "intro_ru": "Сосед сверху каждую ночь слушает громкую музыку. Анна решает поговорить с ним.",
+  "intro_uz": "Yläkerran naapuri kuuntelee joka yö kovaa musiikkia. Anna päättää puhua hänen kanssaan.",
+  "intro_en": "The upstairs neighbour plays loud music every night. Anna decides to talk to him.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Naapuri"
+  },
+  "note_ru": "В многоквартирных домах действуют правила (järjestyssäännöt): обычно тишина с 22 до 7. Проблемы сначала решают вежливым прямым разговором, затем пишут управляющему (isännöitsijä). «En saa nukuttua» — «не могу уснуть». Вежливая просьба — кондиционал: Voisitko…?",
+  "note_uz": "Kerrostaloissa noudatetaan järjestyssääntöjä, ja hiljaisuus on yleensä klo 22–7. Ongelmat ratkaistaan ensin kohteliaasti puhumalla, sitten otetaan yhteyttä isännöitsijään. ”En saa nukuttua” tarkoittaa, ettei uni tule. Kohtelias pyyntö tehdään konditionaalilla: Voisitko…?",
+  "note_en": "Blocks of flats have house rules (järjestyssäännöt): quiet hours are usually 22:00–7:00. Problems are first solved by a polite, direct talk, then by contacting the property manager (isännöitsijä). \"En saa nukuttua\" means \"I can't get to sleep\". A polite request uses the conditional: Voisitko…?"
+ },
+ {
+  "n": 21,
+  "cefr": "B1",
+  "section": "Быт и услуги",
+  "title_ru": "Разговор в детском саду",
+  "title_uz": "Keskustelu päiväkodissa",
+  "title_en": "A Talk at the Day-Care Centre",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei! Misha leikki tänään tosi iloisesti.",
+    "ru": "Привет! Миша сегодня очень весело играл.",
+    "en": "Hi! Misha played very happily today."
+   },
+   {
+    "who": "B",
+    "uz": "Hei! Kiva kuulla. Söikö hän hyvin?",
+    "ru": "Привет! Приятно слышать. Он хорошо поел?",
+    "en": "Hi! Nice to hear. Did he eat well?"
+   },
+   {
+    "who": "A",
+    "uz": "Söi, keittoa jopa kaksi lautasellista.",
+    "ru": "Да, супа даже две тарелки.",
+    "en": "Yes, he even had two plates of soup."
+   },
+   {
+    "who": "B",
+    "uz": "Hyvä! Kotona hän ei syö keittoa.",
+    "ru": "Отлично! Дома он суп не ест.",
+    "en": "Good! At home he doesn't eat soup."
+   },
+   {
+    "who": "A",
+    "uz": "Ulkoilimme kaksi kertaa. Huomenna menemme metsäretkelle.",
+    "ru": "Мы гуляли два раза. Завтра идём в поход в лес.",
+    "en": "We went outside twice. Tomorrow we're going on a forest trip."
+   },
+   {
+    "who": "B",
+    "uz": "Mitä hänen pitää ottaa mukaan?",
+    "ru": "Что ему взять с собой?",
+    "en": "What should he bring?"
+   },
+   {
+    "who": "A",
+    "uz": "Kumisaappaat, sadevaatteet ja vaihtovaatteet.",
+    "ru": "Резиновые сапоги, непромокаемую одежду и сменную одежду.",
+    "en": "Rubber boots, rain gear and a change of clothes."
+   },
+   {
+    "who": "B",
+    "uz": "Selvä. Puhuuko hän jo suomea muiden lasten kanssa?",
+    "ru": "Понятно. Он уже говорит по-фински с другими детьми?",
+    "en": "All right. Does he already speak Finnish with the other children?"
+   },
+   {
+    "who": "A",
+    "uz": "Puhuu, ja oppii joka päivä uusia sanoja. Puhukaa kotona omaa kieltänne.",
+    "ru": "Говорит и каждый день учит новые слова. Дома говорите на своём языке.",
+    "en": "Yes, and he learns new words every day. Speak your own language at home."
+   },
+   {
+    "who": "B",
+    "uz": "Niin teemme. Milloin on vanhempainilta?",
+    "ru": "Так и делаем. Когда родительское собрание?",
+    "en": "We do. When is the parents' evening?"
+   },
+   {
+    "who": "A",
+    "uz": "Ensi kuussa. Laitamme tiedon Wilmaan.",
+    "ru": "В следующем месяце. Мы разместим информацию в Wilma.",
+    "en": "Next month. We'll post the information on Wilma."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos! Hei hei!",
+    "ru": "Спасибо! До свидания!",
+    "en": "Thanks! Bye!"
+   }
+  ],
+  "vocab": [
+   "päiväkoti",
+   "lapsi",
+   "keitto",
+   "metsä",
+   "opettaja"
+  ],
+  "intro_ru": "Анна забирает сына Мишу из детского сада и разговаривает с воспитательницей.",
+  "intro_uz": "Anna hakee poikansa Mishan päiväkodista ja juttelee lastentarhanopettajan kanssa.",
+  "intro_en": "Anna picks up her son Misha from day care and talks with the teacher.",
+  "speakers": {
+   "A": "Opettaja",
+   "B": "Anna"
+  },
+  "note_ru": "В финских детских садах дети гуляют каждый день в любую погоду, поэтому нужна подходящая одежда. Специалисты советуют дома говорить на родном языке — это помогает и финскому. «Kaksi lautasellista» — «две тарелки (чего-то)». Информация для родителей — в системах вроде Wilma.",
+  "note_uz": "Päiväkodissa ulkoillaan joka päivä säällä kuin säällä, joten sopivat vaatteet ovat tärkeitä. Asiantuntijat suosittelevat oman äidinkielen puhumista kotona, koska se tukee myös suomen oppimista. ”Kaksi lautasellista” kertoo määrän. Tiedotteet tulevat esimerkiksi Wilmaan.",
+  "note_en": "Finnish day-care children go outside every day in any weather, so suitable clothes matter. Experts recommend speaking your mother tongue at home, which also supports learning Finnish. \"Kaksi lautasellista\" means \"two plates (of something)\". Information for parents comes via systems such as Wilma."
+ },
+ {
+  "n": 22,
+  "cefr": "B1",
+  "section": "Праздники и гости",
+  "title_ru": "Рождество в финской семье",
+  "title_uz": "Joulu suomalaisessa perheessä",
+  "title_en": "Christmas with a Finnish Family",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Tervetuloa! Hyvää joulua!",
+    "ru": "Добро пожаловать! С Рождеством!",
+    "en": "Welcome! Merry Christmas!"
+   },
+   {
+    "who": "B",
+    "uz": "Hyvää joulua! Toin teille pienen lahjan.",
+    "ru": "С Рождеством! Я принесла вам небольшой подарок.",
+    "en": "Merry Christmas! I brought you a small present."
+   },
+   {
+    "who": "A",
+    "uz": "Voi kiitos, ei olisi tarvinnut! Ota kengät pois ja tule sisään.",
+    "ru": "Ой, спасибо, не стоило! Разувайся и проходи.",
+    "en": "Oh, thank you, you shouldn't have! Take your shoes off and come in."
+   },
+   {
+    "who": "B",
+    "uz": "Täällä tuoksuu ihanalta!",
+    "ru": "Как здесь чудесно пахнет!",
+    "en": "It smells wonderful in here!"
+   },
+   {
+    "who": "A",
+    "uz": "Kinkku on uunissa. Syömme saunan jälkeen.",
+    "ru": "Ветчина в духовке. Будем есть после сауны.",
+    "en": "The ham is in the oven. We'll eat after the sauna."
+   },
+   {
+    "who": "B",
+    "uz": "Saunotteko jouluaattona?",
+    "ru": "Вы ходите в сауну в сочельник?",
+    "en": "Do you go to the sauna on Christmas Eve?"
+   },
+   {
+    "who": "A",
+    "uz": "Totta kai, se kuuluu jouluun. Kävimme myös aamupäivällä hautausmaalla.",
+    "ru": "Конечно, это часть Рождества. Утром мы ещё были на кладбище.",
+    "en": "Of course, it's part of Christmas. We also went to the cemetery this morning."
+   },
+   {
+    "who": "B",
+    "uz": "Miksi?",
+    "ru": "Зачем?",
+    "en": "Why?"
+   },
+   {
+    "who": "A",
+    "uz": "Viemme kynttilöitä sukulaisten haudoille. Se on kaunis perinne.",
+    "ru": "Мы относим свечи на могилы родственников. Это красивая традиция.",
+    "en": "We take candles to relatives' graves. It's a beautiful tradition."
+   },
+   {
+    "who": "B",
+    "uz": "Meillä Venäjällä joulua vietetään tammikuussa.",
+    "ru": "У нас в России Рождество празднуют в январе.",
+    "en": "In Russia we celebrate Christmas in January."
+   },
+   {
+    "who": "A",
+    "uz": "Mielenkiintoista! Kerro lisää ruoan ääressä.",
+    "ru": "Интересно! Расскажешь подробнее за едой.",
+    "en": "Interesting! Tell us more over dinner."
+   },
+   {
+    "who": "B",
+    "uz": "Mielelläni. Ja odotan jo joulupukkia!",
+    "ru": "С удовольствием. И я уже жду Йоулупукки!",
+    "en": "Gladly. And I'm already waiting for Joulupukki!"
+   }
+  ],
+  "vocab": [
+   "joulu",
+   "kinkku",
+   "lahja",
+   "kynttilä",
+   "perinne"
+  ],
+  "intro_ru": "Семья Микко пригласила Анну на рождественский сочельник.",
+  "intro_uz": "Mikon perhe on kutsunut Annan jouluaatoksi.",
+  "intro_en": "Mikko's family has invited Anna for Christmas Eve.",
+  "speakers": {
+   "A": "Mikon äiti",
+   "B": "Anna"
+  },
+  "note_ru": "Главный день финского Рождества — сочельник (jouluaatto). Традиции: сауна, ужин с ветчиной и запеканками, свечи на могилах близких, визит Йоулупукки. Гости приносят небольшой подарок и снимают обувь. «Ei olisi tarvinnut!» — вежливое «не стоило!».",
+  "note_uz": "Suomalaisen joulun pääpäivä on jouluaatto. Perinteisiin kuuluvat sauna, kinkku ja laatikot, kynttilät läheisten haudoilla ja joulupukin vierailu. Vieras tuo pienen lahjan ja riisuu kengät. ”Ei olisi tarvinnut!” on kohtelias kiitos.",
+  "note_en": "The main day of a Finnish Christmas is Christmas Eve (jouluaatto). Traditions include the sauna, dinner with ham and casseroles, candles on relatives' graves and a visit from Joulupukki. Guests bring a small present and take off their shoes. \"Ei olisi tarvinnut!\" is a polite \"you shouldn't have!\"."
+ },
+ {
+  "n": 23,
+  "cefr": "B1",
+  "section": "Быт и услуги",
+  "title_ru": "Сломалась стиральная машина",
+  "title_uz": "Pesukone on rikki",
+  "title_en": "The Washing Machine Is Broken",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Kiinteistöhuolto, Laaksonen.",
+    "ru": "Обслуживание недвижимости, Лааксонен.",
+    "en": "Property maintenance, Laaksonen speaking."
+   },
+   {
+    "who": "B",
+    "uz": "Hei, asun vuokra-asunnossa Kalliossa. Pesukone ei toimi.",
+    "ru": "Здравствуйте, я снимаю квартиру в Каллио. Стиральная машина не работает.",
+    "en": "Hello, I rent a flat in Kallio. The washing machine doesn't work."
+   },
+   {
+    "who": "A",
+    "uz": "Mikä vika siinä on?",
+    "ru": "Какая у неё неисправность?",
+    "en": "What's wrong with it?"
+   },
+   {
+    "who": "B",
+    "uz": "Kone ei poista vettä, ja lattialle tulee vettä.",
+    "ru": "Машина не сливает воду, и на полу вода.",
+    "en": "The machine doesn't drain, and water is getting onto the floor."
+   },
+   {
+    "who": "A",
+    "uz": "Sulje ensin vesihana koneen takaa.",
+    "ru": "Сначала закройте водяной кран за машиной.",
+    "en": "First turn off the water tap behind the machine."
+   },
+   {
+    "who": "B",
+    "uz": "Suljin jo. Onko kone vuokranantajan vai minun?",
+    "ru": "Уже закрыла. Машина арендодателя или моя?",
+    "en": "I already did. Does the machine belong to the landlord or to me?"
+   },
+   {
+    "who": "A",
+    "uz": "Jos kone kuuluu asuntoon, vuokranantaja maksaa korjauksen.",
+    "ru": "Если машина входит в квартиру, ремонт оплачивает арендодатель.",
+    "en": "If the machine comes with the flat, the landlord pays for the repair."
+   },
+   {
+    "who": "B",
+    "uz": "Se kuuluu asuntoon. Milloin joku voi tulla?",
+    "ru": "Входит. Когда кто-то может прийти?",
+    "en": "It does. When can someone come?"
+   },
+   {
+    "who": "A",
+    "uz": "Huoltomies tulee huomenna aamupäivällä. Saako hän avata oven yleisavaimella?",
+    "ru": "Мастер придёт завтра до обеда. Можно ему открыть дверь общим ключом?",
+    "en": "A technician will come tomorrow morning. May he open the door with a master key?"
+   },
+   {
+    "who": "B",
+    "uz": "Saa. Olen silloin töissä.",
+    "ru": "Можно. Я буду на работе.",
+    "en": "Yes. I'll be at work then."
+   },
+   {
+    "who": "A",
+    "uz": "Hyvä. Ilmoita myös vuokranantajalle vahingosta.",
+    "ru": "Хорошо. Сообщите о повреждении и арендодателю.",
+    "en": "Good. Also report the damage to your landlord."
+   },
+   {
+    "who": "B",
+    "uz": "Teen niin. Kiitos nopeasta avusta!",
+    "ru": "Так и сделаю. Спасибо за быструю помощь!",
+    "en": "I will. Thanks for the quick help!"
+   }
+  ],
+  "vocab": [
+   "pesukone",
+   "vika",
+   "korjata",
+   "vuokra",
+   "avain"
+  ],
+  "intro_ru": "В квартире Анны сломалась стиральная машина. Она звонит в обслуживающую компанию.",
+  "intro_uz": "Annan asunnon pesukone on hajonnut. Hän soittaa huoltoyhtiöön.",
+  "intro_en": "The washing machine in Anna's flat has broken. She calls the maintenance company.",
+  "speakers": {
+   "A": "Huolto",
+   "B": "Anna"
+  },
+  "note_ru": "О поломках в съёмной квартире сообщают обслуживающей компании (huoltoyhtiö) или управляющему; за технику, входящую в квартиру, обычно платит арендодатель. Мастер может войти в квартиру общим ключом (yleisavain) с разрешения жильца. «Kone kuuluu asuntoon» — «машина входит в квартиру».",
+  "note_uz": "Vuokra-asunnon vioista ilmoitetaan huoltoyhtiölle tai isännöitsijälle, ja asuntoon kuuluvien laitteiden korjauksen maksaa yleensä vuokranantaja. Huoltomies voi tulla sisään yleisavaimella asukkaan luvalla. ”Kone kuuluu asuntoon” tarkoittaa, että kone on osa vuokrattua asuntoa.",
+  "note_en": "Faults in a rented flat are reported to the maintenance company (huoltoyhtiö) or property manager; appliances that come with the flat are usually repaired at the landlord's expense. The technician can enter with a master key (yleisavain) with the tenant's permission. \"Kone kuuluu asuntoon\" means \"the machine comes with the flat\"."
+ },
+ {
+  "n": 24,
+  "cefr": "B1",
+  "section": "Здоровье",
+  "title_ru": "У врача",
+  "title_uz": "Lääkärin vastaanotolla",
+  "title_en": "At the Doctor's",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei, mikä sinut tänne tuo?",
+    "ru": "Здравствуйте, что вас привело?",
+    "en": "Hello, what brings you here?"
+   },
+   {
+    "who": "B",
+    "uz": "Selkäni on ollut kipeä viikon.",
+    "ru": "У меня неделю болит спина.",
+    "en": "My back has been hurting for a week."
+   },
+   {
+    "who": "A",
+    "uz": "Missä kohtaa kipu tuntuu?",
+    "ru": "Где именно чувствуется боль?",
+    "en": "Where exactly do you feel the pain?"
+   },
+   {
+    "who": "B",
+    "uz": "Alaselässä. Varsinkin aamulla ja kun istun pitkään.",
+    "ru": "В пояснице. Особенно утром и когда долго сижу.",
+    "en": "In my lower back. Especially in the morning and when I sit for a long time."
+   },
+   {
+    "who": "A",
+    "uz": "Millaista työtä teet?",
+    "ru": "Какая у вас работа?",
+    "en": "What kind of work do you do?"
+   },
+   {
+    "who": "B",
+    "uz": "Teen tietokonetyötä, istun noin kahdeksan tuntia päivässä.",
+    "ru": "Работаю за компьютером, сижу около восьми часов в день.",
+    "en": "I work on a computer, sitting about eight hours a day."
+   },
+   {
+    "who": "A",
+    "uz": "Tutkin selkäsi. Nojaa eteenpäin… Sattuuko tähän?",
+    "ru": "Я осмотрю вашу спину. Наклонитесь вперёд… Здесь больно?",
+    "en": "I'll examine your back. Lean forward… Does this hurt?"
+   },
+   {
+    "who": "B",
+    "uz": "Sattuu vähän.",
+    "ru": "Немного больно.",
+    "en": "A little."
+   },
+   {
+    "who": "A",
+    "uz": "Tämä on tavallinen lihasjännitys. Lepää, liiku kevyesti ja käytä särkylääkettä tarvittaessa.",
+    "ru": "Это обычное мышечное напряжение. Отдыхайте, двигайтесь понемногу и при необходимости принимайте обезболивающее.",
+    "en": "This is ordinary muscle tension. Rest, move lightly and take painkillers if needed."
+   },
+   {
+    "who": "B",
+    "uz": "Tarvitsenko sairauslomaa?",
+    "ru": "Мне нужен больничный?",
+    "en": "Do I need sick leave?"
+   },
+   {
+    "who": "A",
+    "uz": "Kirjoitan kolme päivää sairauslomaa. Ota yhteyttä, jos kipu ei helpota.",
+    "ru": "Выпишу больничный на три дня. Свяжитесь со мной, если боль не утихнет.",
+    "en": "I'll write you three days of sick leave. Contact me if the pain doesn't ease."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos, tohtori.",
+    "ru": "Спасибо, доктор.",
+    "en": "Thank you, doctor."
+   }
+  ],
+  "vocab": [
+   "selkä",
+   "kipu",
+   "tutkimus",
+   "lääkäri",
+   "sairausloma"
+  ],
+  "intro_ru": "У Анны болит спина. Она пришла к врачу производственной медицины.",
+  "intro_uz": "Annan selkä on kipeä. Hän on tullut työterveyslääkärin vastaanotolle.",
+  "intro_en": "Anna has back pain. She has come to see the occupational health doctor.",
+  "speakers": {
+   "A": "Lääkäri",
+   "B": "Anna"
+  },
+  "note_ru": "Производственная медицина (työterveyshuolto) — бесплатная для работника помощь, организуемая работодателем. «Selkäni on ollut kipeä» — перфект: состояние длится до сих пор. «Sattuuko?» — «больно?». «Tarvittaessa» — «при необходимости» (книжная форма). Больничный (sairausloma) оформляет врач, справку передают работодателю.",
+  "note_uz": "Työterveyshuolto on työnantajan järjestämää ja työntekijälle maksutonta terveydenhuoltoa. ”Selkäni on ollut kipeä” on perfekti, koska tila jatkuu yhä. ”Sattuuko?” kysyy kivusta. ”Tarvittaessa” on kirjakielinen muoto. Sairausloman kirjoittaa lääkäri, ja todistus toimitetaan työnantajalle.",
+  "note_en": "Occupational health care (työterveyshuolto) is arranged by the employer and free for the employee. \"Selkäni on ollut kipeä\" is the perfect: the condition continues. \"Sattuuko?\" means \"does it hurt?\". \"Tarvittaessa\" means \"if needed\" (formal). Sick leave (sairausloma) is written by a doctor and the certificate is given to the employer."
+ },
+ {
+  "n": 25,
+  "cefr": "B2",
+  "section": "Знакомство и общение",
+  "title_ru": "Разговор о выборах",
+  "title_uz": "Keskustelu vaaleista",
+  "title_en": "A Conversation About Elections",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Oletko jo päättänyt, ketä äänestät kuntavaaleissa?",
+    "ru": "Ты уже решила, за кого голосуешь на муниципальных выборах?",
+    "en": "Have you decided who you're voting for in the municipal elections?"
+   },
+   {
+    "who": "B",
+    "uz": "Voinko edes äänestää? En ole Suomen kansalainen.",
+    "ru": "А я вообще могу голосовать? Я не гражданка Финляндии.",
+    "en": "Can I even vote? I'm not a Finnish citizen."
+   },
+   {
+    "who": "A",
+    "uz": "Kuntavaaleissa voi äänestää, jos on asunut Suomessa tarpeeksi kauan.",
+    "ru": "На муниципальных выборах можно голосовать, если прожил в Финляндии достаточно долго.",
+    "en": "In municipal elections you can vote if you've lived in Finland long enough."
+   },
+   {
+    "who": "B",
+    "uz": "Olen asunut täällä kolme vuotta, ja kotikuntani on Helsinki.",
+    "ru": "Я живу здесь три года, мой домашний муниципалитет — Хельсинки.",
+    "en": "I've lived here for three years, and my municipality is Helsinki."
+   },
+   {
+    "who": "A",
+    "uz": "Silloin sinulla todennäköisesti on äänioikeus. Tarkista se vaalit.fi-sivulta.",
+    "ru": "Тогда у тебя, скорее всего, есть право голоса. Проверь на сайте vaalit.fi.",
+    "en": "Then you most likely have the right to vote. Check it on vaalit.fi."
+   },
+   {
+    "who": "B",
+    "uz": "Miten äänestäminen tapahtuu käytännössä?",
+    "ru": "Как голосование проходит на практике?",
+    "en": "How does voting work in practice?"
+   },
+   {
+    "who": "A",
+    "uz": "Kirjoitat lippuun ehdokkaan numeron. Ääni menee sekä ehdokkaalle että hänen puolueelleen.",
+    "ru": "Ты пишешь в бюллетене номер кандидата. Голос идёт и кандидату, и его партии.",
+    "en": "You write the candidate's number on the ballot. The vote goes to both the candidate and their party."
+   },
+   {
+    "who": "B",
+    "uz": "Entä jos en ole vaalipäivänä kotona?",
+    "ru": "А если в день выборов меня не будет дома?",
+    "en": "And if I'm not at home on election day?"
+   },
+   {
+    "who": "A",
+    "uz": "Voit äänestää ennakkoon missä tahansa ennakkoäänestyspaikassa, vaikka kirjastossa.",
+    "ru": "Можно проголосовать досрочно в любом пункте, например в библиотеке.",
+    "en": "You can vote in advance at any advance polling station, for example in a library."
+   },
+   {
+    "who": "B",
+    "uz": "Kätevää. Mutta miten valitsen ehdokkaan, kun en tunne puolueita hyvin?",
+    "ru": "Удобно. Но как выбрать кандидата, если я плохо знаю партии?",
+    "en": "Handy. But how do I choose a candidate when I don't know the parties well?"
+   },
+   {
+    "who": "A",
+    "uz": "Vaalikoneet auttavat. Vastaat kysymyksiin, ja kone ehdottaa sinulle sopivia ehdokkaita.",
+    "ru": "Помогают «машины выбора». Отвечаешь на вопросы, и система предлагает подходящих тебе кандидатов.",
+    "en": "Voting advice applications help. You answer questions and the tool suggests candidates who match you."
+   },
+   {
+    "who": "B",
+    "uz": "Hyvä vinkki. Minulle tärkeintä ovat koulut ja joukkoliikenne.",
+    "ru": "Хороший совет. Для меня важнее всего школы и общественный транспорт.",
+    "en": "Good tip. What matters most to me is schools and public transport."
+   },
+   {
+    "who": "A",
+    "uz": "Ne ovatkin juuri kunnan päätettäviä asioita. Äänestäminen kannattaa!",
+    "ru": "Это как раз то, что решает муниципалитет. Голосовать стоит!",
+    "en": "Those are exactly things the municipality decides. Voting is worth it!"
+   }
+  ],
+  "vocab": [
+   "vaalit",
+   "äänestää",
+   "ehdokas",
+   "puolue",
+   "kunta"
+  ],
+  "intro_ru": "Перед муниципальными выборами Анна и её коллега Юха обсуждают, может ли она голосовать.",
+  "intro_uz": "Ennen kuntavaaleja Anna ja hänen työkaverinsa Juha keskustelevat siitä, voiko Anna äänestää.",
+  "intro_en": "Before the municipal elections, Anna and her colleague Juha discuss whether she can vote.",
+  "speakers": {
+   "A": "Juha",
+   "B": "Anna"
+  },
+  "note_ru": "На муниципальных и областных выборах могут голосовать и иностранцы, прожившие в Финляндии определённое время (правила проверяйте на vaalit.fi). Голосуют за номер кандидата. «Ennakkoäänestys» — досрочное голосование, «vaalikone» — онлайн-анкета для выбора кандидата. «Kunnan päätettävä asia» — «вопрос, который решает муниципалитет» (причастие на -tAvA).",
+  "note_uz": "Kunta- ja aluevaaleissa voivat äänestää myös tietyn ajan Suomessa asuneet ulkomaalaiset (tarkista säännöt vaalit.fi-sivulta). Äänestyslippuun kirjoitetaan ehdokkaan numero. Ennakkoäänestys ja vaalikoneet helpottavat äänestämistä. ”Kunnan päätettävä asia” on tavapartisiippirakenne.",
+  "note_en": "Foreigners who have lived in Finland for a certain time can also vote in municipal and county elections (check the rules on vaalit.fi). You vote for a candidate's number. \"Ennakkoäänestys\" is advance voting, and a \"vaalikone\" is an online voting advice tool. \"Kunnan päätettävä asia\" (a matter for the municipality to decide) uses the -tAvA participle."
+ },
+ {
+  "n": 26,
+  "cefr": "B2",
+  "section": "Праздники и гости",
+  "title_ru": "Выпускной у соседей",
+  "title_uz": "Naapurin ylioppilasjuhlat",
+  "title_en": "The Neighbours' Graduation Party",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Naapurin Emma valmistuu lukiosta, ja minut kutsuttiin juhliin. Mitä siellä tapahtuu?",
+    "ru": "Соседская Эмма заканчивает гимназию, и меня пригласили на праздник. Что там происходит?",
+    "en": "The neighbours' Emma is graduating from upper secondary school, and I've been invited to the party. What happens there?"
+   },
+   {
+    "who": "B",
+    "uz": "Ensin on lakkiaiset koululla. Sen jälkeen juhlitaan kotona.",
+    "ru": "Сначала вручение фуражек в школе. Потом празднуют дома.",
+    "en": "First there's the capping ceremony at school. After that people celebrate at home."
+   },
+   {
+    "who": "A",
+    "uz": "Pitääkö minun mennä koululle?",
+    "ru": "Мне нужно идти в школу?",
+    "en": "Do I have to go to the school?"
+   },
+   {
+    "who": "B",
+    "uz": "Ei, se on yleensä vain perheelle. Kotijuhliin voi tulla vapaasti kutsussa mainittuna aikana.",
+    "ru": "Нет, это обычно только для семьи. На домашний праздник можно прийти в любое время, указанное в приглашении.",
+    "en": "No, that's usually just for the family. You can drop in to the home party any time within the hours on the invitation."
+   },
+   {
+    "who": "A",
+    "uz": "Kauanko siellä ollaan?",
+    "ru": "Сколько там находятся?",
+    "en": "How long do people stay?"
+   },
+   {
+    "who": "B",
+    "uz": "Tunnin, pari. Juodaan kahvia, syödään kakkua ja suolaisia herkkuja, onnitellaan ja lähdetään.",
+    "ru": "Час-другой. Пьют кофе, едят торт и солёные закуски, поздравляют и уходят.",
+    "en": "An hour or two. People drink coffee, eat cake and savoury snacks, congratulate and leave."
+   },
+   {
+    "who": "A",
+    "uz": "Mitä annetaan lahjaksi?",
+    "ru": "Что дарят?",
+    "en": "What do people give as a present?"
+   },
+   {
+    "who": "B",
+    "uz": "Ruusu on perinteinen. Useimmat antavat kortin ja vähän rahaa.",
+    "ru": "Роза — традиционный подарок. Большинство дарит открытку и немного денег.",
+    "en": "A rose is traditional. Most people give a card and a little money."
+   },
+   {
+    "who": "A",
+    "uz": "Paljonko rahaa on sopivasti?",
+    "ru": "Сколько денег уместно?",
+    "en": "How much money is appropriate?"
+   },
+   {
+    "who": "B",
+    "uz": "Naapurilta 20–30 euroa riittää hyvin. Tärkeintä on muistaa.",
+    "ru": "От соседа 20–30 евро вполне достаточно. Главное — внимание.",
+    "en": "From a neighbour 20–30 euros is quite enough. What matters is remembering."
+   },
+   {
+    "who": "A",
+    "uz": "Entä pukeutuminen?",
+    "ru": "А как одеться?",
+    "en": "And what to wear?"
+   },
+   {
+    "who": "B",
+    "uz": "Siisti arkiasu tai mekko. Ja sano Emmalle: ”Onnea ylioppilaalle!”",
+    "ru": "Аккуратная повседневная одежда или платье. И скажи Эмме: «Поздравляю выпускницу!»",
+    "en": "Neat casual clothes or a dress. And say to Emma: \"Congratulations to the graduate!\""
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos, nyt tiedän mitä tehdä. Ostan ruusun matkalla.",
+    "ru": "Спасибо, теперь я знаю, что делать. Куплю розу по дороге.",
+    "en": "Thanks, now I know what to do. I'll buy a rose on the way."
+   }
+  ],
+  "vocab": [
+   "juhla",
+   "ruusu",
+   "kakku",
+   "lahja",
+   "kutsu"
+  ],
+  "intro_ru": "Анну пригласили на выпускной праздник дочери соседей. Она советуется с Лиисой.",
+  "intro_uz": "Anna on kutsuttu naapurin tyttären ylioppilasjuhliin. Hän kysyy neuvoa Liisalta.",
+  "intro_en": "Anna has been invited to the graduation party of her neighbours' daughter. She asks Liisa for advice.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Liisa"
+  },
+  "note_ru": "Выпускной (ylioppilasjuhlat) празднуют в начале июня: в школе вручают белые фуражки (lakkiaiset), потом — приём дома. Гости приходят в указанные часы, недолго остаются, дарят розу, открытку и деньги. «Onnea ylioppilaalle!» — традиционное поздравление. Пассив «juodaan, syödään, onnitellaan» описывает, что принято делать.",
+  "note_uz": "Ylioppilasjuhlia vietetään kesäkuun alussa: ensin lakkiaiset koululla, sitten kotijuhla. Vieraat tulevat kutsussa mainittuun aikaan, viipyvät hetken ja antavat ruusun, kortin ja rahaa. ”Onnea ylioppilaalle!” on perinteinen onnittelu. Passiivi kertoo tavoista.",
+  "note_en": "Graduation parties (ylioppilasjuhlat) are held in early June: first the capping ceremony at school (lakkiaiset), then a reception at home. Guests come during the stated hours, stay briefly and give a rose, a card and money. \"Onnea ylioppilaalle!\" is the traditional congratulation. The passive \"juodaan, syödään, onnitellaan\" describes what people usually do."
+ },
+ {
+  "n": 27,
+  "cefr": "B2",
+  "section": "Город и транспорт",
+  "title_ru": "Штраф за парковку",
+  "title_uz": "Pysäköintivirhemaksu",
+  "title_en": "A Parking Fine",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei, sain eilen pysäköintivirhemaksun, mutta mielestäni se on aiheeton.",
+    "ru": "Здравствуйте, я вчера получила штраф за парковку, но, по-моему, он необоснован.",
+    "en": "Hello, I got a parking fine yesterday, but I think it's unjustified."
+   },
+   {
+    "who": "B",
+    "uz": "Kertoisitko maksun numeron?",
+    "ru": "Не назовёте номер штрафа?",
+    "en": "Could you tell me the number of the fine?"
+   },
+   {
+    "who": "A",
+    "uz": "Numero on 4518 2297. Pysäköin maksulliselle paikalle ja maksoin sovelluksella.",
+    "ru": "Номер 4518 2297. Я припарковалась на платном месте и оплатила через приложение.",
+    "en": "The number is 4518 2297. I parked in a paid space and paid with the app."
+   },
+   {
+    "who": "B",
+    "uz": "Hetkinen… Järjestelmän mukaan pysäköinti päättyi kello 14.00, ja maksu kirjoitettiin 14.20.",
+    "ru": "Минутку… По системе парковка закончилась в 14:00, а штраф выписан в 14:20.",
+    "en": "Just a moment… According to the system the parking ended at 14:00, and the fine was issued at 14:20."
+   },
+   {
+    "who": "A",
+    "uz": "Jatkoin pysäköintiä sovelluksessa kello 13.55. Minulla on siitä kuvakaappaus.",
+    "ru": "Я продлила парковку в приложении в 13:55. У меня есть скриншот.",
+    "en": "I extended the parking in the app at 13:55. I have a screenshot of it."
+   },
+   {
+    "who": "B",
+    "uz": "Siinä tapauksessa voit tehdä oikaisuvaatimuksen.",
+    "ru": "В таком случае вы можете подать требование о пересмотре.",
+    "en": "In that case you can file a request for review."
+   },
+   {
+    "who": "A",
+    "uz": "Miten se tehdään?",
+    "ru": "Как это сделать?",
+    "en": "How is it done?"
+   },
+   {
+    "who": "B",
+    "uz": "Verkkolomakkeella kaupungin sivuilla. Liitä mukaan kuvakaappaus ja kuitti.",
+    "ru": "Через онлайн-форму на сайте города. Приложите скриншот и квитанцию.",
+    "en": "With an online form on the city's website. Attach the screenshot and the receipt."
+   },
+   {
+    "who": "A",
+    "uz": "Pitääkö maksu maksaa sillä aikaa?",
+    "ru": "Нужно ли платить штраф, пока его рассматривают?",
+    "en": "Do I have to pay the fine in the meantime?"
+   },
+   {
+    "who": "B",
+    "uz": "Ei tarvitse, jos teet vaatimuksen määräajassa, eli 14 päivän kuluessa.",
+    "ru": "Не нужно, если подадите требование в срок, то есть в течение 14 дней.",
+    "en": "No, if you file the request on time, that is within 14 days."
+   },
+   {
+    "who": "A",
+    "uz": "Entä jos vaatimus hylätään?",
+    "ru": "А если требование отклонят?",
+    "en": "And if the request is rejected?"
+   },
+   {
+    "who": "B",
+    "uz": "Silloin voit valittaa hallinto-oikeuteen. Ohjeet ovat päätöksen liitteenä.",
+    "ru": "Тогда можно обжаловать в административном суде. Инструкции прилагаются к решению.",
+    "en": "Then you can appeal to the administrative court. Instructions are attached to the decision."
+   },
+   {
+    "who": "A",
+    "uz": "Selvä. Teen vaatimuksen vielä tänään. Kiitos neuvoista!",
+    "ru": "Понятно. Подам требование сегодня же. Спасибо за советы!",
+    "en": "All right. I'll file the request today. Thanks for the advice!"
+   },
+   {
+    "who": "B",
+    "uz": "Ole hyvä ja hyvää päivänjatkoa.",
+    "ru": "Пожалуйста, и хорошего дня.",
+    "en": "You're welcome, and have a nice day."
+   }
+  ],
+  "vocab": [
+   "sakko",
+   "pysäköidä",
+   "auto",
+   "kuitti",
+   "valitus"
+  ],
+  "intro_ru": "Анна нашла на лобовом стекле штраф за парковку и считает его несправедливым. Она звонит в городскую службу.",
+  "intro_uz": "Anna löysi tuulilasista pysäköintivirhemaksun ja pitää sitä epäreiluna. Hän soittaa kaupungin palveluun.",
+  "intro_en": "Anna has found a parking fine on her windscreen and thinks it's unfair. She calls the city service.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Virkailija"
+  },
+  "note_ru": "Несогласие с решением властей начинается с требования о пересмотре (oikaisuvaatimus) в само ведомство, затем — жалоба (valitus) в административный суд. Срок указан в инструкции. «Kertoisitko…?» — очень вежливая просьба в кондиционале. «Siinä tapauksessa» — «в таком случае». «Määräajassa» — «в установленный срок».",
+  "note_uz": "Viranomaisen päätökseen haetaan muutosta ensin oikaisuvaatimuksella ja sitten valittamalla hallinto-oikeuteen. Määräaika kerrotaan ohjeissa. ”Kertoisitko…?” on kohtelias konditionaali. ”Siinä tapauksessa” ja ”määräajassa” ovat tavallisia asiointi-ilmauksia.",
+  "note_en": "Disagreeing with an authority's decision starts with a request for review (oikaisuvaatimus) to the authority itself, then an appeal (valitus) to the administrative court. The deadline is given in the instructions. \"Kertoisitko…?\" is a very polite conditional request. \"Siinä tapauksessa\" (in that case) and \"määräajassa\" (within the deadline) are common official expressions."
+ },
+ {
+  "n": 28,
+  "cefr": "B2",
+  "section": "Город и транспорт",
+  "title_ru": "Забытая сумка",
+  "title_uz": "Unohtunut laukku",
+  "title_en": "A Forgotten Bag",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Löytötavaratoimisto, kuinka voin auttaa?",
+    "ru": "Бюро находок, чем могу помочь?",
+    "en": "Lost property office, how can I help?"
+   },
+   {
+    "who": "B",
+    "uz": "Hei, unohdin laukkuni ratikkaan eilen illalla.",
+    "ru": "Здравствуйте, я вчера вечером забыла сумку в трамвае.",
+    "en": "Hello, I left my bag on a tram yesterday evening."
+   },
+   {
+    "who": "A",
+    "uz": "Millä linjalla matkustit ja mihin aikaan?",
+    "ru": "На каком маршруте вы ехали и в какое время?",
+    "en": "Which line were you on and at what time?"
+   },
+   {
+    "who": "B",
+    "uz": "Linjalla 3, noin kello 21 Kauppatorilta Kallioon.",
+    "ru": "На третьем маршруте, около 21 часа от Рыночной площади до Каллио.",
+    "en": "On line 3, around 9 pm from the Market Square to Kallio."
+   },
+   {
+    "who": "A",
+    "uz": "Millainen laukku on?",
+    "ru": "Как выглядит сумка?",
+    "en": "What does the bag look like?"
+   },
+   {
+    "who": "B",
+    "uz": "Musta nahkalaukku, jossa on punainen avaimenperä.",
+    "ru": "Чёрная кожаная сумка с красным брелоком.",
+    "en": "A black leather bag with a red key ring."
+   },
+   {
+    "who": "A",
+    "uz": "Mitä laukussa oli?",
+    "ru": "Что было в сумке?",
+    "en": "What was in the bag?"
+   },
+   {
+    "who": "B",
+    "uz": "Lompakko, henkilökortti, avaimet ja kirja. Puhelin onneksi on minulla.",
+    "ru": "Кошелёк, удостоверение личности, ключи и книга. Телефон, к счастью, у меня.",
+    "en": "A wallet, my ID card, keys and a book. Luckily I have my phone."
+   },
+   {
+    "who": "A",
+    "uz": "Hetkinen, tarkistan… Meille on tuotu musta laukku linjalta 3. Onko lompakossa nimesi?",
+    "ru": "Минутку, проверю… Нам принесли чёрную сумку с третьего маршрута. В кошельке есть ваше имя?",
+    "en": "Just a moment, I'll check… A black bag has been brought in from line 3. Is your name in the wallet?"
+   },
+   {
+    "who": "B",
+    "uz": "On, henkilökortissa: Anna Petrova.",
+    "ru": "Есть, в удостоверении: Анна Петрова.",
+    "en": "Yes, on the ID card: Anna Petrova."
+   },
+   {
+    "who": "A",
+    "uz": "Hyvä uutinen, se on täällä. Voit hakea sen toimistosta arkisin kello 9–17.",
+    "ru": "Хорошая новость, она здесь. Можете забрать её в бюро по будням с 9 до 17.",
+    "en": "Good news, it's here. You can collect it from the office on weekdays from 9 to 5."
+   },
+   {
+    "who": "B",
+    "uz": "Ihanaa! Mitä minun pitää ottaa mukaan?",
+    "ru": "Чудесно! Что мне взять с собой?",
+    "en": "Wonderful! What do I need to bring?"
+   },
+   {
+    "who": "A",
+    "uz": "Jokin henkilöllisyystodistus, esimerkiksi passi. Säilytysmaksu on muutama euro.",
+    "ru": "Какой-нибудь документ, например паспорт. Плата за хранение — несколько евро.",
+    "en": "Some ID, for example your passport. There's a storage fee of a few euros."
+   },
+   {
+    "who": "B",
+    "uz": "Tulen huomenna aamulla. Kiitos todella paljon!",
+    "ru": "Приду завтра утром. Огромное спасибо!",
+    "en": "I'll come tomorrow morning. Thank you so much!"
+   }
+  ],
+  "vocab": [
+   "laukku",
+   "avain",
+   "passi",
+   "kirja",
+   "puhelin"
+  ],
+  "intro_ru": "Анна забыла сумку в трамвае и звонит в бюро находок.",
+  "intro_uz": "Anna unohti laukkunsa raitiovaunuun ja soittaa löytötavaratoimistoon.",
+  "intro_en": "Anna left her bag on a tram and calls the lost property office.",
+  "speakers": {
+   "A": "Virkailija",
+   "B": "Anna"
+  },
+  "note_ru": "Найденные в транспорте вещи передают в бюро находок (löytötavaratoimisto); за хранение берут небольшую плату. Описание вещи: «Millainen…?» — «какой…?», придаточное с jossa — «в которой есть». Пассив перфекта «on tuotu» — «принесли». Ratikka — разговорное «трамвай» (raitiovaunu).",
+  "note_uz": "Kulkuvälineisiin unohtuneet tavarat toimitetaan löytötavaratoimistoon, ja säilytyksestä peritään pieni maksu. Tavaraa kuvataan kysymällä ”Millainen…?” ja relatiivilauseella ”jossa on…”. ”On tuotu” on passiivin perfekti. Ratikka on puhekielinen sana raitiovaunulle.",
+  "note_en": "Items left on public transport go to the lost property office (löytötavaratoimisto), which charges a small storage fee. Items are described with \"Millainen…?\" (what kind…?) and a relative clause \"jossa on…\" (which has…). \"On tuotu\" is the passive perfect (\"has been brought\"). Ratikka is colloquial for tram (raitiovaunu)."
+ },
+ {
+  "n": 29,
+  "cefr": "B2",
+  "section": "Покупки и еда",
+  "title_ru": "Возврат товара",
+  "title_uz": "Tuotteen palautus",
+  "title_en": "Returning a Product",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei, ostin nämä kuulokkeet täältä kuukausi sitten, ja vasen puoli lakkasi toimimasta.",
+    "ru": "Здравствуйте, я купила эти наушники здесь месяц назад, и левый перестал работать.",
+    "en": "Hello, I bought these headphones here a month ago, and the left side stopped working."
+   },
+   {
+    "who": "B",
+    "uz": "Onko sinulla kuitti?",
+    "ru": "У вас есть чек?",
+    "en": "Do you have the receipt?"
+   },
+   {
+    "who": "A",
+    "uz": "On, tässä. Maksoin kortilla.",
+    "ru": "Есть, вот. Я платила картой.",
+    "en": "Yes, here. I paid by card."
+   },
+   {
+    "who": "B",
+    "uz": "Kiitos. Ovatko kuulokkeet pudonneet tai kastuneet?",
+    "ru": "Спасибо. Наушники не падали и не намокали?",
+    "en": "Thank you. Have the headphones been dropped or got wet?"
+   },
+   {
+    "who": "A",
+    "uz": "Ei, olen käyttänyt niitä vain kotona ja bussissa.",
+    "ru": "Нет, я пользовалась ими только дома и в автобусе.",
+    "en": "No, I've only used them at home and on the bus."
+   },
+   {
+    "who": "B",
+    "uz": "Tuotteella on vuoden takuu. Voimme lähettää ne huoltoon.",
+    "ru": "На товар год гарантии. Мы можем отправить их в ремонт.",
+    "en": "The product has a one-year guarantee. We can send them for repair."
+   },
+   {
+    "who": "A",
+    "uz": "Kauanko korjaus kestää?",
+    "ru": "Сколько займёт ремонт?",
+    "en": "How long will the repair take?"
+   },
+   {
+    "who": "B",
+    "uz": "Yleensä kahdesta kolmeen viikkoa.",
+    "ru": "Обычно две-три недели.",
+    "en": "Usually two to three weeks."
+   },
+   {
+    "who": "A",
+    "uz": "Se on aika pitkä aika. Voisinko saada uudet tilalle?",
+    "ru": "Это довольно долго. Не могла бы я получить новые взамен?",
+    "en": "That's quite a long time. Could I get a new pair instead?"
+   },
+   {
+    "who": "B",
+    "uz": "Jos vika on selvä, voimme vaihtaa ne heti. Testaan ne ensin.",
+    "ru": "Если неисправность очевидна, можем сразу заменить. Сначала проверю.",
+    "en": "If the fault is clear, we can exchange them right away. I'll test them first."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos. Kuluttajansuojalain mukaan myyjän pitää korjata tai vaihtaa virheellinen tuote.",
+    "ru": "Спасибо. По закону о защите прав потребителей продавец должен отремонтировать или заменить бракованный товар.",
+    "en": "Thanks. Under the Consumer Protection Act the seller must repair or replace a faulty product."
+   },
+   {
+    "who": "B",
+    "uz": "Aivan oikein… Vasemmasta puolesta ei tosiaan kuulu ääntä. Saat uudet kuulokkeet.",
+    "ru": "Совершенно верно… Из левого действительно нет звука. Вы получите новые наушники.",
+    "en": "Quite right… There really is no sound from the left side. You'll get new headphones."
+   },
+   {
+    "who": "A",
+    "uz": "Loistavaa, kiitos joustavuudesta!",
+    "ru": "Отлично, спасибо за гибкость!",
+    "en": "Excellent, thanks for being flexible!"
+   },
+   {
+    "who": "B",
+    "uz": "Ole hyvä. Säilytä uusikin kuitti!",
+    "ru": "Пожалуйста. Сохраните и новый чек!",
+    "en": "You're welcome. Keep the new receipt too!"
+   }
+  ],
+  "vocab": [
+   "kuitti",
+   "takuu",
+   "vika",
+   "palauttaa",
+   "kauppa"
+  ],
+  "intro_ru": "Наушники, купленные Анной месяц назад, перестали работать. Она приносит их в магазин.",
+  "intro_uz": "Annan kuukausi sitten ostamat kuulokkeet ovat lakanneet toimimasta. Hän vie ne kauppaan.",
+  "intro_en": "The headphones Anna bought a month ago have stopped working. She takes them to the shop.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Myyjä"
+  },
+  "note_ru": "Если товар бракованный (virheellinen), продавец по закону обязан его исправить или заменить; гарантия (takuu) — дополнительное обещание. Чек нужен как доказательство покупки. «Ovat lakanneet toimimasta» — «перестали работать» (элатив 3-го инфинитива). «Tilalle» — «взамен». «Kuluttajansuojalain mukaan» — «по закону о защите прав потребителей».",
+  "note_uz": "Virheellisen tuotteen myyjä on lain mukaan velvollinen korjaamaan tai vaihtamaan, ja takuu on lisälupaus. Kuitti todistaa oston. ”Lakata toimimasta” käyttää 3. infinitiivin elatiivia. ”Tilalle” tarkoittaa toisen sijaan.",
+  "note_en": "If a product is faulty (virheellinen), the seller is legally obliged to repair or replace it; a guarantee (takuu) is an extra promise. The receipt proves the purchase. \"Ovat lakanneet toimimasta\" (have stopped working) uses the elative of the 3rd infinitive. \"Tilalle\" means \"instead\". \"Kuluttajansuojalain mukaan\" means \"under the Consumer Protection Act\"."
+ },
+ {
+  "n": 30,
+  "cefr": "B2",
+  "section": "Быт и услуги",
+  "title_ru": "Повышение аренды",
+  "title_uz": "Vuokrankorotus",
+  "title_en": "A Rent Increase",
+  "lines": [
+   {
+    "who": "A",
+    "uz": "Hei, sain kirjeen, jossa kerrotaan, että vuokra nousee 90 eurolla.",
+    "ru": "Здравствуйте, я получила письмо о том, что аренда повышается на 90 евро.",
+    "en": "Hello, I got a letter saying the rent is going up by 90 euros."
+   },
+   {
+    "who": "B",
+    "uz": "Hei, kyllä. Taloyhtiön vastike nousi, ja myös korot ovat nousseet.",
+    "ru": "Здравствуйте, да. Взнос в жилищное товарищество вырос, и проценты тоже выросли.",
+    "en": "Hello, yes. The housing company charge went up, and interest rates have risen too."
+   },
+   {
+    "who": "A",
+    "uz": "Ymmärrän, mutta korotus on lähes kymmenen prosenttia. Se on paljon.",
+    "ru": "Понимаю, но повышение почти десять процентов. Это много.",
+    "en": "I understand, but the increase is almost ten per cent. That's a lot."
+   },
+   {
+    "who": "B",
+    "uz": "Vuokrasopimuksen mukaan vuokraa tarkistetaan vuosittain.",
+    "ru": "По договору аренды плата пересматривается ежегодно.",
+    "en": "Under the lease the rent is reviewed annually."
+   },
+   {
+    "who": "A",
+    "uz": "Sopimuksessa lukee, että vuokra sidotaan elinkustannusindeksiin. Indeksi nousi vain kolme prosenttia.",
+    "ru": "В договоре написано, что плата привязана к индексу стоимости жизни. Индекс вырос только на три процента.",
+    "en": "The lease says the rent is tied to the cost-of-living index. The index rose by only three per cent."
+   },
+   {
+    "who": "B",
+    "uz": "Hmm, se pitää paikkansa. Tarkistan sopimuksen uudelleen.",
+    "ru": "Хм, это верно. Я ещё раз проверю договор.",
+    "en": "Hmm, that's true. I'll check the lease again."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos. Haluaisin myös muistuttaa, että ikkunat vetävät, eikä niitä ole korjattu.",
+    "ru": "Спасибо. Ещё хочу напомнить, что из окон дует, а их так и не починили.",
+    "en": "Thank you. I'd also like to remind you that the windows are draughty and haven't been fixed."
+   },
+   {
+    "who": "B",
+    "uz": "Totta, olet maininnut siitä aiemmin. Lupaan, että huolto käy tässä kuussa.",
+    "ru": "Верно, вы говорили об этом раньше. Обещаю, что мастер придёт в этом месяце.",
+    "en": "True, you've mentioned it before. I promise maintenance will come this month."
+   },
+   {
+    "who": "A",
+    "uz": "Jos vuokra nousee indeksin mukaan, se on minulle kohtuullista.",
+    "ru": "Если плата вырастет по индексу, для меня это приемлемо.",
+    "en": "If the rent rises according to the index, that's reasonable for me."
+   },
+   {
+    "who": "B",
+    "uz": "Selvä. Lähetän uuden ilmoituksen, jossa korotus on kolme prosenttia.",
+    "ru": "Хорошо. Пришлю новое уведомление с повышением на три процента.",
+    "en": "All right. I'll send a new notice with a three per cent increase."
+   },
+   {
+    "who": "A",
+    "uz": "Kiitos. Voisitko lähettää sen myös sähköpostilla?",
+    "ru": "Спасибо. Не могли бы вы прислать его и по электронной почте?",
+    "en": "Thank you. Could you also send it by email?"
+   },
+   {
+    "who": "B",
+    "uz": "Totta kai. Ja ikkunoista sovitaan erikseen.",
+    "ru": "Конечно. А насчёт окон договоримся отдельно.",
+    "en": "Of course. And we'll arrange the windows separately."
+   },
+   {
+    "who": "A",
+    "uz": "Hyvä. Kiitos, että tämä ratkesi näin nopeasti.",
+    "ru": "Хорошо. Спасибо, что всё решилось так быстро.",
+    "en": "Good. Thanks for resolving this so quickly."
+   }
+  ],
+  "vocab": [
+   "vuokra",
+   "vuokranantaja",
+   "sopimus",
+   "asunto",
+   "kirje"
+  ],
+  "intro_ru": "Анна получила письмо о повышении арендной платы и звонит арендодателю.",
+  "intro_uz": "Anna on saanut kirjeen vuokrankorotuksesta ja soittaa vuokranantajalle.",
+  "intro_en": "Anna has received a letter about a rent increase and calls the landlord.",
+  "speakers": {
+   "A": "Anna",
+   "B": "Vuokranantaja"
+  },
+  "note_ru": "Повышение аренды возможно только по условиям договора (vuokrasopimus): часто плата привязана к индексу стоимости жизни (elinkustannusindeksi). Стоит внимательно читать договор и спокойно ссылаться на него. «Nousee 90 eurolla» — разница выражается адессивом. «Pitää paikkansa» — «соответствует действительности». «Ikkunat vetävät» — «из окон дует».",
+  "note_uz": "Vuokrankorotus on mahdollinen vain sopimuksen ehtojen mukaan, ja usein vuokra on sidottu elinkustannusindeksiin. Sopimus kannattaa lukea tarkasti ja siihen voi vedota rauhallisesti. Ero ilmaistaan adessiivilla: nousee 90 eurolla. ”Pitää paikkansa” tarkoittaa, että asia on totta.",
+  "note_en": "A rent increase is possible only under the terms of the lease (vuokrasopimus): rent is often tied to the cost-of-living index (elinkustannusindeksi). It pays to read the lease carefully and refer to it calmly. \"Nousee 90 eurolla\" – the difference is expressed with the adessive. \"Pitää paikkansa\" means \"to be true\". \"Ikkunat vetävät\" means \"the windows are draughty\"."
+ }
+]

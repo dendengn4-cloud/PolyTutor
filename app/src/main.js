@@ -32,6 +32,7 @@ import { renderSisterApps } from './screens/sisterapps.js';
 import { renderAnnounce, showAnnouncement } from './screens/announce.js';
 import { renderCodes } from './screens/codes.js';
 import { renderExam } from './screens/exam.js';
+import { renderLangExam } from './screens/langexam.js';
 import { kidsOn, kidsUnlocked, kidsPinScreen, renderKidsHome, renderKidsPlay, renderKidsAlbum, renderKidsStats } from './screens/kids.js';
 
 const TABS = ['home', 'path', 'settings'];
@@ -111,6 +112,7 @@ const SCREENS = {
   announce: renderAnnounce,
   codes: renderCodes,
   exam: renderExam,
+  langexam: renderLangExam,
   dictionary: renderDictionary,
   wordflags: renderWordFlags,
   welcome: renderWelcome,

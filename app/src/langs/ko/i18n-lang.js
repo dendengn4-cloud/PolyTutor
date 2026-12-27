@@ -5,6 +5,7 @@ export const OVERRIDES = {
     hello: (name) => `안녕하세요, ${name}!`,
     conjBtn: 'Формы', declBtn: 'Частицы', secConj: 'Формы глагола', secDecl: 'Частицы',
     declSub: 'Существительные словаря по уровням: какие формы частиц они принимают.',
+    lxTitle: 'Пробный TOPIK', lxShort: 'TOPIK I и II: словарь и грамматика, 40 вопросов',
     examTitle: 'Пробный экзамен KIIP', examShort: '40 вопросов по темам курса, для сдачи — 70%',
     examNote: 'Это тренажёр по темам курса: настоящую итоговую оценку KIIP проводит Фонд иммиграции Кореи, вопросы там другие.',
     exRuUz: 'Выберите слово на корейском',
@@ -41,6 +42,7 @@ export const OVERRIDES = {
   },
   ko: {
     hello: (name) => `안녕하세요, ${name}님!`,
+    lxTitle: 'TOPIK 모의시험', lxShort: 'TOPIK I·II 어휘와 문법, 40문항',
     examTitle: '사회통합프로그램 모의시험', examShort: '과정 주제에 관한 40문항, 70% 이상이면 합격',
     examRight: '맞았어요', examWrong: (a) => `틀렸어요. 정답: ${a}`, examScore: (n) => `정답: ${n}`,
     examPassed: '합격!', examFailed: '아직 불합격', examResult: (a, b, p) => `${b}문항 중 ${a}문항 — ${p}% (70% 필요)`,
@@ -51,6 +53,7 @@ export const OVERRIDES = {
     hello: (name) => `안녕하세요, ${name}!`,
     conjBtn: 'Forms', declBtn: 'Particles', secConj: 'Verb forms', secDecl: 'Particles',
     declSub: 'Dictionary nouns by level: which particle forms they take.',
+    lxTitle: 'TOPIK practice test', lxShort: 'TOPIK I and II: vocabulary and grammar, 40 questions',
     examTitle: 'KIIP practice test', examShort: '40 questions on the course topics, 70% to pass',
     examNote: 'This is practice on the course topics: the real KIIP assessment is run by the Korea Immigration Foundation with different questions.',
     exRuUz: 'Choose the Korean word',

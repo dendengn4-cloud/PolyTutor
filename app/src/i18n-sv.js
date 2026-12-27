@@ -2,6 +2,30 @@
 // Ключи — те же, что у ru/en в i18n.js; чего здесь нет, берётся из русского.
 // Тексты, которые зависят от изучаемого языка, дополнительно задаёт app/src/langs/sv/i18n-lang.js.
 export const sv = {
+  // пробные экзамены: начало, попытки, досрочное завершение
+  examStart: 'Starta',
+  examFinish: 'Avsluta',
+  examFinishSure: 'Avsluta nu? Obesvarade frågor räknas som fel',
+  examBest: (p) => `Bästa resultat: ${p} %`,
+  examAttempts: 'Dina försök',
+  examNoAttempts: 'Inga försök än',
+  examYour: (a) => `Ditt svar: ${a}`,
+  examNoAnswer: 'inget svar',
+  examResultP: (a, b, p, need) => `${a} av ${b} — ${p} % (${need} % krävs)`,
+  examMarkPass: 'godkänt',
+  examMarkFail: 'inte godkänt',
+  // пробный экзамен по языку
+  lxTitle: 'Provexamen i språket',
+  lxShort: 'Ordförråd och grammatik efter examensnivå',
+  lxPick: 'Välj nivå',
+  lxPartSub: (n, g) => `${n} frågor · nivåer: ${g}`,
+  lxSecVocab: 'Ordförråd',
+  lxSecFill: 'Ord i en mening',
+  lxSecGrammar: 'Grammatik',
+  lxHint: (w) => `Ledtråd: ${w}`,
+  lxGrade: (g) => `Din nivå: ${g}`,
+  lxNoGrade: 'Ännu under första nivån',
+  lxResult: (a, b, p) => `${a} av ${b} — ${p} %`,
   appName: 'Polytutor',
   loading: 'Laddar…',
   loginNeeded: 'Öppna appen via boten i Telegram.',

@@ -10,4 +10,5 @@ export const FEATURES = {
   DIALOGS: true,
   COLLOQUIAL: true,
   CIVICS_EXAM: false,
+  LANG_EXAM: true,   // пробный экзамен по языку (описание — supabase/lang/<код>)
 };

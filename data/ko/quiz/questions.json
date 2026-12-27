@@ -21544,5 +21544,1301 @@
    "A holiday"
   ],
   "quote_ru": "«клуб» (동호회)"
+ },
+ {
+  "course": "grammar",
+  "n": 42,
+  "k": 1,
+  "q_ru": "Какая доля корейских слов китайского происхождения?",
+  "options_ru": [
+   "около 60 %",
+   "около 10 %",
+   "около 90 %",
+   "около 30 %"
+  ],
+  "q_uz": "한국어 어휘 중 한자어는 약 몇 %입니까?",
+  "options_uz": [
+   "около 60 %",
+   "около 10 %",
+   "около 90 %",
+   "около 30 %"
+  ],
+  "q_en": "What share of Korean words is Sino-Korean?",
+  "options_en": [
+   "около 60 %",
+   "около 10 %",
+   "около 90 %",
+   "около 30 %"
+  ],
+  "quote_ru": "около 60 % корейских слов"
+ },
+ {
+  "course": "grammar",
+  "n": 42,
+  "k": 2,
+  "q_ru": "Как корейцы называют иероглиф 學?",
+  "options_ru": [
+   "배울 학",
+   "학교 학",
+   "배우 학",
+   "학생 학"
+  ],
+  "q_uz": "學은 어떻게 부릅니까?",
+  "options_uz": [
+   "배울 학",
+   "학교 학",
+   "배우 학",
+   "학생 학"
+  ],
+  "q_en": "How do Koreans name the character 學?",
+  "options_en": [
+   "배울 학",
+   "학교 학",
+   "배우 학",
+   "학생 학"
+  ],
+  "quote_ru": "學 — 배울 학"
+ },
+ {
+  "course": "grammar",
+  "n": 42,
+  "k": 3,
+  "q_ru": "Сколько базовых иероглифов утверждено для школы?",
+  "options_ru": [
+   "1 800",
+   "500",
+   "3 500",
+   "900"
+  ],
+  "q_uz": "교육용 기초 한자는 몇 자입니까?",
+  "options_uz": [
+   "1 800",
+   "500",
+   "3 500",
+   "900"
+  ],
+  "q_en": "How many basic characters are set for schools?",
+  "options_en": [
+   "1 800",
+   "500",
+   "3 500",
+   "900"
+  ],
+  "quote_ru": "1 800 базовых иероглифов"
+ },
+ {
+  "course": "grammar",
+  "n": 42,
+  "k": 4,
+  "q_ru": "Кто создал хангыль в 1443 году?",
+  "options_ru": [
+   "король Седжон",
+   "король Кванджон",
+   "король Тхэджо",
+   "король Чонджо"
+  ],
+  "q_uz": "1443년에 한글을 만든 사람은?",
+  "options_uz": [
+   "세종대왕",
+   "광종",
+   "태조",
+   "정조"
+  ],
+  "q_en": "Who created Hangul in 1443?",
+  "options_en": [
+   "King Sejong",
+   "King Gwangjong",
+   "King Taejo",
+   "King Jeongjo"
+  ],
+  "quote_ru": "король Седжон создал хангыль"
+ },
+ {
+  "course": "grammar",
+  "n": 42,
+  "k": 5,
+  "q_ru": "Какое правило верно для ханча?",
+  "options_ru": [
+   "один иероглиф — один слог",
+   "один иероглиф — одна буква",
+   "один иероглиф — одно слово из трёх слогов",
+   "у иероглифа нет постоянного значения"
+  ],
+  "q_uz": "한자에 대해 맞는 것은?",
+  "options_uz": [
+   "한자 한 글자는 한 음절",
+   "한자 한 글자는 한 자모",
+   "한자 한 글자는 세 음절",
+   "한자에는 일정한 뜻이 없음"
+  ],
+  "q_en": "Which rule about hanja is true?",
+  "options_en": [
+   "one character is one syllable",
+   "one character is one letter",
+   "one character is three syllables",
+   "a character has no stable meaning"
+  ],
+  "quote_ru": "один иероглиф — один слог"
+ },
+ {
+  "course": "grammar",
+  "n": 42,
+  "k": 6,
+  "q_ru": "Где в этой программе показываются ханча?",
+  "options_ru": [
+   "после транскрипции китайско-корейских слов",
+   "только в тестах",
+   "вместо хангыля",
+   "нигде"
+  ],
+  "q_uz": "이 앱에서 한자는 어디에 나옵니까?",
+  "options_uz": [
+   "한자어 발음 표기 뒤",
+   "시험에만",
+   "한글 대신",
+   "어디에도 없음"
+  ],
+  "q_en": "Where does this app show hanja?",
+  "options_en": [
+   "after the transcription of Sino-Korean words",
+   "only in tests",
+   "instead of Hangul",
+   "nowhere"
+  ],
+  "quote_ru": "показываются после транскрипции"
+ },
+ {
+  "course": "grammar",
+  "n": 43,
+  "k": 1,
+  "q_ru": "Как читается 六月?",
+  "options_ru": [
+   "유월",
+   "육월",
+   "륙월",
+   "여섯월"
+  ],
+  "q_uz": "六月은 어떻게 읽습니까?",
+  "options_uz": [
+   "유월",
+   "육월",
+   "륙월",
+   "여섯월"
+  ],
+  "q_en": "How is 六月 read?",
+  "options_en": [
+   "유월",
+   "육월",
+   "륙월",
+   "여섯월"
+  ],
+  "quote_ru": "六月 유월"
+ },
+ {
+  "course": "grammar",
+  "n": 43,
+  "k": 2,
+  "q_ru": "Как читается 十月?",
+  "options_ru": [
+   "시월",
+   "십월",
+   "열월",
+   "실월"
+  ],
+  "q_uz": "十月은 어떻게 읽습니까?",
+  "options_uz": [
+   "시월",
+   "십월",
+   "열월",
+   "실월"
+  ],
+  "q_en": "How is 十月 read?",
+  "options_en": [
+   "시월",
+   "십월",
+   "열월",
+   "실월"
+  ],
+  "quote_ru": "十月 시월"
+ },
+ {
+  "course": "grammar",
+  "n": 43,
+  "k": 3,
+  "q_ru": "Какой иероглиф в слове 수요일?",
+  "options_ru": [
+   "水",
+   "手",
+   "數",
+   "樹"
+  ],
+  "q_uz": "수요일의 \"수\"는 어떤 한자입니까?",
+  "options_uz": [
+   "水",
+   "手",
+   "數",
+   "樹"
+  ],
+  "q_en": "Which character is in 수요일?",
+  "options_en": [
+   "水",
+   "手",
+   "數",
+   "樹"
+  ],
+  "quote_ru": "水 вода (Меркурий)"
+ },
+ {
+  "course": "grammar",
+  "n": 43,
+  "k": 4,
+  "q_ru": "Что значит 萬?",
+  "options_ru": [
+   "10 000",
+   "1 000",
+   "100",
+   "100 000"
+  ],
+  "q_uz": "萬은 얼마입니까?",
+  "options_uz": [
+   "10 000",
+   "1 000",
+   "100",
+   "100 000"
+  ],
+  "q_en": "What is 萬?",
+  "options_en": [
+   "10 000",
+   "1 000",
+   "100",
+   "100 000"
+  ],
+  "quote_ru": "萬 만"
+ },
+ {
+  "course": "grammar",
+  "n": 43,
+  "k": 5,
+  "q_ru": "Как по-корейски «до полудня»?",
+  "options_ru": [
+   "오전",
+   "오후",
+   "정오",
+   "전후"
+  ],
+  "q_uz": "\"до полудня\"는?",
+  "options_uz": [
+   "오전",
+   "오후",
+   "정오",
+   "전후"
+  ],
+  "q_en": "How do you say \"a.m.\"?",
+  "options_en": [
+   "오전",
+   "오후",
+   "정오",
+   "전후"
+  ],
+  "quote_ru": "午前 오전 «до полудня»"
+ },
+ {
+  "course": "grammar",
+  "n": 43,
+  "k": 6,
+  "q_ru": "Какой иероглиф общий в 생일 и 매일?",
+  "options_ru": [
+   "日",
+   "月",
+   "生",
+   "每"
+  ],
+  "q_uz": "생일과 매일에 공통인 한자는?",
+  "options_uz": [
+   "日",
+   "月",
+   "生",
+   "每"
+  ],
+  "q_en": "Which character do 생일 and 매일 share?",
+  "options_en": [
+   "日",
+   "月",
+   "生",
+   "每"
+  ],
+  "quote_ru": "生日 생일 «день рождения», 每日 매일"
+ },
+ {
+  "course": "grammar",
+  "n": 44,
+  "k": 1,
+  "q_ru": "Как читается 女子?",
+  "options_ru": [
+   "여자",
+   "녀자",
+   "너자",
+   "요자"
+  ],
+  "q_uz": "女子는 어떻게 읽습니까?",
+  "options_uz": [
+   "여자",
+   "녀자",
+   "너자",
+   "요자"
+  ],
+  "q_en": "How is 女子 read?",
+  "options_en": [
+   "여자",
+   "녀자",
+   "너자",
+   "요자"
+  ],
+  "quote_ru": "в начале слова — 여: 女子 여자"
+ },
+ {
+  "course": "grammar",
+  "n": 44,
+  "k": 2,
+  "q_ru": "Как называется правило, по которому 女 в начале слова — 여?",
+  "options_ru": [
+   "두음법칙",
+   "모음조화",
+   "구개음화",
+   "비음화"
+  ],
+  "q_uz": "女가 첫머리에서 여가 되는 규칙은?",
+  "options_uz": [
+   "두음법칙",
+   "모음조화",
+   "구개음화",
+   "비음화"
+  ],
+  "q_en": "What is the rule that makes 女 into 여 at the start of a word?",
+  "options_en": [
+   "두음법칙",
+   "모음조화",
+   "구개음화",
+   "비음화"
+  ],
+  "quote_ru": "закон начального звука (두음법칙)"
+ },
+ {
+  "course": "grammar",
+  "n": 44,
+  "k": 3,
+  "q_ru": "Что значит 인구?",
+  "options_ru": [
+   "население",
+   "вход",
+   "человек",
+   "рот"
+  ],
+  "q_uz": "인구의 뜻은?",
+  "options_uz": [
+   "사람의 수",
+   "들어가는 곳",
+   "사람",
+   "입"
+  ],
+  "q_en": "What does 인구 mean?",
+  "options_en": [
+   "population",
+   "entrance",
+   "person",
+   "mouth"
+  ],
+  "quote_ru": "인구 人口 «население»"
+ },
+ {
+  "course": "grammar",
+  "n": 44,
+  "k": 4,
+  "q_ru": "Что значит 모국어?",
+  "options_ru": [
+   "родной язык",
+   "иностранный язык",
+   "язык матери-иностранки",
+   "государственный язык"
+  ],
+  "q_uz": "모국어의 뜻은?",
+  "options_uz": [
+   "태어나서 처음 배운 말",
+   "외국어",
+   "외국인 어머니의 말",
+   "국어"
+  ],
+  "q_en": "What does 모국어 mean?",
+  "options_en": [
+   "mother tongue",
+   "foreign language",
+   "a foreign mother's language",
+   "state language"
+  ],
+  "quote_ru": "모국어 母國語 «родной язык»"
+ },
+ {
+  "course": "grammar",
+  "n": 44,
+  "k": 5,
+  "q_ru": "Какое слово официальнее?",
+  "options_ru": [
+   "부친",
+   "아버지",
+   "아빠",
+   "애비"
+  ],
+  "q_uz": "더 격식 있는 말은?",
+  "options_uz": [
+   "부친",
+   "아버지",
+   "아빠",
+   "애비"
+  ],
+  "q_en": "Which word is more formal?",
+  "options_en": [
+   "부친",
+   "아버지",
+   "아빠",
+   "애비"
+  ],
+  "quote_ru": "второе — официальнее"
+ },
+ {
+  "course": "grammar",
+  "n": 44,
+  "k": 6,
+  "q_ru": "Что значит 家 в слове 작가?",
+  "options_ru": [
+   "мастер своего дела",
+   "дом",
+   "семья",
+   "род"
+  ],
+  "q_uz": "작가의 家는 무슨 뜻입니까?",
+  "options_uz": [
+   "전문가",
+   "집",
+   "가족",
+   "족"
+  ],
+  "q_en": "What does 家 mean in 작가?",
+  "options_en": [
+   "expert",
+   "house",
+   "family",
+   "clan"
+  ],
+  "quote_ru": "«мастер своего дела»"
+ },
+ {
+  "course": "grammar",
+  "n": 45,
+  "k": 1,
+  "q_ru": "Что значит 大 в 大韓民國?",
+  "options_ru": [
+   "великий",
+   "народ",
+   "государство",
+   "Корея"
+  ],
+  "q_uz": "大韓民國의 大는?",
+  "options_uz": [
+   "큰",
+   "백성",
+   "나라",
+   "한"
+  ],
+  "q_en": "What does 大 mean in 大韓民國?",
+  "options_en": [
+   "great",
+   "people",
+   "state",
+   "Korea"
+  ],
+  "quote_ru": "大 «великий»"
+ },
+ {
+  "course": "grammar",
+  "n": 45,
+  "k": 2,
+  "q_ru": "Что значит 강남?",
+  "options_ru": [
+   "к югу от реки",
+   "южная гора",
+   "Южные ворота",
+   "восточное море"
+  ],
+  "q_uz": "강남의 뜻은?",
+  "options_uz": [
+   "강의 남쪽",
+   "남쪽 산",
+   "남쪽 문",
+   "동쪽 바다"
+  ],
+  "q_en": "What does 강남 mean?",
+  "options_en": [
+   "south of the river",
+   "south mountain",
+   "South Gate",
+   "east sea"
+  ],
+  "quote_ru": "江南 강남 «к югу от реки (Ханган)»"
+ },
+ {
+  "course": "grammar",
+  "n": 45,
+  "k": 3,
+  "q_ru": "Как пишется «выход»?",
+  "options_ru": [
+   "出口",
+   "入口",
+   "人口",
+   "出入"
+  ],
+  "q_uz": "\"출구\"의 한자는?",
+  "options_uz": [
+   "出口",
+   "入口",
+   "人口",
+   "出入"
+  ],
+  "q_en": "How is \"exit\" written?",
+  "options_en": [
+   "出口",
+   "入口",
+   "人口",
+   "出入"
+  ],
+  "quote_ru": "出口 출구 «выход»"
+ },
+ {
+  "course": "grammar",
+  "n": 45,
+  "k": 4,
+  "q_ru": "У какого слова нет иероглифов?",
+  "options_ru": [
+   "서울",
+   "한국",
+   "경기도",
+   "한강"
+  ],
+  "q_uz": "한자가 없는 낱말은?",
+  "options_uz": [
+   "서울",
+   "한국",
+   "경기도",
+   "한강"
+  ],
+  "q_en": "Which word has no characters?",
+  "options_en": [
+   "서울",
+   "한국",
+   "경기도",
+   "한강"
+  ],
+  "quote_ru": "самой столицы 서울 — исконное слово"
+ },
+ {
+  "course": "grammar",
+  "n": 45,
+  "k": 5,
+  "q_ru": "Что значит 區 в адресе?",
+  "options_ru": [
+   "район города",
+   "провинция",
+   "уезд",
+   "квартал"
+  ],
+  "q_uz": "주소의 區는?",
+  "options_uz": [
+   "구",
+   "도",
+   "군",
+   "동"
+  ],
+  "q_en": "What does 區 mean in an address?",
+  "options_en": [
+   "city district",
+   "province",
+   "county",
+   "neighbourhood"
+  ],
+  "quote_ru": "區 구 «район города»"
+ },
+ {
+  "course": "grammar",
+  "n": 45,
+  "k": 6,
+  "q_ru": "Что такое 美國?",
+  "options_ru": [
+   "США",
+   "Великобритания",
+   "Япония",
+   "Китай"
+  ],
+  "q_uz": "美國은?",
+  "options_uz": [
+   "미국",
+   "영국",
+   "일본",
+   "중국"
+  ],
+  "q_en": "What is 美國?",
+  "options_en": [
+   "USA",
+   "UK",
+   "Japan",
+   "China"
+  ],
+  "quote_ru": "美國 미국 «США»"
+ },
+ {
+  "course": "grammar",
+  "n": 46,
+  "k": 1,
+  "q_ru": "Какой иероглиф 교 в слове 교사?",
+  "options_ru": [
+   "敎",
+   "校",
+   "交",
+   "橋"
+  ],
+  "q_uz": "교사의 교는?",
+  "options_uz": [
+   "敎",
+   "校",
+   "交",
+   "橋"
+  ],
+  "q_en": "Which 교 is in 교사?",
+  "options_en": [
+   "敎",
+   "校",
+   "交",
+   "橋"
+  ],
+  "quote_ru": "敎師 교사 «учитель»"
+ },
+ {
+  "course": "grammar",
+  "n": 46,
+  "k": 2,
+  "q_ru": "Что значит 先生 буквально?",
+  "options_ru": [
+   "рождённый раньше",
+   "большой учитель",
+   "первый ученик",
+   "живущий в школе"
+  ],
+  "q_uz": "先生의 글자 뜻은?",
+  "options_uz": [
+   "먼저 태어난 사람",
+   "큰 스승",
+   "첫 학생",
+   "학교에 사는 사람"
+  ],
+  "q_en": "What does 先生 literally mean?",
+  "options_en": [
+   "born earlier",
+   "great teacher",
+   "first pupil",
+   "living at school"
+  ],
+  "quote_ru": "букв. «рождённый раньше»"
+ },
+ {
+  "course": "grammar",
+  "n": 46,
+  "k": 3,
+  "q_ru": "Чем отличаются 회사 и 사회?",
+  "options_ru": [
+   "те же иероглифы в обратном порядке",
+   "разные иероглифы с одним чтением",
+   "одно слово исконное",
+   "ничем"
+  ],
+  "q_uz": "회사와 사회는?",
+  "options_uz": [
+   "같은 한자를 거꾸로",
+   "음이 같은 다른 한자",
+   "하나는 고유어",
+   "차이 없음"
+  ],
+  "q_en": "How do 회사 and 사회 differ?",
+  "options_en": [
+   "same characters in reverse order",
+   "different characters, same reading",
+   "one is native",
+   "no difference"
+  ],
+  "quote_ru": "состоят из одних и тех же иероглифов в обратном порядке"
+ },
+ {
+  "course": "grammar",
+  "n": 46,
+  "k": 4,
+  "q_ru": "Кто такой 사장?",
+  "options_ru": [
+   "директор компании",
+   "директор школы",
+   "начальник отдела",
+   "госслужащий"
+  ],
+  "q_uz": "사장은?",
+  "options_uz": [
+   "회사의 대표",
+   "교장",
+   "부장",
+   "공무원"
+  ],
+  "q_en": "Who is a 사장?",
+  "options_en": [
+   "company president",
+   "headteacher",
+   "department head",
+   "civil servant"
+  ],
+  "quote_ru": "社長 사장 «директор компании»"
+ },
+ {
+  "course": "grammar",
+  "n": 46,
+  "k": 5,
+  "q_ru": "Что значит 員 в 공무원?",
+  "options_ru": [
+   "сотрудник",
+   "глава",
+   "учёный",
+   "место"
+  ],
+  "q_uz": "공무원의 員은?",
+  "options_uz": [
+   "구성원",
+   "장",
+   "학자",
+   "곳"
+  ],
+  "q_en": "What does 員 mean in 공무원?",
+  "options_en": [
+   "member, staff",
+   "head",
+   "scholar",
+   "place"
+  ],
+  "quote_ru": "員 원 «член, сотрудник»"
+ },
+ {
+  "course": "grammar",
+  "n": 46,
+  "k": 6,
+  "q_ru": "Что значит 職場?",
+  "options_ru": [
+   "место работы",
+   "профессия",
+   "рынок",
+   "собрание"
+  ],
+  "q_uz": "職場의 뜻은?",
+  "options_uz": [
+   "일하는 곳",
+   "직업",
+   "시장",
+   "회의"
+  ],
+  "q_en": "What does 職場 mean?",
+  "options_en": [
+   "workplace",
+   "occupation",
+   "market",
+   "meeting"
+  ],
+  "quote_ru": "職場 직장 «место работы»"
+ },
+ {
+  "course": "grammar",
+  "n": 47,
+  "k": 1,
+  "q_ru": "Что значит 地下鐵 буквально?",
+  "options_ru": [
+   "подземное железо",
+   "земляная дорога",
+   "быстрый поезд",
+   "городской транспорт"
+  ],
+  "q_uz": "地下鐵의 글자 뜻은?",
+  "options_uz": [
+   "땅 아래 쇠",
+   "흙길",
+   "빠른 기차",
+   "도시 교통"
+  ],
+  "q_en": "What does 地下鐵 literally mean?",
+  "options_en": [
+   "underground iron",
+   "earth road",
+   "fast train",
+   "city transport"
+  ],
+  "quote_ru": "地下鐵 — «подземное железо»"
+ },
+ {
+  "course": "grammar",
+  "n": 47,
+  "k": 2,
+  "q_ru": "Как читается 金 в фамилии?",
+  "options_ru": [
+   "김",
+   "금",
+   "감",
+   "긴"
+  ],
+  "q_uz": "성으로서 金은?",
+  "options_uz": [
+   "김",
+   "금",
+   "감",
+   "긴"
+  ],
+  "q_en": "How is 金 read as a surname?",
+  "options_en": [
+   "김",
+   "금",
+   "감",
+   "긴"
+  ],
+  "quote_ru": "金 читается и 김"
+ },
+ {
+  "course": "grammar",
+  "n": 47,
+  "k": 3,
+  "q_ru": "Что значит 以上 в «19歲 以上»?",
+  "options_ru": [
+   "и старше",
+   "и младше",
+   "ровно",
+   "около"
+  ],
+  "q_uz": "\"19歲 以上\"의 以上은?",
+  "options_uz": [
+   "이상",
+   "이하",
+   "정각",
+   "쯤"
+  ],
+  "q_en": "What does 以上 mean in \"19歲 以上\"?",
+  "options_en": [
+   "and over",
+   "and under",
+   "exactly",
+   "about"
+  ],
+  "quote_ru": "19歲 以上 «19 лет и старше»"
+ },
+ {
+  "course": "grammar",
+  "n": 47,
+  "k": 4,
+  "q_ru": "Что значит 소설?",
+  "options_ru": [
+   "роман",
+   "рассказчик",
+   "маленький город",
+   "поговорка"
+  ],
+  "q_uz": "소설의 뜻은?",
+  "options_uz": [
+   "소설",
+   "이야기꾼",
+   "작은 도시",
+   "속담"
+  ],
+  "q_en": "What does 소설 mean?",
+  "options_en": [
+   "novel",
+   "storyteller",
+   "small town",
+   "proverb"
+  ],
+  "quote_ru": "小說 소설 «роман»"
+ },
+ {
+  "course": "grammar",
+  "n": 47,
+  "k": 5,
+  "q_ru": "Какой иероглиф общий в 오전 и 오후?",
+  "options_ru": [
+   "午",
+   "前",
+   "後",
+   "五"
+  ],
+  "q_uz": "오전과 오후에 공통인 한자는?",
+  "options_uz": [
+   "午",
+   "前",
+   "後",
+   "五"
+  ],
+  "q_en": "Which character do 오전 and 오후 share?",
+  "options_en": [
+   "午",
+   "前",
+   "後",
+   "五"
+  ],
+  "quote_ru": "午 «полдень»"
+ },
+ {
+  "course": "grammar",
+  "n": 47,
+  "k": 6,
+  "q_ru": "Что значит 실내?",
+  "options_ru": [
+   "в помещении",
+   "на улице",
+   "внутри страны",
+   "в подвале"
+  ],
+  "q_uz": "실내의 뜻은?",
+  "options_uz": [
+   "방 안",
+   "실외",
+   "국내",
+   "지하"
+  ],
+  "q_en": "What does 실내 mean?",
+  "options_en": [
+   "indoors",
+   "outdoors",
+   "domestic",
+   "underground"
+  ],
+  "quote_ru": "室內 실내 «в помещении»"
+ },
+ {
+  "course": "grammar",
+  "n": 48,
+  "k": 1,
+  "q_ru": "Что значит 도서관?",
+  "options_ru": [
+   "библиотека",
+   "книжный магазин",
+   "музей",
+   "школа"
+  ],
+  "q_uz": "도서관의 뜻은?",
+  "options_uz": [
+   "책을 보는 곳",
+   "서점",
+   "박물관",
+   "학교"
+  ],
+  "q_en": "What does 도서관 mean?",
+  "options_en": [
+   "library",
+   "bookshop",
+   "museum",
+   "school"
+  ],
+  "quote_ru": "圖書 «книги» + 館 → 도서관 «библиотека»"
+ },
+ {
+  "course": "grammar",
+  "n": 48,
+  "k": 2,
+  "q_ru": "Как читается 不 в 不足?",
+  "options_ru": [
+   "부",
+   "불",
+   "비",
+   "무"
+  ],
+  "q_uz": "不足의 不는?",
+  "options_uz": [
+   "부",
+   "불",
+   "비",
+   "무"
+  ],
+  "q_en": "How is 不 read in 不足?",
+  "options_en": [
+   "부",
+   "불",
+   "비",
+   "무"
+  ],
+  "quote_ru": "不足 부족"
+ },
+ {
+  "course": "grammar",
+  "n": 48,
+  "k": 3,
+  "q_ru": "Какая приставка значит «без»?",
+  "options_ru": [
+   "無",
+   "不",
+   "非",
+   "未"
+  ],
+  "q_uz": "\"없음\"을 뜻하는 접두사는?",
+  "options_uz": [
+   "無",
+   "不",
+   "非",
+   "未"
+  ],
+  "q_en": "Which prefix means \"without\"?",
+  "options_en": [
+   "無",
+   "不",
+   "非",
+   "未"
+  ],
+  "quote_ru": "無 «без»"
+ },
+ {
+  "course": "grammar",
+  "n": 48,
+  "k": 4,
+  "q_ru": "Как устроено слово 등산?",
+  "options_ru": [
+   "глагол + объект",
+   "синонимы",
+   "противоположности",
+   "определение + слово"
+  ],
+  "q_uz": "등산의 짜임은?",
+  "options_uz": [
+   "동작 + 대상",
+   "비슷한 말",
+   "반대말",
+   "꾸밈 + 말"
+  ],
+  "q_en": "How is 등산 built?",
+  "options_en": [
+   "verb + object",
+   "synonyms",
+   "opposites",
+   "modifier + word"
+  ],
+  "quote_ru": "登山 등산 «поход в горы» (подниматься + гора)"
+ },
+ {
+  "course": "grammar",
+  "n": 48,
+  "k": 5,
+  "q_ru": "Как читается 年度?",
+  "options_ru": [
+   "연도",
+   "년도",
+   "녕도",
+   "얀도"
+  ],
+  "q_uz": "年度는?",
+  "options_uz": [
+   "연도",
+   "년도",
+   "녕도",
+   "얀도"
+  ],
+  "q_en": "How is 年度 read?",
+  "options_en": [
+   "연도",
+   "년도",
+   "녕도",
+   "얀도"
+  ],
+  "quote_ru": "年度 연도"
+ },
+ {
+  "course": "grammar",
+  "n": 48,
+  "k": 6,
+  "q_ru": "Что значит 者 в 기자?",
+  "options_ru": [
+   "человек",
+   "мастер",
+   "комната",
+   "здание"
+  ],
+  "q_uz": "기자의 者는?",
+  "options_uz": [
+   "사람",
+   "전문가",
+   "방",
+   "건물"
+  ],
+  "q_en": "What does 者 mean in 기자?",
+  "options_en": [
+   "person",
+   "master",
+   "room",
+   "building"
+  ],
+  "quote_ru": "者 자 «человек»"
+ },
+ {
+  "course": "grammar",
+  "n": 49,
+  "k": 1,
+  "q_ru": "Как читается фамилия 李 в Южной Корее?",
+  "options_ru": [
+   "이",
+   "리",
+   "니",
+   "레"
+  ],
+  "q_uz": "남한에서 李는?",
+  "options_uz": [
+   "이",
+   "리",
+   "니",
+   "레"
+  ],
+  "q_en": "How is 李 read in South Korea?",
+  "options_en": [
+   "이",
+   "리",
+   "니",
+   "레"
+  ],
+  "quote_ru": "李 читается 이"
+ },
+ {
+  "course": "grammar",
+  "n": 49,
+  "k": 2,
+  "q_ru": "Что значит 北 в газетном заголовке?",
+  "options_ru": [
+   "Северная Корея",
+   "Китай",
+   "север страны",
+   "Россия"
+  ],
+  "q_uz": "신문 제목의 北은?",
+  "options_uz": [
+   "북한",
+   "중국",
+   "북쪽 지방",
+   "러시아"
+  ],
+  "q_en": "What does 北 mean in a headline?",
+  "options_en": [
+   "North Korea",
+   "China",
+   "the north of the country",
+   "Russia"
+  ],
+  "quote_ru": "北 «Северная Корея»"
+ },
+ {
+  "course": "grammar",
+  "n": 49,
+  "k": 3,
+  "q_ru": "Что значит 禁煙?",
+  "options_ru": [
+   "курить запрещено",
+   "выход",
+   "открыто",
+   "запасный выход"
+  ],
+  "q_uz": "禁煙은?",
+  "options_uz": [
+   "금연",
+   "출구",
+   "영업 중",
+   "비상구"
+  ],
+  "q_en": "What does 禁煙 mean?",
+  "options_en": [
+   "no smoking",
+   "exit",
+   "open",
+   "emergency exit"
+  ],
+  "quote_ru": "禁煙 «курить запрещено»"
+ },
+ {
+  "course": "grammar",
+  "n": 49,
+  "k": 4,
+  "q_ru": "Что значит 與·野?",
+  "options_ru": [
+   "правящая партия и оппозиция",
+   "Корея и Япония",
+   "город и деревня",
+   "Юг и Север"
+  ],
+  "q_uz": "與·野는?",
+  "options_uz": [
+   "여당과 야당",
+   "한국과 일본",
+   "도시와 시골",
+   "남과 북"
+  ],
+  "q_en": "What does 與·野 mean?",
+  "options_en": [
+   "ruling party and opposition",
+   "Korea and Japan",
+   "town and country",
+   "South and North"
+  ],
+  "quote_ru": "與·野 «правящая партия и оппозиция»"
+ },
+ {
+  "course": "grammar",
+  "n": 49,
+  "k": 5,
+  "q_ru": "Какой иероглиф значит «дворец»?",
+  "options_ru": [
+   "宮",
+   "門",
+   "寺",
+   "館"
+  ],
+  "q_uz": "\"궁궐\"을 뜻하는 한자는?",
+  "options_uz": [
+   "宮",
+   "門",
+   "寺",
+   "館"
+  ],
+  "q_en": "Which character means \"palace\"?",
+  "options_en": [
+   "宮",
+   "門",
+   "寺",
+   "館"
+  ],
+  "quote_ru": "宮 궁 «дворец»"
+ },
+ {
+  "course": "grammar",
+  "n": 49,
+  "k": 6,
+  "q_ru": "Какой экзамен проверяет знание иероглифов?",
+  "options_ru": [
+   "한자능력검정시험",
+   "TOPIK",
+   "KIIP",
+   "수능"
+  ],
+  "q_uz": "한자 실력을 평가하는 시험은?",
+  "options_uz": [
+   "한자능력검정시험",
+   "TOPIK",
+   "KIIP",
+   "수능"
+  ],
+  "q_en": "Which exam tests knowledge of characters?",
+  "options_en": [
+   "한자능력검정시험",
+   "TOPIK",
+   "KIIP",
+   "수능"
+  ],
+  "quote_ru": "экзамен 한자능력검정시험"
  }
 ]

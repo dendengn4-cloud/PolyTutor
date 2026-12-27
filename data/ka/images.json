@@ -1,0 +1,788 @@
+{
+ "history": {
+  "1": [
+   {
+    "q": "Dmanisi skull",
+    "must": [
+     "dmanisi"
+    ],
+    "caption_ru": "Череп из Дманиси",
+    "caption_uz": "დმანისის თავის ქალა",
+    "caption_en": "A skull from Dmanisi"
+   }
+  ],
+  "2": [
+   {
+    "q": "Vani gold Colchis",
+    "must": [
+     "vani",
+     "colchis"
+    ],
+    "caption_ru": "Золото Колхиды из Вани",
+    "caption_uz": "კოლხეთის ოქრო ვანიდან",
+    "caption_en": "Colchian gold from Vani"
+   }
+  ],
+  "3": [
+   {
+    "q": "Armazi Mtskheta ruins",
+    "must": [
+     "armazi"
+    ],
+    "caption_ru": "Руины Армази",
+    "caption_uz": "არმაზის ნანგრევები",
+    "caption_en": "The ruins of Armazi"
+   }
+  ],
+  "4": [
+   {
+    "q": "Svetitskhoveli Cathedral",
+    "must": [
+     "svetitskhoveli"
+    ],
+    "caption_ru": "Собор Светицховели",
+    "caption_uz": "სვეტიცხოვლის ტაძარი",
+    "caption_en": "Svetitskhoveli Cathedral"
+   }
+  ],
+  "5": [
+   {
+    "q": "Jvari Monastery Mtskheta",
+    "must": [
+     "jvari"
+    ],
+    "caption_ru": "Монастырь Джвари",
+    "caption_uz": "ჯვრის მონასტერი",
+    "caption_en": "Jvari Monastery"
+   }
+  ],
+  "6": [
+   {
+    "q": "Bagrati Cathedral Kutaisi",
+    "must": [
+     "bagrati"
+    ],
+    "caption_ru": "Собор Баграти в Кутаиси",
+    "caption_uz": "ბაგრატის ტაძარი ქუთაისში",
+    "caption_en": "Bagrati Cathedral in Kutaisi"
+   }
+  ],
+  "7": [
+   {
+    "q": "Gelati Monastery",
+    "must": [
+     "gelati"
+    ],
+    "caption_ru": "Монастырь Гелати",
+    "caption_uz": "გელათის მონასტერი",
+    "caption_en": "Gelati Monastery"
+   }
+  ],
+  "8": [
+   {
+    "q": "Vardzia cave monastery",
+    "must": [
+     "vardzia"
+    ],
+    "caption_ru": "Пещерный монастырь Вардзиа",
+    "caption_uz": "ვარძიის კლდის მონასტერი",
+    "caption_en": "The Vardzia cave monastery"
+   }
+  ],
+  "9": [
+   {
+    "q": "Ananuri fortress",
+    "must": [
+     "ananuri"
+    ],
+    "caption_ru": "Крепость Ананури",
+    "caption_uz": "ანანურის ციხე",
+    "caption_en": "Ananuri Fortress"
+   }
+  ],
+  "10": [
+   {
+    "q": "Alaverdi Monastery Kakheti",
+    "must": [
+     "alaverdi"
+    ],
+    "caption_ru": "Монастырь Алаверди в Кахети",
+    "caption_uz": "ალავერდის მონასტერი კახეთში",
+    "caption_en": "Alaverdi Monastery in Kakheti"
+   }
+  ],
+  "11": [
+   {
+    "q": "Heraclius II of Georgia portrait",
+    "must": [
+     "heraclius",
+     "erekle"
+    ],
+    "caption_ru": "Ираклий II",
+    "caption_uz": "ერეკლე II",
+    "caption_en": "Heraclius II"
+   }
+  ],
+  "12": [
+   {
+    "q": "Tiflis old photograph 19th century",
+    "must": [
+     "tiflis"
+    ],
+    "caption_ru": "Тифлис в XIX веке",
+    "caption_uz": "ტფილისი XIX საუკუნეში",
+    "caption_en": "Tiflis in the 19th century"
+   }
+  ],
+  "13": [
+   {
+    "q": "Ilia Chavchavadze portrait",
+    "must": [
+     "chavchavadze"
+    ],
+    "caption_ru": "Илья Чавчавадзе",
+    "caption_uz": "ილია ჭავჭავაძე",
+    "caption_en": "Ilia Chavchavadze"
+   }
+  ],
+  "14": [
+   {
+    "q": "Flag of the Democratic Republic of Georgia",
+    "must": [
+     "flag",
+     "democratic republic"
+    ],
+    "caption_ru": "Флаг Демократической Республики Грузия",
+    "caption_uz": "საქართველოს დემოკრატიული რესპუბლიკის დროშა",
+    "caption_en": "The flag of the Democratic Republic of Georgia"
+   }
+  ],
+  "15": [
+   {
+    "q": "Tbilisi State University main building",
+    "must": [
+     "tbilisi state university"
+    ],
+    "caption_ru": "Тбилисский государственный университет",
+    "caption_uz": "თბილისის სახელმწიფო უნივერსიტეტი",
+    "caption_en": "Tbilisi State University"
+   }
+  ],
+  "16": [
+   {
+    "q": "Tbilisi 1970s Rustaveli Avenue",
+    "must": [
+     "rustaveli"
+    ],
+    "caption_ru": "Проспект Руставели",
+    "caption_uz": "რუსთაველის გამზირი",
+    "caption_en": "Rustaveli Avenue"
+   }
+  ],
+  "17": [
+   {
+    "q": "9 April memorial Tbilisi",
+    "must": [
+     "9 april",
+     "april 9"
+    ],
+    "caption_ru": "Мемориал 9 апреля в Тбилиси",
+    "caption_uz": "9 აპრილის მემორიალი თბილისში",
+    "caption_en": "The 9 April memorial in Tbilisi"
+   }
+  ],
+  "18": [
+   {
+    "q": "Georgian lari banknotes",
+    "must": [
+     "lari"
+    ],
+    "caption_ru": "Банкноты лари",
+    "caption_uz": "ლარის ბანკნოტები",
+    "caption_en": "Lari banknotes"
+   }
+  ],
+  "19": [
+   {
+    "q": "Rose Revolution Tbilisi 2003",
+    "must": [
+     "rose revolution"
+    ],
+    "caption_ru": "«Революция роз», 2003",
+    "caption_uz": "„ვარდების რევოლუცია“, 2003",
+    "caption_en": "The Rose Revolution, 2003"
+   }
+  ],
+  "20": [
+   {
+    "q": "Flag of Georgia",
+    "must": [
+     "flag of georgia"
+    ],
+    "caption_ru": "Флаг Грузии",
+    "caption_uz": "საქართველოს დროშა",
+    "caption_en": "The flag of Georgia"
+   }
+  ],
+  "21": [
+   {
+    "q": "Bridge of Peace Tbilisi",
+    "must": [
+     "bridge of peace"
+    ],
+    "caption_ru": "Мост Мира в Тбилиси",
+    "caption_uz": "მშვიდობის ხიდი თბილისში",
+    "caption_en": "The Bridge of Peace in Tbilisi"
+   }
+  ],
+  "22": [
+   {
+    "q": "Tbilisi panorama Narikala",
+    "must": [
+     "tbilisi"
+    ],
+    "caption_ru": "Панорама Тбилиси",
+    "caption_uz": "თბილისის პანორამა",
+    "caption_en": "A panorama of Tbilisi"
+   }
+  ]
+ },
+ "civics": {
+  "1": [
+   {
+    "q": "Coat of arms of Georgia",
+    "must": [
+     "coat of arms"
+    ],
+    "caption_ru": "Герб Грузии",
+    "caption_uz": "საქართველოს გერბი",
+    "caption_en": "The coat of arms of Georgia"
+   }
+  ],
+  "2": [
+   {
+    "q": "Orbeliani Palace Tbilisi",
+    "must": [
+     "orbeliani"
+    ],
+    "caption_ru": "Орбелиановский дворец",
+    "caption_uz": "ორბელიანის სასახლე",
+    "caption_en": "The Orbeliani Palace"
+   }
+  ],
+  "3": [
+   {
+    "q": "Parliament of Georgia building Tbilisi",
+    "must": [
+     "parliament"
+    ],
+    "caption_ru": "Здание парламента Грузии",
+    "caption_uz": "საქართველოს პარლამენტის შენობა",
+    "caption_en": "The Parliament of Georgia"
+   }
+  ],
+  "4": [
+   {
+    "q": "State Chancellery of Georgia",
+    "must": [
+     "chancellery"
+    ],
+    "caption_ru": "Государственная канцелярия",
+    "caption_uz": "სახელმწიფო კანცელარია",
+    "caption_en": "The State Chancellery"
+   }
+  ],
+  "5": [
+   {
+    "q": "Constitutional Court of Georgia Batumi",
+    "must": [
+     "constitutional court"
+    ],
+    "caption_ru": "Конституционный суд в Батуми",
+    "caption_uz": "საკონსტიტუციო სასამართლო ბათუმში",
+    "caption_en": "The Constitutional Court in Batumi"
+   }
+  ],
+  "6": [
+   {
+    "q": "Batumi Adjara",
+    "must": [
+     "batumi"
+    ],
+    "caption_ru": "Батуми, Аджария",
+    "caption_uz": "ბათუმი, აჭარა",
+    "caption_en": "Batumi, Adjara"
+   }
+  ],
+  "7": [
+   {
+    "q": "Georgian patrol police car",
+    "must": [
+     "police"
+    ],
+    "caption_ru": "Машина патрульной полиции",
+    "caption_uz": "საპატრულო პოლიციის მანქანა",
+    "caption_en": "A patrol police car"
+   }
+  ],
+  "8": [
+   {
+    "q": "Tbilisi business center",
+    "must": [
+     "tbilisi"
+    ],
+    "caption_ru": "Деловой центр в Тбилиси",
+    "caption_uz": "ბიზნეს-ცენტრი თბილისში",
+    "caption_en": "A business centre in Tbilisi"
+   }
+  ],
+  "9": [
+   {
+    "q": "Georgian lari coins",
+    "must": [
+     "lari"
+    ],
+    "caption_ru": "Монеты лари",
+    "caption_uz": "ლარის მონეტები",
+    "caption_en": "Lari coins"
+   }
+  ],
+  "10": [
+   {
+    "q": "Tbilisi Saburtalo apartment buildings",
+    "must": [
+     "saburtalo"
+    ],
+    "caption_ru": "Жилые дома на Сабуртало",
+    "caption_uz": "საცხოვრებელი სახლები საბურთალოზე",
+    "caption_en": "Apartment blocks in Saburtalo"
+   }
+  ],
+  "11": [
+   {
+    "q": "National Bank of Georgia building",
+    "must": [
+     "national bank"
+    ],
+    "caption_ru": "Национальный банк Грузии",
+    "caption_uz": "საქართველოს ეროვნული ბანკი",
+    "caption_en": "The National Bank of Georgia"
+   }
+  ],
+  "12": [
+   {
+    "q": "Georgian wedding church",
+    "must": [
+     "wedding"
+    ],
+    "caption_ru": "Венчание в грузинской церкви",
+    "caption_uz": "ჯვრისწერა ქართულ ეკლესიაში",
+    "caption_en": "A Georgian church wedding"
+   }
+  ],
+  "13": [
+   {
+    "q": "Georgian passport",
+    "must": [
+     "passport"
+    ],
+    "caption_ru": "Паспорт Грузии",
+    "caption_uz": "საქართველოს პასპორტი",
+    "caption_en": "A Georgian passport"
+   }
+  ],
+  "14": [
+   {
+    "q": "Public Service Hall Tbilisi",
+    "must": [
+     "public service hall"
+    ],
+    "caption_ru": "Дом юстиции в Тбилиси",
+    "caption_uz": "იუსტიციის სახლი თბილისში",
+    "caption_en": "The Public Service Hall in Tbilisi"
+   }
+  ],
+  "15": [
+   {
+    "q": "Tbilisi old town elderly",
+    "must": [
+     "tbilisi"
+    ],
+    "caption_ru": "Старый Тбилиси",
+    "caption_uz": "ძველი თბილისი",
+    "caption_en": "Old Tbilisi"
+   }
+  ],
+  "16": [
+   {
+    "q": "hospital Tbilisi",
+    "must": [
+     "hospital"
+    ],
+    "caption_ru": "Больница в Тбилиси",
+    "caption_uz": "საავადმყოფო თბილისში",
+    "caption_en": "A hospital in Tbilisi"
+   }
+  ],
+  "17": [
+   {
+    "q": "Tbilisi school pupils",
+    "must": [
+     "school"
+    ],
+    "caption_ru": "Грузинские школьники",
+    "caption_uz": "ქართველი მოსწავლეები",
+    "caption_en": "Georgian schoolchildren"
+   }
+  ],
+  "18": [
+   {
+    "q": "Tbilisi Fabrika",
+    "must": [
+     "fabrika"
+    ],
+    "caption_ru": "Пространство «Фабрика» в Тбилиси",
+    "caption_uz": "„ფაბრიკა“ თბილისში",
+    "caption_en": "Fabrika in Tbilisi"
+   }
+  ],
+  "19": [
+   {
+    "q": "Georgian alphabet Mkhedruli",
+    "must": [
+     "alphabet",
+     "mkhedruli"
+    ],
+    "caption_ru": "Грузинский алфавит мхедрули",
+    "caption_uz": "ქართული ანბანი — მხედრული",
+    "caption_en": "The Georgian Mkhedruli alphabet"
+   }
+  ],
+  "20": [
+   {
+    "q": "Abanotubani Tbilisi",
+    "must": [
+     "abanotubani"
+    ],
+    "caption_ru": "Абанотубани в Тбилиси",
+    "caption_uz": "აბანოთუბანი თბილისში",
+    "caption_en": "Abanotubani in Tbilisi"
+   }
+  ],
+  "21": [
+   {
+    "q": "Holy Trinity Cathedral Tbilisi Sameba",
+    "must": [
+     "sameba",
+     "trinity"
+    ],
+    "caption_ru": "Собор Самеба в Тбилиси",
+    "caption_uz": "სამების ტაძარი თბილისში",
+    "caption_en": "Sameba Cathedral in Tbilisi"
+   }
+  ],
+  "22": [
+   {
+    "q": "Public Defender of Georgia office",
+    "must": [
+     "public defender",
+     "ombudsman"
+    ],
+    "caption_ru": "Народный защитник Грузии",
+    "caption_uz": "საქართველოს სახალხო დამცველი",
+    "caption_en": "The Public Defender of Georgia"
+   }
+  ],
+  "23": [
+   {
+    "q": "Georgian Public Broadcaster building",
+    "must": [
+     "public broadcaster",
+     "gpb"
+    ],
+    "caption_ru": "Общественный вещатель Грузии",
+    "caption_uz": "საზოგადოებრივი მაუწყებელი",
+    "caption_en": "The Georgian Public Broadcaster"
+   }
+  ],
+  "24": [
+   {
+    "q": "Baku Tbilisi Ceyhan pipeline",
+    "must": [
+     "ceyhan",
+     "btc"
+    ],
+    "caption_ru": "Нефтепровод Баку — Тбилиси — Джейхан",
+    "caption_uz": "ბაქო — თბილისი — ჯეიჰანის ნავთობსადენი",
+    "caption_en": "The Baku–Tbilisi–Ceyhan pipeline"
+   }
+  ]
+ },
+ "culture": {
+  "1": [
+   {
+    "q": "Georgian supra feast",
+    "must": [
+     "supra"
+    ],
+    "caption_ru": "Грузинская супра",
+    "caption_uz": "ქართული სუფრა",
+    "caption_en": "A Georgian supra"
+   }
+  ],
+  "2": [
+   {
+    "q": "Khachapuri Adjarian",
+    "must": [
+     "khachapuri"
+    ],
+    "caption_ru": "Аджарское хачапури",
+    "caption_uz": "აჭარული ხაჭაპური",
+    "caption_en": "Adjarian khachapuri"
+   },
+   {
+    "q": "Khinkali",
+    "must": [
+     "khinkali"
+    ],
+    "caption_ru": "Хинкали",
+    "caption_uz": "ხინკალი",
+    "caption_en": "Khinkali"
+   }
+  ],
+  "3": [
+   {
+    "q": "Qvevri wine Georgia",
+    "must": [
+     "qvevri",
+     "kvevri"
+    ],
+    "caption_ru": "Квеври",
+    "caption_uz": "ქვევრი",
+    "caption_en": "Qvevri"
+   }
+  ],
+  "4": [
+   {
+    "q": "Tbilisi old town balconies",
+    "must": [
+     "balcon",
+     "tbilisi"
+    ],
+    "caption_ru": "Старые балконы Тбилиси",
+    "caption_uz": "ძველი თბილისის აივნები",
+    "caption_en": "Old Tbilisi balconies"
+   }
+  ],
+  "5": [
+   {
+    "q": "Ushguli Svaneti towers",
+    "must": [
+     "ushguli"
+    ],
+    "caption_ru": "Башни Ушгули",
+    "caption_uz": "უშგულის კოშკები",
+    "caption_en": "The towers of Ushguli"
+   },
+   {
+    "q": "Gergeti Trinity Church Kazbek",
+    "must": [
+     "gergeti"
+    ],
+    "caption_ru": "Церковь Гергети",
+    "caption_uz": "გერგეტის სამება",
+    "caption_en": "Gergeti Trinity Church"
+   }
+  ],
+  "6": [
+   {
+    "q": "Georgia national rugby union team",
+    "must": [
+     "rugby"
+    ],
+    "caption_ru": "Сборная Грузии по регби",
+    "caption_uz": "საქართველოს რაგბის ნაკრები",
+    "caption_en": "Georgia's national rugby team"
+   }
+  ],
+  "7": [
+   {
+    "q": "Chichilaki",
+    "must": [
+     "chichilaki"
+    ],
+    "caption_ru": "Чичилаки",
+    "caption_uz": "ჩიჩილაკი",
+    "caption_en": "A chichilaki"
+   }
+  ],
+  "8": [
+   {
+    "q": "Alilo procession Tbilisi",
+    "must": [
+     "alilo"
+    ],
+    "caption_ru": "Шествие Алило",
+    "caption_uz": "ალილოს მსვლელობა",
+    "caption_en": "The Alilo procession"
+   }
+  ],
+  "9": [
+   {
+    "q": "Lelo burti Shukhuti",
+    "must": [
+     "lelo",
+     "shukhuti"
+    ],
+    "caption_ru": "Игра лело в Шухути",
+    "caption_uz": "ლელობურთი შუხუთში",
+    "caption_en": "Lelo in Shukhuti"
+   }
+  ],
+  "10": [
+   {
+    "q": "Tbilisoba festival",
+    "must": [
+     "tbilisoba"
+    ],
+    "caption_ru": "Праздник Тбилисоба",
+    "caption_uz": "თბილისობა",
+    "caption_en": "The Tbilisoba festival"
+   }
+  ],
+  "11": [
+   {
+    "q": "Independence Day Georgia 26 May",
+    "must": [
+     "independence day",
+     "26 may"
+    ],
+    "caption_ru": "День независимости Грузии",
+    "caption_uz": "საქართველოს დამოუკიდებლობის დღე",
+    "caption_en": "Georgia's Independence Day"
+   }
+  ],
+  "12": [
+   {
+    "q": "Saint George icon Georgian",
+    "must": [
+     "george"
+    ],
+    "caption_ru": "Икона святого Георгия",
+    "caption_uz": "წმინდა გიორგის ხატი",
+    "caption_en": "An icon of Saint George"
+   }
+  ],
+  "13": [
+   {
+    "q": "Georgian family Kakheti",
+    "must": [
+     "family"
+    ],
+    "caption_ru": "Грузинская семья",
+    "caption_uz": "ქართული ოჯახი",
+    "caption_en": "A Georgian family"
+   }
+  ],
+  "14": [
+   {
+    "q": "Georgian wedding dance",
+    "must": [
+     "wedding"
+    ],
+    "caption_ru": "Грузинская свадьба",
+    "caption_uz": "ქართული ქორწილი",
+    "caption_en": "A Georgian wedding"
+   }
+  ],
+  "15": [
+   {
+    "q": "Georgian Mkhedruli script inscription",
+    "must": [
+     "mkhedruli",
+     "script"
+    ],
+    "caption_ru": "Грузинская надпись",
+    "caption_uz": "ქართული წარწერა",
+    "caption_en": "A Georgian inscription"
+   }
+  ],
+  "16": [
+   {
+    "q": "Mtatsminda Pantheon",
+    "must": [
+     "mtatsminda"
+    ],
+    "caption_ru": "Пантеон Мтацминда",
+    "caption_uz": "მთაწმინდის პანთეონი",
+    "caption_en": "The Mtatsminda Pantheon"
+   }
+  ],
+  "17": [
+   {
+    "q": "Knight in the Panther's Skin manuscript",
+    "must": [
+     "panther",
+     "vepkhistkaosani"
+    ],
+    "caption_ru": "Рукопись «Витязя в тигровой шкуре»",
+    "caption_uz": "„ვეფხისტყაოსნის“ ხელნაწერი",
+    "caption_en": "A manuscript of The Knight in the Panther's Skin"
+   }
+  ],
+  "18": [
+   {
+    "q": "Shota Rustaveli monument Tbilisi",
+    "must": [
+     "rustaveli"
+    ],
+    "caption_ru": "Памятник Шота Руставели",
+    "caption_uz": "შოთა რუსთაველის ძეგლი",
+    "caption_en": "The monument to Shota Rustaveli"
+   }
+  ],
+  "19": [
+   {
+    "q": "Georgian polyphonic choir",
+    "must": [
+     "choir",
+     "polyphon"
+    ],
+    "caption_ru": "Грузинский хор",
+    "caption_uz": "ქართული გუნდი",
+    "caption_en": "A Georgian choir"
+   },
+   {
+    "q": "Panduri instrument",
+    "must": [
+     "panduri"
+    ],
+    "caption_ru": "Пандури",
+    "caption_uz": "ფანდური",
+    "caption_en": "The panduri"
+   }
+  ],
+  "20": [
+   {
+    "q": "Niko Pirosmani painting",
+    "must": [
+     "pirosmani"
+    ],
+    "caption_ru": "Картина Нико Пиросмани",
+    "caption_uz": "ნიკო ფიროსმანის ნახატი",
+    "caption_en": "A painting by Niko Pirosmani"
+   }
+  ],
+  "21": [
+   {
+    "q": "Gelati Monastery mosaic",
+    "must": [
+     "gelati"
+    ],
+    "caption_ru": "Мозаика Гелати",
+    "caption_uz": "გელათის მოზაიკა",
+    "caption_en": "The Gelati mosaic"
+   }
+  ]
+ }
+}

@@ -3,11 +3,13 @@
 //   GRAMMAR_FORMS  — блок «Как образуется» в темах грамматики (grammar-forms.js) — включено;
 //   DIALOGS        — раздел «Диалоги» — включено (появится с данными);
 //   COLLOQUIAL     — разговорная лексика (반말 и сленг) и настройка «Сначала разговорные формы» — включено;
-//   CIVICS_EXAM    — пробный экзамен: в Корее есть экзамен программы социальной интеграции KIIP — включено.
+//   CIVICS_EXAM    — пробный экзамен: в Корее есть экзамен программы социальной интеграции KIIP — включено;
+//   LANG_EXAM      — пробный экзамен по языку TOPIK (курс грамматики; описание — supabase/lang/ko) — включено.
 export const FEATURES = {
   MORPH: true,
   GRAMMAR_FORMS: true,
   DIALOGS: true,
   COLLOQUIAL: true,
   CIVICS_EXAM: true,
+  LANG_EXAM: true,
 };

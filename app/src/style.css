@@ -1216,3 +1216,9 @@ html[data-kids] body { background: var(--bg); color: var(--text); }
 .kids-lock { width: 64px; height: 64px; border-radius: 20px; background: var(--k-lilac-soft, #ECE6FF); color: var(--k-lilac, #8A6CF0); display: grid; place-items: center; margin: 0 auto; }
 .kids-lock .ic { width: 30px; height: 30px; }
 .look-body[hidden] { display: none; }
+
+/* пробные экзамены: «Завершить?» — подтверждение досрочного завершения */
+.btn.warn { background: var(--err-soft); color: var(--err); white-space: normal; text-align: center; max-width: 62%; }
+/* тайская клавиатура: 12 клавиш в ряду */
+.hk-th .hk-row { gap: 3px; }
+.hk-th .hk-key { font-size: 17px; }

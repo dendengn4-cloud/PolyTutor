@@ -1,0 +1,49 @@
+# Самые нужные разговорные фразы — отдельная тема на A1 («Разговорная речь. Самое нужное»).
+# Остальная разговорная лексика из colloquial.json — одной темой в начале A2. Одна строка — один ID.
+20001 # moi
+20002 # moikka
+20003 # moi moi
+20004 # terve
+20005 # heippa
+20006 # mitä kuuluu?
+20007 # mitäs?
+20008 # ihan hyvää
+20009 # nähään!
+20015 # kiitti
+20016 # kiitos paljon
+20017 # eipä kestä
+20018 # sori
+20019 # anteeks
+20020 # ole hyvä
+20026 # joo
+20027 # juu
+20028 # ei
+20029 # okei
+20030 # selvä
+20031 # just niin
+20032 # niinpä
+20033 # ehkä
+20034 # en tiiä
+20042 # kiva
+20043 # siisti
+20044 # ihana
+20045 # hyvä!
+20046 # mahtavaa!
+20047 # voi ei!
+20048 # oikeesti?
+20065 # mä
+20066 # sä
+20067 # se
+20068 # ne
+20069 # mun
+20070 # sun
+20071 # oon
+20072 # oot
+20073 # tää
+20074 # toi
+20086 # niinku
+20087 # no
+20088 # et
+20115 # kohta
+20116 # huomenna
+20152 # soitellaan!

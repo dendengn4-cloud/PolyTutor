@@ -2,6 +2,30 @@
 // Ключи — те же, что у ru/en в i18n.js; чего здесь нет, берётся из русского.
 // Тексты, которые зависят от изучаемого языка, дополнительно задаёт app/src/langs/ko/i18n-lang.js.
 export const ko = {
+  // пробные экзамены: начало, попытки, досрочное завершение
+  examStart: '시작',
+  examFinish: '끝내기',
+  examFinishSure: '지금 끝낼까요? 답하지 않은 문항은 오답으로 처리됩니다',
+  examBest: (p) => `최고 점수: ${p}%`,
+  examAttempts: '내 응시 기록',
+  examNoAttempts: '아직 응시 기록이 없습니다',
+  examYour: (a) => `내 답: ${a}`,
+  examNoAnswer: '답 없음',
+  examResultP: (a, b, p, need) => `${b}문항 중 ${a}개 — ${p}% (합격 ${need}%)`,
+  examMarkPass: '합격',
+  examMarkFail: '불합격',
+  // пробный экзамен по языку
+  lxTitle: '언어 모의시험',
+  lxShort: '시험 등급별 어휘와 문법',
+  lxPick: '등급을 고르세요',
+  lxPartSub: (n, g) => `${n}문항 · 등급: ${g}`,
+  lxSecVocab: '어휘',
+  lxSecFill: '문장 속 낱말',
+  lxSecGrammar: '문법',
+  lxHint: (w) => `힌트: ${w}`,
+  lxGrade: (g) => `내 등급: ${g}`,
+  lxNoGrade: '아직 첫 등급에 못 미칩니다',
+  lxResult: (a, b, p) => `${b}문항 중 ${a}개 — ${p}%`,
   appName: 'Polytutor',
   loading: '불러오는 중…',
   loginNeeded: '텔레그램 봇을 통해 앱을 열어 주세요.',

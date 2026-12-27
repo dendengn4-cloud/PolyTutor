@@ -1,0 +1,789 @@
+{
+ "history": {
+  "1": [
+   {
+    "q": "Tamgaly petroglyphs",
+    "must": [
+     "tamgaly"
+    ],
+    "caption_ru": "Петроглифы Тамгалы",
+    "caption_uz": "Таңбалы петроглифтері",
+    "caption_en": "The Tamgaly petroglyphs"
+   }
+  ],
+  "2": [
+   {
+    "q": "Golden Man Issyk kurgan",
+    "must": [
+     "golden man",
+     "issyk"
+    ],
+    "caption_ru": "«Золотой человек» из кургана Иссык",
+    "caption_uz": "Есік обасынан табылған «Алтын адам»",
+    "caption_en": "The Golden Man from the Issyk kurgan"
+   }
+  ],
+  "3": [
+   {
+    "q": "Issyk-Kul lake",
+    "must": [
+     "issyk"
+    ],
+    "caption_ru": "Озеро Иссык-Куль",
+    "caption_uz": "Ыстықкөл",
+    "caption_en": "Lake Issyk-Kul"
+   }
+  ],
+  "4": [
+   {
+    "q": "Kul Tigin inscription Orkhon",
+    "must": [
+     "orkhon",
+     "kul tigin",
+     "kultegin"
+    ],
+    "caption_ru": "Памятник Кюль-тегину",
+    "caption_uz": "Күлтегін ескерткіші",
+    "caption_en": "The Kul Tigin monument"
+   }
+  ],
+  "5": [
+   {
+    "q": "Aisha Bibi mausoleum Taraz",
+    "must": [
+     "aisha bibi",
+     "aisha-bibi"
+    ],
+    "caption_ru": "Мавзолей Айша-биби под Таразом",
+    "caption_uz": "Тараз маңындағы Айша бибі кесенесі",
+    "caption_en": "The Aisha Bibi mausoleum near Taraz"
+   }
+  ],
+  "6": [
+   {
+    "q": "Otrar ruins Kazakhstan",
+    "must": [
+     "otrar"
+    ],
+    "caption_ru": "Городище Отрар",
+    "caption_uz": "Отырар қалажұрты",
+    "caption_en": "The ruins of Otrar"
+   }
+  ],
+  "7": [
+   {
+    "q": "Sauran ruins Kazakhstan",
+    "must": [
+     "sauran"
+    ],
+    "caption_ru": "Городище Сауран",
+    "caption_uz": "Сауран қалажұрты",
+    "caption_en": "The ruins of Sauran"
+   }
+  ],
+  "8": [
+   {
+    "q": "Kazakh Khanate monument Kerey Janibek Astana",
+    "must": [
+     "kazakh khanate",
+     "kerey",
+     "janibek",
+     "zhanibek"
+    ],
+    "caption_ru": "Памятник Керею и Жанибеку",
+    "caption_uz": "Керей мен Жәнібек ескерткіші",
+    "caption_en": "The monument to Kerei and Janibek"
+   }
+  ],
+  "9": [
+   {
+    "q": "Tole bi Kazybek bi Aiteke bi monument",
+    "must": [
+     "tole",
+     "kazybek",
+     "aiteke"
+    ],
+    "caption_ru": "Памятник трём биям",
+    "caption_uz": "Үш биге арналған ескерткіш",
+    "caption_en": "The monument to the three biys"
+   }
+  ],
+  "10": [
+   {
+    "q": "Abylai Khan monument Almaty",
+    "must": [
+     "abylai",
+     "ablai"
+    ],
+    "caption_ru": "Памятник Абылай-хану в Алматы",
+    "caption_uz": "Алматыдағы Абылай хан ескерткіші",
+    "caption_en": "The Abylai Khan monument in Almaty"
+   }
+  ],
+  "11": [
+   {
+    "q": "Kenesary Khan monument Astana",
+    "must": [
+     "kenesary"
+    ],
+    "caption_ru": "Памятник Кенесары в Астане",
+    "caption_uz": "Астанадағы Кенесары ескерткіші",
+    "caption_en": "The Kenesary monument in Astana"
+   }
+  ],
+  "12": [
+   {
+    "q": "Abai Kunanbayev portrait",
+    "must": [
+     "abai",
+     "abay"
+    ],
+    "caption_ru": "Абай Кунанбаев",
+    "caption_uz": "Абай Құнанбайұлы",
+    "caption_en": "Abai Kunanbayev"
+   }
+  ],
+  "13": [
+   {
+    "q": "Amangeldy Imanov monument",
+    "must": [
+     "amangeldy",
+     "amangeldi"
+    ],
+    "caption_ru": "Памятник Амангельды Иманову",
+    "caption_uz": "Амангелді Имановқа ескерткіш",
+    "caption_en": "The Amangeldy Imanov monument"
+   }
+  ],
+  "14": [
+   {
+    "q": "Alikhan Bukeikhanov portrait",
+    "must": [
+     "bukeikhan",
+     "bokeikhan",
+     "bukeykhan"
+    ],
+    "caption_ru": "Алихан Букейханов",
+    "caption_uz": "Әлихан Бөкейхан",
+    "caption_en": "Alikhan Bukeikhanov"
+   }
+  ],
+  "15": [
+   {
+    "q": "ALZHIR memorial Akmol",
+    "must": [
+     "alzhir"
+    ],
+    "caption_ru": "Мемориал «АЛЖИР»",
+    "caption_uz": "«АЛЖИР» мемориалы",
+    "caption_en": "The ALZHIR memorial"
+   }
+  ],
+  "16": [
+   {
+    "q": "Panfilov Park memorial Almaty",
+    "must": [
+     "panfilov"
+    ],
+    "caption_ru": "Мемориал в парке Панфиловцев",
+    "caption_uz": "Панфиловшылар саябағындағы мемориал",
+    "caption_en": "The memorial in Panfilov Park"
+   }
+  ],
+  "17": [
+   {
+    "q": "Baikonur Cosmodrome launch",
+    "must": [
+     "baikonur",
+     "baykonur"
+    ],
+    "caption_ru": "Космодром Байконур",
+    "caption_uz": "Байқоңыр ғарыш айлағы",
+    "caption_en": "The Baikonur Cosmodrome"
+   }
+  ],
+  "18": [
+   {
+    "q": "Medeu skating rink",
+    "must": [
+     "medeu",
+     "medeo"
+    ],
+    "caption_ru": "Высокогорный каток «Медеу»",
+    "caption_uz": "«Медеу» биік таулы мұз айдыны",
+    "caption_en": "The Medeu high-altitude rink"
+   }
+  ],
+  "19": [
+   {
+    "q": "Independence Monument Almaty Republic Square",
+    "must": [
+     "independence monument",
+     "republic square"
+    ],
+    "caption_ru": "Монумент Независимости в Алматы",
+    "caption_uz": "Алматыдағы Тәуелсіздік монументі",
+    "caption_en": "The Independence Monument in Almaty"
+   }
+  ],
+  "20": [
+   {
+    "q": "Baiterek tower Astana",
+    "must": [
+     "baiterek",
+     "bayterek"
+    ],
+    "caption_ru": "Монумент «Байтерек» в Астане",
+    "caption_uz": "Астанадағы «Бәйтерек»",
+    "caption_en": "The Baiterek monument in Astana"
+   }
+  ],
+  "21": [
+   {
+    "q": "Akorda Presidential Palace Astana",
+    "must": [
+     "akorda",
+     "ak orda"
+    ],
+    "caption_ru": "Резиденция президента Акорда",
+    "caption_uz": "Ақорда резиденциясы",
+    "caption_en": "The Akorda presidential residence"
+   }
+  ],
+  "22": [
+   {
+    "q": "Astana skyline",
+    "must": [
+     "astana"
+    ],
+    "caption_ru": "Панорама Астаны",
+    "caption_uz": "Астана панорамасы",
+    "caption_en": "The Astana skyline"
+   }
+  ]
+ },
+ "civics": {
+  "1": [
+   {
+    "q": "Coat of arms of Kazakhstan",
+    "must": [
+     "coat of arms",
+     "emblem"
+    ],
+    "caption_ru": "Герб Казахстана",
+    "caption_uz": "Қазақстан елтаңбасы",
+    "caption_en": "The coat of arms of Kazakhstan"
+   }
+  ],
+  "2": [
+   {
+    "q": "Akorda Presidential Palace Astana",
+    "must": [
+     "akorda",
+     "ak orda"
+    ],
+    "caption_ru": "Акорда — резиденция президента",
+    "caption_uz": "Ақорда — Президент резиденциясы",
+    "caption_en": "The Akorda presidential residence"
+   }
+  ],
+  "3": [
+   {
+    "q": "Parliament of Kazakhstan building Astana",
+    "must": [
+     "parliament",
+     "mazhilis"
+    ],
+    "caption_ru": "Здание парламента в Астане",
+    "caption_uz": "Астанадағы Парламент ғимараты",
+    "caption_en": "The parliament building in Astana"
+   }
+  ],
+  "4": [
+   {
+    "q": "Government House Astana Kazakhstan",
+    "must": [
+     "government"
+    ],
+    "caption_ru": "Дом правительства в Астане",
+    "caption_uz": "Астанадағы Үкімет үйі",
+    "caption_en": "Government House in Astana"
+   }
+  ],
+  "5": [
+   {
+    "q": "Supreme Court of Kazakhstan Astana",
+    "must": [
+     "supreme court"
+    ],
+    "caption_ru": "Здание Верховного суда",
+    "caption_uz": "Жоғарғы Сот ғимараты",
+    "caption_en": "The Supreme Court building"
+   }
+  ],
+  "6": [
+   {
+    "q": "Map of regions of Kazakhstan",
+    "must": [
+     "map",
+     "regions"
+    ],
+    "caption_ru": "Карта областей Казахстана",
+    "caption_uz": "Қазақстан облыстарының картасы",
+    "caption_en": "A map of the regions of Kazakhstan"
+   }
+  ],
+  "7": [
+   {
+    "q": "Kazakhstan police car",
+    "must": [
+     "police"
+    ],
+    "caption_ru": "Полицейская машина",
+    "caption_uz": "Полиция көлігі",
+    "caption_en": "A police car"
+   }
+  ],
+  "8": [
+   {
+    "q": "Almaty business center office",
+    "must": [
+     "almaty"
+    ],
+    "caption_ru": "Деловой центр Алматы",
+    "caption_uz": "Алматының іскерлік орталығы",
+    "caption_en": "A business district in Almaty"
+   }
+  ],
+  "9": [
+   {
+    "q": "Kazakhstani tenge banknotes",
+    "must": [
+     "tenge"
+    ],
+    "caption_ru": "Банкноты тенге",
+    "caption_uz": "Теңге банкноттары",
+    "caption_en": "Tenge banknotes"
+   }
+  ],
+  "10": [
+   {
+    "q": "Almaty residential buildings",
+    "must": [
+     "almaty"
+    ],
+    "caption_ru": "Жилые дома в Алматы",
+    "caption_uz": "Алматыдағы тұрғын үйлер",
+    "caption_en": "Residential buildings in Almaty"
+   }
+  ],
+  "11": [
+   {
+    "q": "National Bank of Kazakhstan building",
+    "must": [
+     "national bank"
+    ],
+    "caption_ru": "Национальный банк Казахстана",
+    "caption_uz": "Қазақстан Ұлттық банкі",
+    "caption_en": "The National Bank of Kazakhstan"
+   }
+  ],
+  "12": [
+   {
+    "q": "Kazakh wedding",
+    "must": [
+     "wedding"
+    ],
+    "caption_ru": "Казахская свадьба",
+    "caption_uz": "Қазақ тойы",
+    "caption_en": "A Kazakh wedding"
+   }
+  ],
+  "13": [
+   {
+    "q": "Nursultan Nazarbayev International Airport",
+    "must": [
+     "airport"
+    ],
+    "caption_ru": "Международный аэропорт Астаны",
+    "caption_uz": "Астана халықаралық әуежайы",
+    "caption_en": "Astana International Airport"
+   }
+  ],
+  "14": [
+   {
+    "q": "Public service center Kazakhstan",
+    "must": [
+     "public service"
+    ],
+    "caption_ru": "Центр обслуживания населения",
+    "caption_uz": "Халыққа қызмет көрсету орталығы",
+    "caption_en": "A public service centre"
+   }
+  ],
+  "15": [
+   {
+    "q": "Almaty families park",
+    "must": [
+     "almaty"
+    ],
+    "caption_ru": "Семья на прогулке в Алматы",
+    "caption_uz": "Алматыда серуендеген отбасы",
+    "caption_en": "A family out in Almaty"
+   }
+  ],
+  "16": [
+   {
+    "q": "Hospital Astana Kazakhstan",
+    "must": [
+     "hospital"
+    ],
+    "caption_ru": "Больница в Астане",
+    "caption_uz": "Астанадағы аурухана",
+    "caption_en": "A hospital in Astana"
+   }
+  ],
+  "17": [
+   {
+    "q": "School Kazakhstan pupils",
+    "must": [
+     "school"
+    ],
+    "caption_ru": "Школа в Казахстане",
+    "caption_uz": "Қазақстандағы мектеп",
+    "caption_en": "A school in Kazakhstan"
+   }
+  ],
+  "18": [
+   {
+    "q": "Almaty business district Esentai",
+    "must": [
+     "almaty"
+    ],
+    "caption_ru": "Деловой район Алматы",
+    "caption_uz": "Алматының іскерлік ауданы",
+    "caption_en": "A business district in Almaty"
+   }
+  ],
+  "19": [
+   {
+    "q": "Kazakh alphabet",
+    "must": [
+     "kazakh",
+     "alphabet"
+    ],
+    "caption_ru": "Казахский алфавит",
+    "caption_uz": "Қазақ әліпбиі",
+    "caption_en": "The Kazakh alphabet"
+   }
+  ],
+  "20": [
+   {
+    "q": "Palace of Peace and Reconciliation Astana",
+    "must": [
+     "peace and reconciliation",
+     "pyramid"
+    ],
+    "caption_ru": "Дворец мира и согласия",
+    "caption_uz": "Бейбітшілік және келісім сарайы",
+    "caption_en": "The Palace of Peace and Reconciliation"
+   }
+  ],
+  "21": [
+   {
+    "q": "Hazrat Sultan Mosque Astana",
+    "must": [
+     "hazrat sultan",
+     "khazret sultan"
+    ],
+    "caption_ru": "Мечеть «Хазрет Султан»",
+    "caption_uz": "«Әзірет Сұлтан» мешіті",
+    "caption_en": "The Hazrat Sultan Mosque"
+   }
+  ],
+  "22": [
+   {
+    "q": "Astana street",
+    "must": [
+     "astana"
+    ],
+    "caption_ru": "Улица Астаны",
+    "caption_uz": "Астана көшесі",
+    "caption_en": "A street in Astana"
+   }
+  ],
+  "23": [
+   {
+    "q": "Kazakh newspapers",
+    "must": [
+     "newspaper"
+    ],
+    "caption_ru": "Казахстанские газеты",
+    "caption_uz": "Қазақстан газеттері",
+    "caption_en": "Kazakhstani newspapers"
+   }
+  ],
+  "24": [
+   {
+    "q": "Kazakhstan relief map",
+    "must": [
+     "kazakhstan",
+     "map"
+    ],
+    "caption_ru": "Карта Казахстана",
+    "caption_uz": "Қазақстан картасы",
+    "caption_en": "A map of Kazakhstan"
+   }
+  ]
+ },
+ "culture": {
+  "1": [
+   {
+    "q": "Kazakh yurt",
+    "must": [
+     "yurt"
+    ],
+    "caption_ru": "Юрта",
+    "caption_uz": "Киіз үй",
+    "caption_en": "A yurt"
+   }
+  ],
+  "2": [
+   {
+    "q": "Beshbarmak",
+    "must": [
+     "beshbarmak",
+     "beshparmak"
+    ],
+    "caption_ru": "Бешбармак",
+    "caption_uz": "Бешбармақ",
+    "caption_en": "Beshbarmak"
+   }
+  ],
+  "3": [
+   {
+    "q": "Kazakh dastarkhan",
+    "must": [
+     "dastarkhan",
+     "dastarhan"
+    ],
+    "caption_ru": "Казахский дастархан",
+    "caption_uz": "Қазақ дастарханы",
+    "caption_en": "A Kazakh dastarkhan"
+   }
+  ],
+  "4": [
+   {
+    "q": "Kumis kumys bowl",
+    "must": [
+     "kumis",
+     "kumys",
+     "koumiss"
+    ],
+    "caption_ru": "Кумыс",
+    "caption_uz": "Қымыз",
+    "caption_en": "Kumys"
+   }
+  ],
+  "5": [
+   {
+    "q": "Kokpar buzkashi Kazakhstan",
+    "must": [
+     "kokpar",
+     "kok-boru",
+     "buzkashi"
+    ],
+    "caption_ru": "Көкпар",
+    "caption_uz": "Көкпар",
+    "caption_en": "Kokpar"
+   }
+  ],
+  "6": [
+   {
+    "q": "Kazakh national costume",
+    "must": [
+     "kazakh",
+     "costume"
+    ],
+    "caption_ru": "Казахский национальный костюм",
+    "caption_uz": "Қазақтың ұлттық киімі",
+    "caption_en": "Kazakh national dress"
+   }
+  ],
+  "7": [
+   {
+    "q": "Nauryz celebration Kazakhstan",
+    "must": [
+     "nauryz",
+     "nowruz",
+     "navruz"
+    ],
+    "caption_ru": "Празднование Наурыза",
+    "caption_uz": "Наурыз мерекесі",
+    "caption_en": "A Nauryz celebration"
+   }
+  ],
+  "8": [
+   {
+    "q": "New Year tree Almaty",
+    "must": [
+     "new year",
+     "almaty"
+    ],
+    "caption_ru": "Новогодняя ёлка в Алматы",
+    "caption_uz": "Алматыдағы жаңажылдық шырша",
+    "caption_en": "A New Year tree in Almaty"
+   }
+  ],
+  "9": [
+   {
+    "q": "Independence Day Kazakhstan",
+    "must": [
+     "independence"
+    ],
+    "caption_ru": "День Независимости",
+    "caption_uz": "Тәуелсіздік күні",
+    "caption_en": "Independence Day"
+   }
+  ],
+  "10": [
+   {
+    "q": "Kazakh family",
+    "must": [
+     "kazakh",
+     "family"
+    ],
+    "caption_ru": "Казахская семья",
+    "caption_uz": "Қазақ отбасы",
+    "caption_en": "A Kazakh family"
+   }
+  ],
+  "11": [
+   {
+    "q": "Besik Kazakh cradle",
+    "must": [
+     "besik",
+     "cradle"
+    ],
+    "caption_ru": "Колыбель бесік",
+    "caption_uz": "Бесік",
+    "caption_en": "A besik cradle"
+   }
+  ],
+  "12": [
+   {
+    "q": "Saukele Kazakh wedding headdress",
+    "must": [
+     "saukele"
+    ],
+    "caption_ru": "Свадебный головной убор сәукеле",
+    "caption_uz": "Сәукеле",
+    "caption_en": "A saukele bridal headdress"
+   }
+  ],
+  "13": [
+   {
+    "q": "Kazakh cemetery mausoleum steppe",
+    "must": [
+     "cemetery",
+     "mausoleum"
+    ],
+    "caption_ru": "Кладбище в степи",
+    "caption_uz": "Даладағы зират",
+    "caption_en": "A steppe cemetery"
+   }
+  ],
+  "14": [
+   {
+    "q": "Kazakh elders aksakal",
+    "must": [
+     "aksakal",
+     "elder"
+    ],
+    "caption_ru": "Аксакалы",
+    "caption_uz": "Ақсақалдар",
+    "caption_en": "Elders"
+   }
+  ],
+  "15": [
+   {
+    "q": "Aitys Kazakh poets",
+    "must": [
+     "aitys",
+     "aytys"
+    ],
+    "caption_ru": "Айтыс акынов",
+    "caption_uz": "Ақындар айтысы",
+    "caption_en": "An aitys of poets"
+   }
+  ],
+  "16": [
+   {
+    "q": "Dombra Kazakh instrument",
+    "must": [
+     "dombra"
+    ],
+    "caption_ru": "Домбра",
+    "caption_uz": "Домбыра",
+    "caption_en": "The dombra"
+   }
+  ],
+  "17": [
+   {
+    "q": "Mukhtar Auezov",
+    "must": [
+     "auezov"
+    ],
+    "caption_ru": "Мухтар Ауэзов",
+    "caption_uz": "Мұхтар Әуезов",
+    "caption_en": "Mukhtar Auezov"
+   }
+  ],
+  "18": [
+   {
+    "q": "Kazakh ornament",
+    "must": [
+     "ornament"
+    ],
+    "caption_ru": "Казахский орнамент",
+    "caption_uz": "Қазақ ою-өрнегі",
+    "caption_en": "Kazakh ornament"
+   }
+  ],
+  "19": [
+   {
+    "q": "Mausoleum of Khoja Ahmed Yasawi",
+    "must": [
+     "yasawi",
+     "yassawi",
+     "yasavi"
+    ],
+    "caption_ru": "Мавзолей Ходжи Ахмеда Яссауи",
+    "caption_uz": "Қожа Ахмет Ясауи кесенесі",
+    "caption_en": "The mausoleum of Khoja Ahmed Yasawi"
+   }
+  ],
+  "20": [
+   {
+    "q": "Astana Opera house",
+    "must": [
+     "astana opera"
+    ],
+    "caption_ru": "Театр «Астана Опера»",
+    "caption_uz": "«Астана Опера» театры",
+    "caption_en": "The Astana Opera house"
+   }
+  ],
+  "21": [
+   {
+    "q": "Charyn Canyon",
+    "must": [
+     "charyn"
+    ],
+    "caption_ru": "Чарынский каньон",
+    "caption_uz": "Шарын шатқалы",
+    "caption_en": "Charyn Canyon"
+   }
+  ]
+ }
+}

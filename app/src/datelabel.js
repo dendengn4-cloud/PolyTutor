@@ -6,7 +6,14 @@ const MONTH_NAMES = {
   en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
   tr: ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'],
   sv: ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'],
+  fi: ['tammikuuta', 'helmikuuta', 'maaliskuuta', 'huhtikuuta', 'toukokuuta', 'kesäkuuta', 'heinäkuuta', 'elokuuta', 'syyskuuta',
+    'lokakuuta', 'marraskuuta', 'joulukuuta'],
+  ka: ['იანვარი', 'თებერვალი', 'მარტი', 'აპრილი', 'მაისი', 'ივნისი', 'ივლისი', 'აგვისტო', 'სექტემბერი', 'ოქტომბერი', 'ნოემბერი', 'დეკემბერი'],
+  kk: ['қаңтар', 'ақпан', 'наурыз', 'сәуір', 'мамыр', 'маусым', 'шілде', 'тамыз', 'қыркүйек', 'қазан', 'қараша', 'желтоқсан'],
+  th: ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม'],
 };
+// финский: «XV vuosisata» → родительный падеж перед «alku», «loppu», «puoliväli»
+const fiGen = (x) => x.replace('vuosisata', 'vuosisadan').replace('vuosituhat', 'vuosituhannen');
 const W = {
   en: { bc: 'BC', ad: 'AD', ca: 'c.', present: 'present', ago: 'years ago', cent: 'cent.', mill: 'millennium', mln: 'million',
         early: (x) => `early ${x}`, late: (x) => `late ${x}`, mid: (x) => `mid-${x}`, half2: (x) => `second half of the ${x}`,
@@ -17,6 +24,19 @@ const W = {
   sv: { bc: 'f.Kr.', ad: 'e.Kr.', ca: 'ca', present: 'i dag', ago: 'år sedan', cent: 'årh.', mill: 'årtusendet', mln: 'miljon',
         early: (x) => `början av ${x}`, late: (x) => `slutet av ${x}`, mid: (x) => `mitten av ${x}`, half2: (x) => `andra hälften av ${x}`,
         decade: (y) => `${y}-talet` },
+  fi: { bc: 'eaa.', ad: 'jaa.', ca: 'n.', present: 'nykyään', ago: 'vuotta sitten', cent: 'vuosisata', mill: 'vuosituhat', mln: 'miljoonaa',
+        early: (x) => `${fiGen(x)} alku`, late: (x) => `${fiGen(x)} loppu`, mid: (x) => `${fiGen(x)} puoliväli`,
+        half2: (x) => `${fiGen(x)} jälkipuolisko`, decade: (y) => `${y}-luku` },
+  ka: { bc: 'ძვ. წ.', ad: 'ახ. წ.', ca: 'დაახლ.', present: 'დღემდე', ago: 'წლის წინ', cent: 'ს.', mill: 'ათასწლეული', mln: 'მლნ',
+        early: (x) => `${x} დასაწყისი`, late: (x) => `${x} დასასრული`, mid: (x) => `${x} შუა ხანები`,
+        half2: (x) => `${x} მეორე ნახევარი`, decade: (y) => `${y}-იანი წლები` },
+  kk: { bc: 'б.з.д.', ad: 'б.з.', ca: 'шамамен', present: 'бүгінге дейін', ago: 'жыл бұрын', cent: 'ғ.', mill: 'мыңжылдық', mln: 'млн',
+        early: (x) => `${x} басы`, late: (x) => `${x} соңы`, mid: (x) => `${x} ортасы`,
+        half2: (x) => `${x} екінші жартысы`, decade: (y) => `${y}-жылдар` },
+  // тайский: годы — по христианской эре (ค.ศ.), века — «ศตวรรษ» после римской цифры
+  th: { bc: 'ก่อน ค.ศ.', ad: 'ค.ศ.', ca: 'ราว', present: 'ปัจจุบัน', ago: 'ปีก่อน', cent: 'ศตวรรษ', mill: 'สหัสวรรษ', mln: 'ล้าน',
+        early: (x) => `ต้น ${x}`, late: (x) => `ปลาย ${x}`, mid: (x) => `กลาง ${x}`, half2: (x) => `ครึ่งหลัง ${x}`,
+        decade: (y) => `ทศวรรษ ${y}` },
   uz: { bc: 'mil. avv.', ad: 'milodiy', ca: 'taxm.', present: 'hozirgacha', ago: 'yil oldin', cent: 'asr', mill: 'ming yillik', mln: 'mln',
         early: (x) => `${x} boshi`, late: (x) => `${x} oxiri`, mid: (x) => `${x} oʻrtasi`, half2: (x) => `${x} ikkinchi yarmi`,
         decade: (y) => `${y}-yillar` },
@@ -32,7 +52,7 @@ function segment(s, w, lang) {
   t = t.replace(new RegExp(`(\\d{1,2}) (${MONTHS.join('|')}) (\\d{3,4})( г\\.)?`), (m, d, mon, y) => {
     const i = MONTHS.indexOf(mon);
     const names = MONTH_NAMES[lang];
-    return names ? (lang === 'en' ? `${d} ${names[i]} ${y}` : `${d} ${names[i]} ${y}`) : `${d.padStart(2, '0')}.${String(i + 1).padStart(2, '0')}.${y}`;
+    return names ? (lang === 'fi' ? `${d}. ${names[i]} ${y}` : lang === 'kk' ? `${y} жылғы ${d} ${names[i]}` : `${d} ${names[i]} ${y}`) : `${d.padStart(2, '0')}.${String(i + 1).padStart(2, '0')}.${y}`;
   });
   t = t.replace(/(\d{3,4})-е( гг\.)?/g, (m, y) => w.decade(y));
   t = t.replace(/наст(\.|оящее) время/g, w.present);
