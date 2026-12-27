@@ -109,7 +109,7 @@
     {
       "code": "th",
       "base": "thai",
-      "enabled": false,
+      "enabled": true,
       "flag": "🇹🇭",
       "name": {
         "ru": "Тайский",
@@ -121,15 +121,5 @@
     }
   ],
   "_comment_soon": "Языки, которые готовятся: показываются в выборе языка с пометкой «скоро» (без перехода). Картинка — app/public/avatars/<code>.jpg.",
-  "soon": [
-    {
-      "code": "th",
-      "flag": "🇹🇭",
-      "name": {
-        "ru": "Тайский",
-        "en": "Thai",
-        "native": "ภาษาไทย"
-      }
-    }
-  ]
+  "soon": []
 }

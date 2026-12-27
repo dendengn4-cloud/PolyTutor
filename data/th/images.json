@@ -1,0 +1,409 @@
+{
+ "history": {
+  "1": [
+   {
+    "q": "Ban Chiang pottery",
+    "must": [
+     "ban chiang"
+    ],
+    "caption_ru": "Керамика Бан Чианга",
+    "caption_uz": "ภาชนะดินเผาบ้านเชียง",
+    "caption_en": "Ban Chiang pottery"
+   }
+  ],
+  "2": [
+   {
+    "q": "Phra Pathom Chedi Nakhon Pathom",
+    "must": [
+     "pathom"
+    ],
+    "caption_ru": "Пхра Пхатхом Чеди",
+    "caption_uz": "พระปฐมเจดีย์",
+    "caption_en": "Phra Pathom Chedi"
+   }
+  ],
+  "3": [
+   {
+    "q": "Phimai historical park",
+    "must": [
+     "phimai"
+    ],
+    "caption_ru": "Храм Пхимай",
+    "caption_uz": "ปราสาทหินพิมาย",
+    "caption_en": "Phimai temple"
+   }
+  ],
+  "4": [
+   {
+    "q": "Chiang Saen ancient city",
+    "must": [
+     "chiang saen"
+    ],
+    "caption_ru": "Древний Чиангсаен",
+    "caption_uz": "เมืองโบราณเชียงแสน",
+    "caption_en": "Ancient Chiang Saen"
+   }
+  ],
+  "5": [
+   {
+    "q": "Wat Mahathat Sukhothai",
+    "must": [
+     "sukhothai"
+    ],
+    "caption_ru": "Ват Махатхат в Сукхотхае",
+    "caption_uz": "วัดมหาธาตุ สุโขทัย",
+    "caption_en": "Wat Mahathat, Sukhothai"
+   }
+  ],
+  "6": [
+   {
+    "q": "Wat Chedi Luang Chiang Mai",
+    "must": [
+     "chedi luang"
+    ],
+    "caption_ru": "Ват Чеди Луанг в Чиангмае",
+    "caption_uz": "วัดเจดีย์หลวง เชียงใหม่",
+    "caption_en": "Wat Chedi Luang, Chiang Mai"
+   }
+  ],
+  "7": [
+   {
+    "q": "Ayutthaya Buddha head tree roots Wat Mahathat",
+    "must": [
+     "ayutthaya",
+     "mahathat"
+    ],
+    "caption_ru": "Голова Будды в корнях дерева, Аюттхая",
+    "caption_uz": "เศียรพระในรากไม้ วัดมหาธาตุ อยุธยา",
+    "caption_en": "Buddha head in tree roots, Ayutthaya"
+   }
+  ],
+  "8": [
+   {
+    "q": "Wat Phra Si Sanphet Ayutthaya",
+    "must": [
+     "sanphet"
+    ],
+    "caption_ru": "Ват Пхра Си Санпхет",
+    "caption_uz": "วัดพระศรีสรรเพชญ์",
+    "caption_en": "Wat Phra Si Sanphet"
+   }
+  ],
+  "9": [
+   {
+    "q": "King Naresuan monument",
+    "must": [
+     "naresuan"
+    ],
+    "caption_ru": "Памятник королю Наресуану",
+    "caption_uz": "พระบรมราชานุสาวรีย์สมเด็จพระนเรศวร",
+    "caption_en": "King Naresuan monument"
+   }
+  ],
+  "10": [
+   {
+    "q": "Phra Narai Ratchaniwet Lopburi",
+    "must": [
+     "narai"
+    ],
+    "caption_ru": "Дворец Нарая в Лопбури",
+    "caption_uz": "พระนารายณ์ราชนิเวศน์",
+    "caption_en": "King Narai's Palace, Lopburi"
+   }
+  ],
+  "11": [
+   {
+    "q": "King Taksin monument Wongwian Yai",
+    "must": [
+     "taksin"
+    ],
+    "caption_ru": "Памятник королю Таксину",
+    "caption_uz": "พระบรมราชานุสาวรีย์สมเด็จพระเจ้าตากสิน",
+    "caption_en": "King Taksin monument"
+   }
+  ],
+  "12": [
+   {
+    "q": "Grand Palace Bangkok",
+    "must": [
+     "grand palace"
+    ],
+    "caption_ru": "Большой дворец в Бангкоке",
+    "caption_uz": "พระบรมมหาราชวัง",
+    "caption_en": "The Grand Palace, Bangkok"
+   }
+  ],
+  "13": [
+   {
+    "q": "Wat Pho reclining Buddha",
+    "must": [
+     "wat pho",
+     "reclining"
+    ],
+    "caption_ru": "Лежащий Будда в Ват Пхо",
+    "caption_uz": "พระพุทธไสยาสน์ วัดโพธิ์",
+    "caption_en": "The Reclining Buddha, Wat Pho"
+   }
+  ],
+  "14": [
+   {
+    "q": "King Chulalongkorn equestrian statue",
+    "must": [
+     "chulalongkorn"
+    ],
+    "caption_ru": "Конная статуя Рамы V",
+    "caption_uz": "พระบรมรูปทรงม้า",
+    "caption_en": "Equestrian statue of Rama V"
+   }
+  ],
+  "15": [
+   {
+    "q": "Chulalongkorn University auditorium",
+    "must": [
+     "chulalongkorn university"
+    ],
+    "caption_ru": "Университет Чулалонгкорн",
+    "caption_uz": "จุฬาลงกรณ์มหาวิทยาลัย",
+    "caption_en": "Chulalongkorn University"
+   }
+  ],
+  "16": [
+   {
+    "q": "Democracy Monument Bangkok",
+    "must": [
+     "democracy monument"
+    ],
+    "caption_ru": "Монумент Демократии в Бангкоке",
+    "caption_uz": "อนุสาวรีย์ประชาธิปไตย",
+    "caption_en": "Democracy Monument, Bangkok"
+   }
+  ],
+  "17": [
+   {
+    "q": "Bridge on the River Kwai Kanchanaburi",
+    "must": [
+     "kwai"
+    ],
+    "caption_ru": "Мост через реку Квай",
+    "caption_uz": "สะพานข้ามแม่น้ำแคว",
+    "caption_en": "The bridge on the River Kwai"
+   }
+  ],
+  "18": [
+   {
+    "q": "ASEAN headquarters flags",
+    "must": [
+     "asean"
+    ],
+    "caption_ru": "Флаги стран АСЕАН",
+    "caption_uz": "ธงประเทศสมาชิกอาเซียน",
+    "caption_en": "Flags of ASEAN members"
+   }
+  ],
+  "19": [
+   {
+    "q": "October 14 Memorial Bangkok",
+    "must": [
+     "14 october",
+     "october 14"
+    ],
+    "caption_ru": "Мемориал 14 октября",
+    "caption_uz": "อนุสรณ์สถาน 14 ตุลา",
+    "caption_en": "The 14 October Memorial"
+   }
+  ],
+  "20": [
+   {
+    "q": "Laem Chabang port",
+    "must": [
+     "laem chabang"
+    ],
+    "caption_ru": "Порт Лаемчабанг",
+    "caption_uz": "ท่าเรือแหลมฉบัง",
+    "caption_en": "Laem Chabang port"
+   }
+  ],
+  "21": [
+   {
+    "q": "Government House Bangkok",
+    "must": [
+     "government house"
+    ],
+    "caption_ru": "Дом правительства",
+    "caption_uz": "ทำเนียบรัฐบาล",
+    "caption_en": "Government House"
+   }
+  ],
+  "22": [
+   {
+    "q": "Bangkok skyline Chao Phraya",
+    "must": [
+     "bangkok"
+    ],
+    "caption_ru": "Бангкок на Чаупхрае",
+    "caption_uz": "กรุงเทพฯ ริมเจ้าพระยา",
+    "caption_en": "Bangkok on the Chao Phraya"
+   }
+  ]
+ },
+ "civics": {},
+ "culture": {
+  "1": [
+   {
+    "q": "Thai wai greeting",
+    "must": [
+     "wai"
+    ],
+    "caption_ru": "Приветствие вай",
+    "caption_uz": "การไหว้",
+    "caption_en": "The wai greeting"
+   }
+  ],
+  "3": [
+   {
+    "q": "Tom yum goong",
+    "must": [
+     "tom yum"
+    ],
+    "caption_ru": "Том ям кунг",
+    "caption_uz": "ต้มยำกุ้ง",
+    "caption_en": "Tom yum goong"
+   }
+  ],
+  "4": [
+   {
+    "q": "Damnoen Saduak floating market",
+    "must": [
+     "floating market",
+     "damnoen"
+    ],
+    "caption_ru": "Плавучий рынок",
+    "caption_uz": "ตลาดน้ำดำเนินสะดวก",
+    "caption_en": "Floating market"
+   }
+  ],
+  "7": [
+   {
+    "q": "Thai massage Wat Pho",
+    "must": [
+     "massage"
+    ],
+    "caption_ru": "Тайский массаж",
+    "caption_uz": "นวดไทย",
+    "caption_en": "Thai massage"
+   }
+  ],
+  "8": [
+   {
+    "q": "Songkran festival water",
+    "must": [
+     "songkran"
+    ],
+    "caption_ru": "Сонгкран",
+    "caption_uz": "สงกรานต์",
+    "caption_en": "Songkran"
+   }
+  ],
+  "9": [
+   {
+    "q": "Loy Krathong krathong",
+    "must": [
+     "krathong"
+    ],
+    "caption_ru": "Кратонг",
+    "caption_uz": "กระทง",
+    "caption_en": "A krathong"
+   }
+  ],
+  "10": [
+   {
+    "q": "Yaowarat Chinese New Year",
+    "must": [
+     "yaowarat"
+    ],
+    "caption_ru": "Китайский Новый год на Яоварате",
+    "caption_uz": "ตรุษจีนที่เยาวราช",
+    "caption_en": "Chinese New Year in Yaowarat"
+   }
+  ],
+  "11": [
+   {
+    "q": "Ubon Ratchathani candle festival",
+    "must": [
+     "candle festival",
+     "ubon"
+    ],
+    "caption_ru": "Фестиваль свечей в Убоне",
+    "caption_uz": "แห่เทียนพรรษา อุบลราชธานี",
+    "caption_en": "Ubon candle festival"
+   }
+  ],
+  "13": [
+   {
+    "q": "Wat Phra Kaew Bangkok",
+    "must": [
+     "phra kaew"
+    ],
+    "caption_ru": "Ват Пхра Кео",
+    "caption_uz": "วัดพระแก้ว",
+    "caption_en": "Wat Phra Kaew"
+   }
+  ],
+  "14": [
+   {
+    "q": "Thai monks alms round",
+    "must": [
+     "alms"
+    ],
+    "caption_ru": "Утреннее подаяние монахам",
+    "caption_uz": "การตักบาตร",
+    "caption_en": "Morning alms round"
+   }
+  ],
+  "15": [
+   {
+    "q": "Thai spirit house",
+    "must": [
+     "spirit house"
+    ],
+    "caption_ru": "Домик духов",
+    "caption_uz": "ศาลพระภูมิ",
+    "caption_en": "A spirit house"
+   }
+  ],
+  "17": [
+   {
+    "q": "Muay Thai wai khru",
+    "must": [
+     "muay thai"
+    ],
+    "caption_ru": "Муай-тай",
+    "caption_uz": "มวยไทย",
+    "caption_en": "Muay Thai"
+   }
+  ],
+  "18": [
+   {
+    "q": "Khon masked dance",
+    "must": [
+     "khon"
+    ],
+    "caption_ru": "Театр масок кхон",
+    "caption_uz": "โขน",
+    "caption_en": "Khon masked dance"
+   }
+  ],
+  "20": [
+   {
+    "q": "Bo Sang umbrella",
+    "must": [
+     "bo sang",
+     "umbrella"
+    ],
+    "caption_ru": "Зонтики Босанга",
+    "caption_uz": "ร่มบ่อสร้าง",
+    "caption_en": "Bo Sang umbrellas"
+   }
+  ]
+ }
+}
