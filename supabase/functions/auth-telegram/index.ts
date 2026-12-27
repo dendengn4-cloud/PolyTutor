@@ -6,7 +6,9 @@
 //   3. Возвращает сессию Supabase (access_token + refresh_token): дальше приложение
 //      работает с базой от имени этого пользователя, RLS видит его через auth.uid().
 //
-// Секреты функции (Edge Functions → Secrets): TELEGRAM_BOT_TOKEN, DEFAULT_LANG (необязательно, по умолчанию hy).
+// Секреты функции (Edge Functions → Secrets): TELEGRAM_BOT_TOKEN, DEFAULT_LANG (необязательно, по умолчанию hy),
+// ALLOWED_LANGS (необязательно: включённые языки через запятую — вход только в них).
+// Подробности ошибок пишутся в журнал функции (Edge Functions → auth-telegram → Logs), в ответ — только код.
 // SUPABASE_URL и SUPABASE_SERVICE_ROLE_KEY Supabase подставляет сам.
 // Настройка функции: «Verify JWT» = ВЫКЛ (функцию вызывают до входа).
 
@@ -96,9 +98,17 @@ export function uiLangFrom(code: string | undefined, schema: string): string {
 }
 
 const LANG_RE = /^[a-z]{2,3}$/;
+// Служебные разделы базы с короткими именами — не языки
+const NOT_LANG = new Set(["public", "net", "pgx", "api"]);
+// ALLOWED_LANGS (необязательный секрет): список языков через запятую, например "hy,uz,sv"; без него — любой код языка
+function allowedLang(v: string): boolean {
+  if (!LANG_RE.test(v) || NOT_LANG.has(v)) return false;
+  const list = (Deno.env.get("ALLOWED_LANGS") || "").split(",").map((x) => x.trim()).filter(Boolean);
+  return !list.length || list.includes(v);
+}
 export function schemaOf(v: unknown): string {
   const def = (Deno.env.get("DEFAULT_LANG") || "hy").trim();
-  if (typeof v === "string" && LANG_RE.test(v) && v !== "public") return v;
+  if (typeof v === "string" && allowedLang(v)) return v;
   return LANG_RE.test(def) ? def : "hy";
 }
 
@@ -143,10 +153,9 @@ async function handler(req: Request): Promise<Response> {
   const { data: existing, error: selErr } = await admin
     .from("profiles").select("id").eq("tg_id", tg.id).maybeSingle();
   if (selErr) {
-    // в тексте ошибки — подсказка сервера (какие разделы базы он видит) и ID проекта, чтобы сразу было видно причину
-    const ref = new URL(url).hostname.split(".")[0];
-    const detail = [selErr.message, selErr.hint, `project ${ref}`].filter(Boolean).join(" | ");
-    return json({ error: "db_error", detail }, 500);
+    // подробности (подсказка сервера: какие разделы базы он видит) — только в журнале функции, не в ответе
+    console.error("db_error", schema, selErr.message, selErr.hint ?? "");
+    return json({ error: "db_error" }, 500);
   }
 
   let userId = existing?.id as string | undefined;
@@ -159,18 +168,19 @@ async function handler(req: Request): Promise<Response> {
       user_metadata: { tg_id: tg.id },
     });
     if (createErr && !/already|registered|exists/i.test(createErr.message)) {
-      return json({ error: "auth_create_failed", detail: createErr.message }, 500);
+      console.error("auth_create_failed", createErr.message);
+      return json({ error: "auth_create_failed" }, 500);
     }
     userId = created?.user?.id;
     if (!userId) {
       // учётная запись уже есть (человек учит другой язык или профиль удалили) — найдём её через ссылку входа
       const { data: link, error: linkErr } = await admin.auth.admin.generateLink({ type: "magiclink", email });
-      if (linkErr || !link?.user?.id) return json({ error: "auth_lookup_failed", detail: linkErr?.message }, 500);
+      if (linkErr || !link?.user?.id) { console.error("auth_lookup_failed", linkErr?.message); return json({ error: "auth_lookup_failed" }, 500); }
       userId = link.user.id;
       // Учётную запись с этим адресом мог заранее создать кто-то другой (обычной регистрацией по e-mail, если она
       // включена в Supabase Auth). Новый случайный пароль закрывает такой доступ: входить можно только через Telegram.
       const { error: pwErr } = await admin.auth.admin.updateUserById(userId, { password: randomSecret(), email_confirm: true });
-      if (pwErr) return json({ error: "auth_secure_failed", detail: pwErr.message }, 500);
+      if (pwErr) { console.error("auth_secure_failed", pwErr.message); return json({ error: "auth_secure_failed" }, 500); }
     }
     const { error: insErr } = await admin.from("profiles").insert({
       id: userId,
@@ -182,7 +192,8 @@ async function handler(req: Request): Promise<Response> {
       ui_lang: uiLangFrom(tg.language_code, schema),
     });
     if (insErr && !/duplicate/i.test(insErr.message)) {
-      return json({ error: "profile_create_failed", detail: insErr.message }, 500);
+      console.error("profile_create_failed", insErr.message);
+      return json({ error: "profile_create_failed" }, 500);
     }
   } else {
     await admin.from("profiles").update({
@@ -197,10 +208,10 @@ async function handler(req: Request): Promise<Response> {
   // 3. сессия: одноразовая ссылка входа → обмен на токены (письмо не отправляется)
   const { data: link, error: linkErr } = await admin.auth.admin.generateLink({ type: "magiclink", email });
   const tokenHash = link?.properties?.hashed_token;
-  if (linkErr || !tokenHash) return json({ error: "session_link_failed", detail: linkErr?.message }, 500);
+  if (linkErr || !tokenHash) { console.error("session_link_failed", linkErr?.message); return json({ error: "session_link_failed" }, 500); }
 
   const { data: verified, error: otpErr } = await admin.auth.verifyOtp({ token_hash: tokenHash, type: "email" });
-  if (otpErr || !verified?.session) return json({ error: "session_failed", detail: otpErr?.message }, 500);
+  if (otpErr || !verified?.session) { console.error("session_failed", otpErr?.message); return json({ error: "session_failed" }, 500); }
 
   const s = verified.session;
   // сессия должна принадлежать тому же человеку, что и профиль

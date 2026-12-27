@@ -567,8 +567,13 @@ const DEFAULT_LANG = (() => {
   const v = (Deno.env.get("DEFAULT_LANG") || "hy").trim();
   return LANG_RE.test(v) ? v : "hy";
 })();
+// Служебные разделы базы с короткими именами — не языки.
+// ALLOWED_LANGS (необязательный секрет): включённые языки через запятую, например "hy,uz,sv"; без него — любой код языка
+const NOT_LANG = new Set(["public", "net", "pgx", "api"]);
+const ALLOWED_LANGS = (Deno.env.get("ALLOWED_LANGS") || "").split(",").map((x) => x.trim()).filter(Boolean);
 export function schemaOf(v: unknown): string {
-  return typeof v === "string" && LANG_RE.test(v) && v !== "public" ? v : DEFAULT_LANG;
+  return typeof v === "string" && LANG_RE.test(v) && !NOT_LANG.has(v) && (!ALLOWED_LANGS.length || ALLOWED_LANGS.includes(v))
+    ? v : DEFAULT_LANG;
 }
 
 let langCache: { at: number; list: string[] } | null = null;
