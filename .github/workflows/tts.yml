@@ -168,6 +168,8 @@ jobs:
           [ -f "$VOICED" ] || { echo "Список озвученного ещё не создан — нечего отмечать"; exit 0; }
           git add "$VOICED"
           [ -f "$PRESENT" ] && git add "$PRESENT"
+          # список файлов на перезапись (если язык его ведёт): готовые из него убраны
+          REDO="data/$TUTOR_LANG/audio_redo.txt"; [ -f "$REDO" ] && git add "$REDO"
           git commit -m "Озвучено ($TUTOR_LANG): $(ls out/audio | wc -l) файлов" || { echo "Список не изменился"; exit 0; }
           git pull --rebase origin "${GITHUB_REF_NAME}" || true
           git push
